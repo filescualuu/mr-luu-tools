@@ -5,7 +5,7 @@
 <p align="center"><b>Phần mềm xây kênh và bán hàng bằng AI, chạy ngay trên máy tính của bạn. Miễn phí.</b></p>
 
 <p align="center">
-  <a href="https://github.com/filescualuu/mr-luu-tools/releases/latest/download/MrLuuTools.zip"><b>⬇ TẢI PHẦN MỀM (Windows)</b></a> ·
+  <b>⏳ Bản cài đặt .exe đang hoàn thiện</b> ·
   <a href="https://t.me/ho_ngheo_tools">👥 Nhóm Telegram</a> ·
   <a href="https://zalo.me/g/n3yupvduyfz1tilamryn">💬 Nhóm Zalo</a> ·
   <a href="https://t.me/kich_hoat_key_mrluutool_bot">🔑 Bot nhận khoá</a>
@@ -36,10 +36,7 @@ Mình làm nội dung và bán hàng online nhiều năm, ngày nào cũng phả
 
 ## Cài đặt
 
-1. Máy Windows 10 hoặc 11, nên có từ 8 GB RAM.
-2. [Tải MrLuuTools.zip](https://github.com/filescualuu/mr-luu-tools/releases/latest/download/MrLuuTools.zip), giải nén ra một thư mục (ví dụ ổ D).
-3. Bấm đúp **CAI-DAT.bat** (lần đầu tự cài Python, FFmpeg, Chrome rồi mở phần mềm; mất 5–15 phút), sau đó mở bằng **Mo Mr Luu Tools.bat**.
-4. Đọc **DOC-TRUOC.txt** và **HUONG-DAN.md** trong thư mục.
+Bản cài đặt **MrLuuTools-Setup.exe** cho Windows 10 / 11 đang được hoàn thiện. Vào nhóm Telegram hoặc Zalo bên dưới để nhận thông báo ngay khi có bản tải.
 
 ## Nhận khoá kích hoạt (miễn phí)
 
