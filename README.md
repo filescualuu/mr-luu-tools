@@ -15,7 +15,8 @@
 
 Mình làm nội dung và bán hàng online nhiều năm, ngày nào cũng phải mở cả chục công cụ: cái viết kịch bản, cái dựng video, cái lồng tiếng, cái hẹn giờ đăng, cái trả lời khách… Nên mình gom hết vào một phần mềm, dùng cho mình trước, giờ chia sẻ miễn phí cho anh chị em.
 
-<p align="center"><img src="anh/anh-1.png" width="48%"> <img src="anh/anh-2.png" width="48%"></p>
+<p align="center"><img src="anh/bo-anh-1.png" width="32%"> <img src="anh/bo-anh-2.png" width="32%"> <img src="anh/bo-anh-3.png" width="32%"></p>
+<p align="center"><img src="anh/bo-anh-4.png" width="32%"> <img src="anh/bo-anh-5.png" width="32%"> <img src="anh/bo-anh-6.png" width="32%"></p>
 
 ## Phần mềm làm được gì?
 
