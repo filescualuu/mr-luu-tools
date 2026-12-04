@@ -6,7 +6,8 @@
 
 <p align="center">
   <a href="https://github.com/filescualuu/mr-luu-tools/releases/latest/download/MrLuuTools.zip"><b>⬇ TẢI PHẦN MỀM (Windows)</b></a> ·
-  <a href="https://t.me/ho_ngheo_tools">👥 Nhóm cộng đồng</a> ·
+  <a href="https://t.me/ho_ngheo_tools">👥 Nhóm Telegram</a> ·
+  <a href="https://zalo.me/g/n3yupvduyfz1tilamryn">💬 Nhóm Zalo</a> ·
   <a href="https://t.me/kich_hoat_key_mrluutool_bot">🔑 Bot nhận khoá</a>
 </p>
 
@@ -47,8 +48,19 @@ Mình làm nội dung và bán hàng online nhiều năm, ngày nào cũng phả
 
 Mỗi máy một khoá, dùng 6 tháng; gần hết hạn nhắn bot là được gia hạn miễn phí. Dữ liệu nằm trên máy của bạn, không gửi đi đâu.
 
+## Cộng đồng
+
+- 👥 Nhóm Telegram (cần vào để nhận khoá): https://t.me/ho_ngheo_tools
+- 💬 Nhóm Zalo (hỏi đáp, chia sẻ kinh nghiệm xây kênh): https://zalo.me/g/n3yupvduyfz1tilamryn
+
 ## Ủng hộ tác giả
 
-Phần mềm miễn phí hoàn toàn. Nếu thấy hữu ích, trong phần mềm có nút **"Mời tác giả cà phê"**, tuỳ tâm, không bắt buộc. ☕ Chia sẻ giúp mình tới những người đang xây kênh, bán hàng nhé. Cảm ơn cả nhà! ❤️
+Phần mềm miễn phí hoàn toàn. Nếu thấy hữu ích, mời tác giả ly cà phê, tuỳ tâm, không bắt buộc. ☕
+
+<p align="center"><img src="anh/qr-cafe.png" width="320" alt="Mã QR Techcombank 9929899999 - PHAM NGOC LUU"></p>
+
+<p align="center">Techcombank · <b>9929899999</b> · PHAM NGOC LUU · Nội dung: Cam on Mr Luu</p>
+
+Chia sẻ giúp mình tới những người đang xây kênh, bán hàng nhé. Cảm ơn cả nhà! ❤️
 
 `#MrLuuTools #PhanMemMienPhi #XayKenh #BanHangOnline #VideoAI #Affiliate #ToolsAllInOne`
