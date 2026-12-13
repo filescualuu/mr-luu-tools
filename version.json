@@ -1,6 +1,502 @@
 {
-  "version": "1.0.0",
-  "date": "2026-12-05",
-  "notes": "Bản 1.0.0: video AI nhân vật, chép công thức viral, bộ não AI, khoá 6 tháng.",
-  "url": "https://github.com/filescualuu/mr-luu-tools/releases/latest/download/MrLuuTools.zip"
+ "version": "1.1.1",
+ "date": "2026-12-13",
+ "notes": "Trực chat Zalo, Messenger (thử nghiệm) và chatbot gắn trang web: lúc rảnh quét tin khách 1 phút một lần, có khách nhắn thì 10 giây một lần, im 5 phút thì về 1 phút. Hạn mức trả lời tin nhắn tách riêng khỏi lượt đăng bài. Chủ shop tự gõ thì AI nhường. Có bản mới là phần mềm tự báo. Gồm cả bản 1.1.0: đăng YouTube bằng API chính thức, bảng Sẵn sàng, hạn mức tiền AI, một token Facebook thêm mọi Trang.",
+ "url": "https://github.com/filescualuu/mr-luu-tools/releases/latest/download/MrLuuTools-Setup.exe",
+ "patch": {
+  "base": "https://raw.githubusercontent.com/filescualuu/mr-luu-tools/main/update/f/",
+  "files": {
+   "affiliate.cp312-win_amd64.pyd": [
+    "46c411d4beae50a8a073bf10b1cb20a55dbcddcd4a5707905b49325b3f5bf7e9",
+    541696
+   ],
+   "affnet.cp312-win_amd64.pyd": [
+    "081448636657fdd717bd1daa892fddd168f7d89698a7b4fbdf5db08193b6ff88",
+    492544
+   ],
+   "afftrack.cp312-win_amd64.pyd": [
+    "e86b87132ab6d0ad120c261547b56fd85d9f613b43c3ef991bd3d43735f0e6a8",
+    619520
+   ],
+   "ai.cp312-win_amd64.pyd": [
+    "d620550c2a4d9669c8569a16bec5a63ca6275d3d5f8895311435d0f18e5c40a0",
+    729600
+   ],
+   "aiacc.cp312-win_amd64.pyd": [
+    "e751e3d260679b2abe83c0019c9cbd4dbe7f3fcbf68cf5ee4855587f6d9283f1",
+    726016
+   ],
+   "aispend.cp312-win_amd64.pyd": [
+    "ca554508eb00e9bead689ec675071a18e0221cb2d711fb1c18f2675b8a34ec8f",
+    463872
+   ],
+   "aivideo.cp312-win_amd64.pyd": [
+    "4cc7ac14119aab2a06a158bcd861f20f68e903eaaffe834641533e328704d4c4",
+    699392
+   ],
+   "apps.cp312-win_amd64.pyd": [
+    "da6d43cc49e7705571bc88d4f41f83d0875d41f0fc7c6fb14da9f34ebf04a88d",
+    555520
+   ],
+   "author.cp312-win_amd64.pyd": [
+    "e001ecd3deaed34bf284a42260fe549a289fb332a2acac44238e19a87fd9c7b9",
+    441344
+   ],
+   "author.json": [
+    "1073fed4e314636b470c8899e2040a8f8732a95a17b067c0aa2a634154c16b1c",
+    1304
+   ],
+   "autoedit.cp312-win_amd64.pyd": [
+    "3fda1b82797aa6f4047758a62a025a1f1f9bd64c5a5b089d22ae888153c0dfa2",
+    805888
+   ],
+   "autopilot.cp312-win_amd64.pyd": [
+    "9d357557b0eba7c2fb344bed83b4f6c26caa15c3640a7b5a283888035ae5d466",
+    601088
+   ],
+   "bio.cp312-win_amd64.pyd": [
+    "bf27d5fe86e741ef19d3d3bd9059400fc1689b4b285d07000e374cd50e0c6018",
+    464896
+   ],
+   "boot.cp312-win_amd64.pyd": [
+    "9f23c9458d62a4a417501769d98d167d48fcee518f5199b36180bb3b48d392ae",
+    467456
+   ],
+   "brain.cp312-win_amd64.pyd": [
+    "27c6814f30233f7204b07b1ca6e2155c3bf169a6bc16c5fa8323cb6d2dc3ddef",
+    633344
+   ],
+   "browser.cp312-win_amd64.pyd": [
+    "df7d75e9d6de3ea5bc61dbec4b7622b49a77e207c0dd9c6d5f797060a6ad9328",
+    864256
+   ],
+   "chatbrowser.cp312-win_amd64.pyd": [
+    "2fadefe74f4bb756e5684b7a699a0df885aa601db128e6c4b15438511f7e5d67",
+    507904
+   ],
+   "chromeopt.cp312-win_amd64.pyd": [
+    "01ed1adac152546aae5fa51beebb32f5a3f7f5b1777dd1b1f4402bae992a44f7",
+    408576
+   ],
+   "cliai.cp312-win_amd64.pyd": [
+    "9de972c0c31d1cdb71c314af6c1c333a673bb210401ee01ae424520bf9c32d8e",
+    525312
+   ],
+   "connectors.cp312-win_amd64.pyd": [
+    "9a562daea1806feaa43b118447798103351cbfa4f61466c4873cf02b0c8942f0",
+    739328
+   ],
+   "crash.cp312-win_amd64.pyd": [
+    "a3def3190ed126664e218418c254ba1b8a0c2f658e0b1bafa9d02101ce2d2757",
+    475136
+   ],
+   "crm.cp312-win_amd64.pyd": [
+    "80c8619e2507ddf52b292a789b00d58b37c4f8a3f0631617bd7364054ddcaa13",
+    652800
+   ],
+   "dangbai.cp312-win_amd64.pyd": [
+    "cbf7a4b7e93bc75729de676c831e54a23f459844a332ca79836819021329b034",
+    872960
+   ],
+   "db.cp312-win_amd64.pyd": [
+    "e7c2260d7ab92105fd855a1ae7940b6f7a59ea30f77b53d101becf2dc6d55621",
+    541184
+   ],
+   "dub.cp312-win_amd64.pyd": [
+    "569ab03eb5a0b6644f3e5c5db4bbb76d623261ce931945a23cffa1811aa158c8",
+    731648
+   ],
+   "ed25519.cp312-win_amd64.pyd": [
+    "533a58e477d9e42b38ffd8204a1bbf1852a66cdaef474613b94694e8f4e2174e",
+    448000
+   ],
+   "edit.cp312-win_amd64.pyd": [
+    "0a5dd03fde544469c3056f9a0ea0fe71cdb852687e4e8782c2cf6662646b2b4e",
+    620032
+   ],
+   "engage.cp312-win_amd64.pyd": [
+    "e64278ed8e1ded6545057b0e0df5bc6f0e4df59ea7d65c53010a6c50bad0eaa9",
+    699904
+   ],
+   "fetchvid.cp312-win_amd64.pyd": [
+    "a8d9ed0be39d739f50be733521e4e68f8a69df4351be59ede32495e08372b228",
+    670720
+   ],
+   "flows.cp312-win_amd64.pyd": [
+    "e3589f47abf2f8ad98fff183732339e4bacec308a24c9b333bafa1021055530f",
+    1011200
+   ],
+   "flowvid.cp312-win_amd64.pyd": [
+    "2d2650cf56e049a2c68c525744253117262476b47eb73ea766963e4339179b03",
+    590336
+   ],
+   "funnel.cp312-win_amd64.pyd": [
+    "9a67485ab4a8d66ebb1ff99a06ca370d952443e3147c5576068504ff52bc616a",
+    680448
+   ],
+   "gemini.cp312-win_amd64.pyd": [
+    "3a0b478a3d0c4e948ca23c669e2243077f4b1ad180ebe4b5239b79ae836f7b63",
+    487424
+   ],
+   "grow.cp312-win_amd64.pyd": [
+    "7a9d1a6fcf97b454fe83d2bed3d83b0d144a20125f16faca73bc51851f209873",
+    549376
+   ],
+   "HUONG-DAN.md": [
+    "dc578c9de24fb0614c28d2b7195304ddf4615b15bed1500f5fb6c3661937c4df",
+    96128
+   ],
+   "insights.cp312-win_amd64.pyd": [
+    "34d34821b57741b5ed168c892b43b9b4935f878d6f11ca572015d33e1a23a541",
+    653312
+   ],
+   "keyring.cp312-win_amd64.pyd": [
+    "9976b70735f307e930f8cf02e91e003a64bdb1f6f4888b4df976237fa2e832a4",
+    540672
+   ],
+   "layouts.cp312-win_amd64.pyd": [
+    "d3070caa2a203736b86cbbf085a83d9dba34058732ae2030ab8850688cd492bb",
+    567296
+   ],
+   "licbot.cp312-win_amd64.pyd": [
+    "80b3877cbf8343af2ef0d6279deeef45ddeb9f7573b3b312ba96e02fe4565c0c",
+    618496
+   ],
+   "license.cp312-win_amd64.pyd": [
+    "b36d0723e6eaecdc7a928fc739ea4050f960772ba19ee3d7ac8a1a802ceb148f",
+    502272
+   ],
+   "logo/mr-luu-tools-512.png": [
+    "b434cd4ae7d3f274424ad52ec0c43f3e95e14e603deb4716e757419a553584ee",
+    102490
+   ],
+   "logo/mr-luu-tools-ngang.png": [
+    "2e5a758fe926411f6b7ee01ec11019d40f476af1428e29d834800437852b9e11",
+    65486
+   ],
+   "logo/mr-luu-tools-ngang.svg": [
+    "fab53f630090af52ea6411a6230d51d11e09732eefb6752323cc565575095fa2",
+    1458
+   ],
+   "logo/mr-luu-tools.svg": [
+    "35f835ea29521d05a00b013fee15670326fc2bfc759dabbae456ebf70ce91b00",
+    1137
+   ],
+   "mltpack.cp312-win_amd64.pyd": [
+    "bc435dbfdb22019803f5e9adcc6aaef277576e604b3c7eb10280bcae9aede817",
+    388608
+   ],
+   "money.cp312-win_amd64.pyd": [
+    "44ad477ed673ac2a0c3cb04d39becd7e64de68663d0562d0ebe335ae81fa18a9",
+    520704
+   ],
+   "monitor.cp312-win_amd64.pyd": [
+    "b88b955278f4ed9668e0e21a4d4067302f4b75d563660f39f181854f7035bde5",
+    472576
+   ],
+   "mrluu.ico": [
+    "5d11ae239ba4b86e0c340f07ed34b57369b6df562266741b0c7c24adc03a788e",
+    136961
+   ],
+   "MrLuuTools.pyw": [
+    "4452412feb9fdceea6edbcbaf28d7a3d4de65922a326c6bf4468d01c265dc959",
+    330
+   ],
+   "museeng.cp312-win_amd64.pyd": [
+    "0cd6ed03e7192c2ed99881ebe7c0803b12cbc7a719b528cfb12274fe75b8ad0f",
+    488448
+   ],
+   "nightwrite.cp312-win_amd64.pyd": [
+    "0cf05c085d6ac6a6a5731eaec399effd79083a190c22262f01e75b867fdce840",
+    444928
+   ],
+   "oai.cp312-win_amd64.pyd": [
+    "9fc1a28c7fe05997eee496de270820fea34ad4eb175932a96b7d4ea2fdb2dd7d",
+    460800
+   ],
+   "pack.cp312-win_amd64.pyd": [
+    "58fb4954304806f0da0814ecdd970ef15ef8b9cb8070a817d1e334996e2309a3",
+    513024
+   ],
+   "parallel.cp312-win_amd64.pyd": [
+    "3d848909af7d45a6545410d0397a99ecc8b2c63cabfcd8f754f02dab0212f57f",
+    534016
+   ],
+   "phimcode.cp312-win_amd64.pyd": [
+    "ac6e7cea4afd7edd1cedfa1cbca14b309c82a6f0af67e218224f6c07a957340d",
+    634368
+   ],
+   "prep.cp312-win_amd64.pyd": [
+    "2ff263fa5730d6c23716a65943aa4747f383cdff373e18234e66bb4b11193cc1",
+    515072
+   ],
+   "qr.cp312-win_amd64.pyd": [
+    "75737d89fb18e10972c274d6f7a4ff9ba5cb673dcf7eac5c05de511a4826b21b",
+    684544
+   ],
+   "render.cp312-win_amd64.pyd": [
+    "7ac5c36986201725fcc4f87f30236db86839438682599e9d8478c115c84a8662",
+    608256
+   ],
+   "replies.cp312-win_amd64.pyd": [
+    "ed2d76bf3e5a7139820b257243079de46673e3b15e2ef0bf35d4924a46cef1ec",
+    431616
+   ],
+   "requirements.txt": [
+    "a37d2939e76e5d0de6a8f855fd1242b6bd9a80959f49c36c352ffa3c145262ec",
+    127
+   ],
+   "selflearn.cp312-win_amd64.pyd": [
+    "7d1e87fe0bd5011008a372da070bdf7a164785c275543ab00f2f90180461e788",
+    728576
+   ],
+   "separate.cp312-win_amd64.pyd": [
+    "8ea4364cb5f96c53d3558468ba4af088ba137adf520a8b303f6e378a7fc28b49",
+    516096
+   ],
+   "server.cp312-win_amd64.pyd": [
+    "a1c27bda1bfa0c45a6bba19ac73627ac438c82ee30d6fb5adcc32848d92276ac",
+    1421824
+   ],
+   "skills/01-hook-3-giay.mlt": [
+    "37ec84b7de85fa6b1b92e688616b97c848dcfca8755f31c19d5dff1236872376",
+    1093
+   ],
+   "skills/02-ban-nong-san.mlt": [
+    "72f8a816b6ddad89b0cfa6121ca6f7a9d4abc35729e999143e5110c1bfc1df90",
+    909
+   ],
+   "skills/03-phim-ngan-nhan-vat.mlt": [
+    "2dfd388173427146ea11f6f661e387e95e62d0324f4a94084bb1d49d3009d210",
+    875
+   ],
+   "skills/04-video-khong-loi.mlt": [
+    "d8eaa47ea6bf4570906aaa8dd6201a0e3a36fa7d16172628bb11fb258a945bed",
+    759
+   ],
+   "skills/05-cong-thuc-video-viral.mlt": [
+    "fc813f7f6403c42b665013956758b6637c92c1ad697b85352fad47e2ebe16451",
+    797
+   ],
+   "skills/06-bai-dang-ban-hang.mlt": [
+    "2a89e874c246a7cc6c8523cc44ac3660f0f7b88f1698583fc843cb64ee64b262",
+    732
+   ],
+   "skills.cp312-win_amd64.pyd": [
+    "a159e47127e9161e28c5f5e383eb41d74c6c76c70930e4b594249e1566013e66",
+    626176
+   ],
+   "sounds.cp312-win_amd64.pyd": [
+    "9d1450979af21bc53461f00f2020ab60763f6557f836a0a87106d4b2366e4280",
+    680960
+   ],
+   "staff.cp312-win_amd64.pyd": [
+    "d56b06b2d1906afdf6a5c6025688d8b40e92d8a9150a8de147a16f3ca6d9bcc2",
+    675840
+   ],
+   "static/about.js": [
+    "71ba4e786a8d1f081c25f40d5d4f0c07d7382d17a2c9055efe14cd5bfe022178",
+    35879
+   ],
+   "static/affiliate.js": [
+    "1758c859b6b0709cfdb0d8a0f17418e4eb905a9b04630bca88dfcd314358fba1",
+    13930
+   ],
+   "static/affnet.js": [
+    "f54eb80ed55c7c87aaffa71f6464685feaab82e581c4873b9a142781d204e25c",
+    13371
+   ],
+   "static/aiacc.js": [
+    "53cec4381c659bc686972487714f5ed2984ef027d0a30dc52e5c4373d29c9053",
+    28316
+   ],
+   "static/app.js": [
+    "b7d0be97f33483050a79781dffdb5014684ad2c3b3f52ccfa1c49952e29c1c18",
+    252165
+   ],
+   "static/author/avatar.jpg": [
+    "bb98ade2b8e5f51ff531690c6cb2f8fdc2dd183723c047931cd26de34f195dd6",
+    3711751
+   ],
+   "static/bio.js": [
+    "1c9f9e704277d72202fdcf19acb2c2ee7977dbad5b898e7fb1c993f76118c587",
+    3597
+   ],
+   "static/brain.js": [
+    "9df600d5cb0c48232a6431a71e552c69c4804d02069f397247097925f0dcda8c",
+    7301
+   ],
+   "static/chat-widget.js": [
+    "d1aad20d4bf21c89257b0704b0b1ab5bbae64ee5da89b3b09e81681e96a2acf8",
+    5767
+   ],
+   "static/crm.js": [
+    "aad5f67324cd8c42a1794d4b6149260774482a353b79457f5ed2d4a7c91c490c",
+    21962
+   ],
+   "static/flows.js": [
+    "8bfbc2c1e4af6716ce8157d1e5cf5fc8525fd52c6b1823d569bc88d21be4f808",
+    20661
+   ],
+   "static/index.html": [
+    "d76a210edaddacd16a03c210a1dd531c2f569c9362183a49e2924b549994a456",
+    12731
+   ],
+   "static/logo-full.svg": [
+    "fab53f630090af52ea6411a6230d51d11e09732eefb6752323cc565575095fa2",
+    1458
+   ],
+   "static/logo.svg": [
+    "35f835ea29521d05a00b013fee15670326fc2bfc759dabbae456ebf70ce91b00",
+    1137
+   ],
+   "static/night.js": [
+    "f5cb17c6dcd089779a72b8e19a8d3a511211e68fbf431581ca4b5ae95075b6fa",
+    7638
+   ],
+   "static/phim.js": [
+    "2d18b23c82694c851f9846beb1a6382ba7fa89023dca737cb0effb1c48a7e713",
+    9856
+   ],
+   "static/prep.js": [
+    "943e961dd9f7f45bed249e3173e5e156faeb9eb4414d6c7b1e80dfb569850b74",
+    3626
+   ],
+   "static/selflearn.js": [
+    "d2469a1c76a306a47a1bb4e3aef373ef4534ea11e33957cca241ea848984b760",
+    13829
+   ],
+   "static/skills.js": [
+    "a36b791a43850c073005e916806ff7618bc30bb0b7dc3e4f8c7eee6b52be9c3d",
+    11449
+   ],
+   "static/sounds.js": [
+    "957212e3ca30b8c382635defdaab08e43dac22efcb2781ac384ebde7585f9820",
+    13435
+   ],
+   "static/staff.js": [
+    "3782b0e3dbb61a1550485f18ce1303a13ea6f7cb3167430a608dab3c5e86e021",
+    16047
+   ],
+   "static/studio_pro.js": [
+    "f774c7d4b0e289ea93b5c7b88adbaf434f5df3fb5f0221f17863ff36bec7c90e",
+    10179
+   ],
+   "static/style.css": [
+    "c3f4ae6134fb2e951e6d343e10295646e8f197eda4506495ce219c42eebc12ea",
+    65009
+   ],
+   "static/today.js": [
+    "b5184aa1a34fc9cb88b0abb36eab413046f1abc1b04e466f2f1a8ebed0be70fe",
+    7791
+   ],
+   "static/topic.js": [
+    "a82bc49bc4b4e8c7ef212ef81382eb086ef2a6cf3f76180f9473447242bf88c8",
+    12883
+   ],
+   "static/topicwork.js": [
+    "858aa79ce373b65637d4d8450df3b362ee5cff664a88b725a6e30b22663bcbd2",
+    8765
+   ],
+   "static/viral.js": [
+    "9b0dc7d77fd20b98928e09ed9d1e166db0a3d1935574140b02d39bed26941a98",
+    7275
+   ],
+   "static/webchat.js": [
+    "2dfe7556ae027de0628fe3e5d7c87df552c5734306be164e8f7e5a3479db9b76",
+    3340
+   ],
+   "studio.cp312-win_amd64.pyd": [
+    "bcb271cb20e8696340d9366772d49cac1455ea85666fcfa1a719d00b69d2f47b",
+    752128
+   ],
+   "sysmon.cp312-win_amd64.pyd": [
+    "bcfe60f1097c356a633c51237cf2c0028b3841e4fe67302429aba5961b42559d",
+    451072
+   ],
+   "tgbot.cp312-win_amd64.pyd": [
+    "53b19ec09e30cfdd3cd8f379de164e3619712d737251d04ea5fb482f7cf13a34",
+    545280
+   ],
+   "today.cp312-win_amd64.pyd": [
+    "380855df2ecc709501c0870e6538fd1f747f4a383b7a9846b9e2ad8cdf0f4721",
+    507904
+   ],
+   "tools.cp312-win_amd64.pyd": [
+    "853be4da0f48c2a4d3f756eecdd8335ac56b4e3811c9da63854b10283a9bff96",
+    686592
+   ],
+   "topic.cp312-win_amd64.pyd": [
+    "19fbab46ae2cdc274edae57ae43689121dee3e067eb751c271132f917457537c",
+    667648
+   ],
+   "topicstats.cp312-win_amd64.pyd": [
+    "7366d9920233a396227662a557f05a9ef73ffc12401a728d17d96c033f7adfe7",
+    652288
+   ],
+   "topicwork.cp312-win_amd64.pyd": [
+    "b8e44c01195c6e151f6ba878b2280723f2f717738c005f4f0f18a55601bf2edb",
+    625664
+   ],
+   "truc_chat.cp312-win_amd64.pyd": [
+    "2be0e63ce1fbd7db6034cd91cb51d037511e76d35a78c3f5ed674ddf93eee0ed",
+    664576
+   ],
+   "updates.cp312-win_amd64.pyd": [
+    "f5204ac299b978307f60b5f8909b4252bc5a30deec289fd68e961ed6bcbe984e",
+    592896
+   ],
+   "version.txt": [
+    "c5752c93158aa0bc87f4665057b3d30a36b996345fc4250a69368f3ce46277ce",
+    5
+   ],
+   "videos.cp312-win_amd64.pyd": [
+    "389f679c98b61d3b9d1ccd00281d412ede14a20f8639ead3f7bf7f3f075a5448",
+    985600
+   ],
+   "vidgen.cp312-win_amd64.pyd": [
+    "e229275822d4c1ab9dc005b52a10e687d321aff17f054f23bd2c8b62a763e756",
+    495616
+   ],
+   "viral.cp312-win_amd64.pyd": [
+    "d7e394a63d653bc863a469761195a5633d316639006a1838ee713aad9c16350b",
+    481280
+   ],
+   "voice.cp312-win_amd64.pyd": [
+    "88b3d5026c1ebb8077ca9cbbf4caab631e766ed731bc8e0e0f8f3e293ae06f96",
+    677888
+   ],
+   "vstyle.cp312-win_amd64.pyd": [
+    "b157b1b1ec67796eb442a9c63a20aa4da99fdf4b3cd4f31b769e98dbcf20ca3c",
+    508928
+   ],
+   "webchat.cp312-win_amd64.pyd": [
+    "23276aa8cbd6565f1c3fdc201ebc27bcbbda973b0a50046a7e602d31bfef79d1",
+    473600
+   ],
+   "yt.cp312-win_amd64.pyd": [
+    "6d6da546ff7d5d9f9db750789b1b9c09ebae89901e56a112e5499e58be2c67ab",
+    563712
+   ],
+   "ytapi.cp312-win_amd64.pyd": [
+    "ec265cb18a475e51cda1b9c64a1921a5d65d1e2766b8c1ea5db32f600fd4f9d0",
+    547328
+   ]
+  },
+  "pip": [
+   "playwright",
+   "imageio-ffmpeg",
+   "openpyxl",
+   "pillow",
+   "edge-tts",
+   "yt-dlp",
+   "pyyaml",
+   "numpy",
+   "onnxruntime",
+   "anthropic",
+   "faster-whisper",
+   "vieneu"
+  ],
+  "sig": "eD2/2IKjBxNcJQrG7ufUKQJZW+OmuxDro63/fZer+pWkHCXhmVsQX1e8uAYUF208R4tyfIhVyiIMXJXxdPgiDg=="
+ }
 }

@@ -1,0 +1,6 @@
+import os, sys
+d = os.path.dirname(os.path.abspath(__file__)); os.chdir(d); sys.path.insert(0, d)
+for s in (sys.stdout, sys.stderr):  # Windows tieng Anh (cp1252) khong in duoc chu Viet: loi that 13/12/2026
+    try: s and s.reconfigure(encoding="utf-8", errors="replace")
+    except Exception: pass
+import boot; boot.main()

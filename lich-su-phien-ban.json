@@ -1,0 +1,17 @@
+{
+ "ban": [
+  {"version": "1.1.1", "date": "2026-12-13", "items": [
+   "Trực chat: lúc rảnh quét tin khách 1 phút một lần, có khách nhắn thì 10 giây một lần, im 5 phút thì về lại 1 phút",
+   "Kênh mới Zalo trả lời khách, Messenger (thử nghiệm), chatbot gắn vào trang web của anh em",
+   "Hạn mức trả lời tin nhắn tách riêng, không ăn vào lượt đăng bài",
+   "Chủ shop tự gõ trong một hội thoại thì AI nhường 30 phút"]},
+  {"version": "1.1.0", "date": "2026-12-13", "items": [
+   "Đăng YouTube bằng API chính thức của Google",
+   "Bảng Sẵn sàng hôm nay: kênh nào đăng được, khoá AI nào còn lượt",
+   "Hạn mức tiền AI: chạm mức thì tự quay về AI miễn phí",
+   "Dán một token Facebook là thêm mọi Trang",
+   "Hướng dẫn lấy khoá AI 3 bước có link, tự tải Chromium khi máy không có Chrome"]},
+  {"version": "1.0.0", "date": "2026-12-05", "items": [
+   "Bản đầu tiên: video AI nhân vật, chép công thức viral, bộ não AI, khoá dùng 6 tháng"]}
+ ]
+}

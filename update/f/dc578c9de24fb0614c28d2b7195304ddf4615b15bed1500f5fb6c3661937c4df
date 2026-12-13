@@ -1,0 +1,939 @@
+# Mr Lưu Tools: hướng dẫn sử dụng
+
+## Phần mềm này là gì
+
+Mr Lưu Tools gom việc **xây kênh** và **bán hàng online** vào một phần mềm chạy trên máy tính Windows. Chuỗi việc: tìm ý tưởng, viết kịch bản, làm video, hẹn giờ đăng, gom tin nhắn khách, theo dõi tới lúc chốt đơn, rồi đo xem bài nào ra lượt xem, bài nào ra tiền.
+
+Dữ liệu nằm trên máy bạn. Phần mềm miễn phí, cần khoá kích hoạt miễn phí theo mã máy (dùng thử 3 ngày trước).
+
+## Dành cho ai
+
+| Bạn là | Phần mềm giúp gì |
+|---|---|
+| **Người làm affiliate** (Shopee, Lazada, TikTok Shop) | Dán link sản phẩm là ra nhiều video bán hàng theo nhiều góc kể. Đếm click, đơn, hoa hồng theo từng video để biết video nào ra tiền. |
+| **Người xây kênh nội dung** (review phim, kể chuyện, mẹo hay) | Kịch bản theo công thức, giọng đọc, phụ đề, lồng tiếng video Trung sang Việt, cắt short, ghép video dài. Thống kê theo chủ đề tính cả video đăng tay. |
+| **Chủ cửa hàng, quán, hợp tác xã nhỏ** | Lịch đăng Fanpage, hộp thư gộp tin nhắn và bình luận, AI soạn sẵn câu trả lời, phễu khách 7 giai đoạn, báo cáo sáng gửi về Telegram. |
+| **Người làm nhiều chủ đề cùng lúc** | Mỗi chủ đề một bộ kênh (TikTok, YouTube, Facebook, nhóm Zalo), một bộ não AI riêng, một bảng việc. So các chủ đề với nhau trên một bảng. |
+| **Người muốn có nhân vật dẫn kênh** | KOL ảo với gương mặt, giọng, văn phong cố định, dùng xuyên suốt mọi video và bài viết. |
+
+**Không dành cho** việc nuôi nhiều tài khoản để lách luật, đăng dồn dập hay giả làm người lướt mạng. Phần mềm giữ mức 6 bài một giờ, 25 bài một ngày cho mỗi kênh. Bài để **nháp** cho bạn duyệt trước khi đăng. Phần mềm không tự bấm thích, không vượt mã kiểm tra (CAPTCHA), không đổi dấu vân tay trình duyệt.
+
+## Máy cần gì
+
+- Windows 10 hoặc 11, 64-bit. RAM 8 GB (16 GB nếu dựng video, lồng tiếng nhiều). Trống khoảng 5 GB ổ đĩa.
+- Lần cài đầu cần mạng và tải nhiều gói (giọng đọc, làm phim). Máy sạch mạng thường có thể mất tới khoảng 2 giờ (đo trong máy ảo sạch ngày 13/12/2026); máy mạnh, mạng nhanh thì ngắn hơn. Cứ để máy chạy, không cần ngồi canh.
+- **Google Chrome:** dùng để đăng TikTok, YouTube, Facebook cá nhân. Máy chưa có thì bộ cài tự tải từ google.com.
+- **Một AI** để dịch, lồng tiếng, viết bài. Không có AI nào thì không lồng tiếng được. Có hai cách miễn phí:
+  - **Gemini của Google (nên dùng):** vào aistudio.google.com/apikey, đăng nhập Gmail, bấm *Create API key*, dán vào *Cài đặt → AI*. Dịch tốt, nhanh. Gói miễn phí có giới hạn lượt mỗi phút và mỗi ngày; dán thêm khoá của Gmail khác thì phần mềm tự xoay vòng.
+  - **AI chạy trên máy (Ollama + Qwen):** bộ cài hỏi có cài không (mặc định có). Không cần khoá, không cần mạng khi dùng. Dịch kém hơn Gemini và chậm trên máy yếu: card đồ hoạ 4 GB dịch khoảng 10 câu mỗi phút. Máy có card dưới 6 GB thì bộ cài tải bản 3B (1,9 GB), từ 6 GB trở lên tải bản 7B (4,7 GB).
+  - Có tài khoản Claude, ChatGPT, DeepSeek… thì dán khoá ở *Cài đặt → AI*. Bật *dự phòng* để khi AI chính hết lượt, phần mềm tự chuyển sang AI khác.
+
+## Bắt đầu trong 15 phút
+
+1. **Cài:** mở `MrLuuTools-Setup.exe`. Windows báo "Windows protected your PC" thì bấm *More info* → *Run anyway*. Cài xong phần mềm tự mở ở `http://127.0.0.1:8788`, có lối tắt ngoài màn hình.
+2. **Kích hoạt:** vào nhóm Telegram của tác giả, chép *mã máy* trong phần mềm, dán vào bot nhận khoá, dán khoá bot trả về vào phần mềm. Chưa có khoá vẫn dùng thử được 3 ngày.
+3. **Nối AI:** ô *Chọn AI (miễn phí)* trong mục Bắt đầu: bấm cài AI trên máy, hoặc dán khoá Gemini ở *Cài đặt → AI*.
+4. **Nối kênh:** *Kênh & tài khoản*. Fanpage và Telegram nối bằng mã truy cập. TikTok, YouTube, Facebook cá nhân thì đăng nhập một lần trong Chrome của phần mềm.
+5. **Tạo chủ đề:** *Dự án & bộ não AI → + Dự án*. Điền sản phẩm, khách mục tiêu, gắn kênh. Dán tài liệu, nối thư mục hoặc kho Obsidian để AI viết đúng giọng.
+6. **Ra bài đầu tiên:** trang *Hôm nay* có mục **Bắt đầu trong 10 phút**: chọn mục tiêu, chọn AI, nối một kênh, tạo một nhân vật, ra video đầu tiên. Bước nào xong tự đánh dấu ✓.
+
+## Phần mềm làm được gì (theo thứ tự trên menu)
+
+Menu xếp theo đúng trình tự công việc, đi từ trên xuống. Rê chuột lên mục menu hay nút bấm là hiện giải thích.
+
+**Mở đầu**
+- **Hôm nay:** mọi việc trong ngày trên một danh sách: tin khách chưa trả lời, bài chờ duyệt, video dựng xong chưa đăng, khách đến hẹn. Xử lý xong thì tự gạch.
+- **Bảng điều khiển:** số liệu xây kênh và bán hàng 7 ngày, việc cần bạn làm.
+- **Quản lý chủ đề:** việc, tài khoản, lịch, nhật ký của từng chủ đề; việc nào đang chờ bạn duyệt.
+
+**1. Chuẩn bị nền tảng**
+- **Kênh & tài khoản:** nối Fanpage, TikTok, YouTube, Telegram, Zalo OA. Kiểm tra kênh, mở Chrome để đăng nhập.
+- **Dự án & bộ não AI:** mỗi dự án là một chủ đề, có sản phẩm, ưu đãi, giọng văn, kiến thức riêng. Có tab *Chủ đề 4 kênh* để giữ tên, tiểu sử, link nhóm Zalo giống nhau ở cả 4 nơi.
+- **Nhân vật KOL ảo:** ngoại hình, giọng, văn phong.
+- **Tài khoản AI:** quản lý nhiều tài khoản AI, mã 2FA, mỗi tài khoản một trình duyệt riêng.
+- **Bộ não AI:** nối kho Obsidian, thư mục tài liệu, trang web, Google Docs.
+
+**2. Tìm ý tưởng**
+- **Nghiên cứu YouTube:** từ khoá người Việt đang tìm, video đang nổi, soi kênh đối thủ.
+- **Trợ lý AI:** xu hướng mới, nghiên cứu trước khi đăng, lập kế hoạch N ngày.
+- **Chép công thức viral:** dán link video đang hot, phần mềm tách câu mở, nhịp cắt, độ dài cảnh, rồi làm video mới theo công thức đó cho sản phẩm của bạn. Chỉ học công thức, không chép nội dung.
+
+**3. Sản xuất nội dung**
+- **Nhân viên AI:** tuyển nhân viên AI theo vai trò (nội dung, khách hàng, vận hành), giao việc như nhắn tin cho người, dạy bằng lời dặn và bài mẫu, có sổ thu chi.
+- **Kho skill & viết kịch bản:** công thức bán hàng, phim ngắn nhiều tập, truyện, video viral. AI chọn công thức hợp chủ đề rồi viết.
+- **Giọng đọc & Video:** kể chuyện, video bán hàng, podcast, lồng tiếng video Trung sang Việt, dựng từ video thô, chia nhỏ thành short, ghép thành video dài YouTube. Giọng nam nữ ba miền, phụ đề tiếng Việt, nhạc nền.
+- **Phim viết bằng code:** AI viết code vẽ từng khung hình theo 100 kiểu (màu nước, khắc gỗ, game pixel, neon…), tự soạn nhạc, tự lồng tiếng, không cần quay. Cần Node.js và Claude Code.
+- **Video Affiliate · Kênh affiliate:** dán link Shopee, TikTok Shop là lấy tên, giá, ảnh, rồi tạo nhiều video theo nhiều góc kể. Kho link, mở nhanh trang affiliate từng sàn.
+- **Thư viện · Thư viện âm thanh · Tất cả bài:** mọi ảnh, video, nhạc, bài viết đã làm, lọc theo dự án và nhân vật.
+
+**4. Tự động & đăng**
+- **Luồng tự động:** 6 **luồng mẫu bấm nút** (video ngắn từ Trung Quốc, video dài YouTube, dán link, đăng lại Thư viện, video bán hàng, mỗi ngày 2 video): điền chủ đề rồi bấm *Tạo & chạy luôn*, không cần gõ lệnh. Muốn tự làm thì kéo thả khối hoặc gõ một câu lệnh: tìm video → lồng tiếng → chia nhỏ → gắn lời chào hàng → đăng. Video chỉ có nhạc, không có lời thì giữ tiếng gốc và đi tiếp.
+- **Tự động theo dự án:** mỗi dự án tự lên kế hoạch, viết bài, dựng video, chờ bạn duyệt rồi đăng, đo số liệu, rút bài học mỗi tuần.
+- **Lịch đăng · Hàng đợi đăng:** lịch tuần, tháng; trạng thái từng lượt đăng; tự thử lại khi lỗi.
+
+**5. Bán hàng**
+- **Hộp thư khách:** tin nhắn, bình luận từ Fanpage, Telegram, Zalo OA về một chỗ. AI chấm khách nóng và soạn sẵn câu trả lời, bạn bấm mới gửi.
+- **Tìm khách trong group:** lọc bài hỏi mua thật trong group, AI soạn bình luận, bạn duyệt từng cái.
+- **Phễu khách hàng:** 7 giai đoạn kéo thả, hồ sơ khách, việc tiếp theo, đơn hàng, nút nhắn Zalo.
+- **Trang link sản phẩm:** trang gom link mua, nút Zalo, nút gọi, để dán vào tiểu sử các kênh.
+
+**6. Đo & tối ưu**
+- **Thống kê kênh:**
+  - *Theo chủ đề*: số liệu công khai của kênh YouTube, TikTok, tính cả video đăng ngoài phần mềm, video vượt trội.
+  - *Theo tài khoản* và *Theo bài viết*: lượt xem, tương tác, giờ đăng tốt nhất.
+- **Tự học:** mỗi bài được so với mức thường của chính kênh đó. Bài vượt hoặc kém thì AI nêu lý do và ghi vào sổ kinh nghiệm. Bài sau AI viết theo sổ đó.
+- **Nội dung ra tiền:** nối bài → lượt xem → click → đơn → tiền, xếp hạng góc kể, sản phẩm, giờ đăng theo số tiền mang về.
+- **Báo cáo bán hàng** và **báo cáo sáng** gửi về Telegram mỗi ngày.
+
+**Hệ thống:** Cài đặt (khoá AI, giới hạn đăng, bot Telegram) · Công cụ bổ trợ (cài FFmpeg, giọng đọc, nhận dạng giọng nói) · Đa nhiệm & sức máy · Nhật ký.
+
+## Một ngày dùng phần mềm
+
+1. **Sáng:** đọc báo cáo sáng trên Telegram. Mở trang *Hôm nay*, làm hết danh sách: trả lời khách, duyệt bài AI viết đêm qua.
+2. **Làm nội dung:** chọn ý từ *Nghiên cứu YouTube* hoặc *Chép công thức viral* → viết kịch bản ở *Kho skill* → dựng ở *Giọng đọc & Video*.
+3. **Đăng:** Fanpage, Telegram hẹn giờ thẳng trong phần mềm. TikTok, Shorts, Reels bấm **📲 Chuẩn bị đăng**: có sẵn chú thích, hashtag, mở thư mục video và trang đăng, bạn kéo video vào.
+4. **Bán:** khách nhắn thì vào *Hộp thư khách*, khách nóng đưa vào *Phễu khách hàng*, chốt thì ghi đơn.
+5. **Cuối tuần:** xem *Thống kê kênh → Theo chủ đề* và *Nội dung ra tiền*. Làm thêm kiểu video vượt trội, bỏ kiểu kém.
+
+## Những điều phần mềm không làm
+
+- Không tự đăng nhập tài khoản mạng xã hội, không nhập mật khẩu hộ. Bạn đăng nhập một lần trong Chrome của phần mềm.
+- Không đọc được thời gian xem, tỉ lệ xem hết: số đó chỉ chủ kênh thấy trong trang quản lý của nền tảng.
+- Không tự đăng vào nhóm Zalo: nhóm Zalo không có cách nối chính thức. Phần mềm soạn bài, bạn dán.
+- Facebook không cho đọc số người theo dõi công khai: nhập tay một con số khi cần.
+
+---
+
+# Chi tiết từng phần
+
+## Chạy, tắt, tự bật cùng Windows
+
+Phần mềm quản lý mạng xã hội chạy trên máy này. Phần mềm **tự bật ẩn cùng Windows** (tệp `Mr Lưu Tools.vbs` trong thư mục Startup), nên bài hẹn giờ vẫn đăng và hộp thư vẫn tự quét khi máy bật. Mở giao diện bằng lối tắt **Mr Lưu Tools** trên Desktop, tệp **`Mo Mr Luu Tools.bat`**, hoặc vào `http://127.0.0.1:8788`. Chỉ một bản chạy được một lúc, nên mở nhiều lần cũng không đăng trùng.
+
+Muốn tắt hẳn: mở Task Manager, kết thúc `pythonw.exe`. Muốn bỏ tự bật: xoá `Mr Lưu Tools.vbs` trong `shell:startup`.
+
+## Bố cục theo quy trình (bản 05/12/2026)
+
+Menu xếp đúng thứ tự công việc, đi từ trên xuống. Rê chuột lên mục menu hay nút bấm sẽ hiện giải thích.
+
+| Khâu | Trang | Làm gì |
+|---|---|---|
+| 🏠 | **Bảng điều khiển** | Lượt xem, bài đã đăng (xây kênh); khách tiềm năng, doanh thu (bán hàng); việc cần anh làm |
+| 1 · Chuẩn bị nền tảng | Kênh & tài khoản · Dự án & bộ não AI · Nhân vật KOL ảo · **Tài khoản AI** | Nối kênh, dạy AI theo dự án, tạo nhân vật, quản lý tài khoản các dịch vụ AI |
+| 2 · Tìm ý tưởng | Nghiên cứu YouTube · Trợ lý AI | Xu hướng, đối thủ, ý tưởng |
+| 3 · Sản xuất nội dung | **Kho skill & viết kịch bản** · Giọng đọc & Video · **Phim viết bằng code** · Thư viện · Tất cả bài | Viết kịch bản theo skill, dựng video, phim 100 kiểu không cần quay, quản lý ảnh/video |
+| 4 · Tự động & đăng | Luồng tự động · Tự động theo dự án · Lịch đăng · Hàng đợi đăng | Việc lặp lại chạy tự động |
+| 5 · Bán hàng | Hộp thư khách · Tìm khách trong group · Phễu khách hàng | Không sót khách, theo dõi đơn |
+| 6 · Đo & tối ưu | Thống kê kênh · Báo cáo bán hàng | |
+| Hệ thống | Cài đặt · Công cụ bổ trợ · **Đa nhiệm & sức máy** · Nhật ký · Hướng dẫn | |
+
+Góc phải dưới cùng hiện **CPU, RAM, GPU, VRAM** đang dùng (cập nhật 3 giây một lần); bấm vào đó để mở trang Đa nhiệm.
+
+## ☀️ Hôm nay (trang mở đầu)
+
+Mở phần mềm là vào trang **Hôm nay**. Trang gom mọi việc trong ngày vào một danh sách: tin khách chưa trả lời, bài chờ duyệt, video dựng xong chưa đăng, khách đến hẹn, khách im lặng, báo cáo affiliate cần nhập, bài viết đêm đã xong…
+- Xử lý xong thì việc tự gạch đi. Bấm ô tròn để tự gạch nếu muốn để sau; có việc mới cùng loại thì nó hiện lại.
+- Ba con số trên cùng: **người theo dõi** tăng trong 7 ngày (các kênh nối API), **affiliate** (click, đơn, hoa hồng từ báo cáo anh nhập), **doanh thu** 7 ngày (đơn đã chốt).
+- Ô 💡 gợi ý việc nên làm tiếp, lấy từ trang *Nội dung ra tiền*.
+
+## 📖 Tự học (rút kinh nghiệm từ bài thật)
+
+Trang `#/tu-hoc` (mục *Đo & tối ưu*) có 3 thẻ:
+
+- **Mổ xẻ bài**: mỗi bài được đo sau 24 giờ và 7 ngày rồi so với **mức thường của chính kênh đó** (trung vị 60 ngày). Gấp 1,5 lần trở lên là *vượt*, dưới 0,6 lần là *kém*. Bài vượt hoặc kém thì AI nêu lý do cụ thể (câu mở, chủ đề, độ dài, giờ đăng, định dạng, lời kêu gọi, nhịp cắt video) và ghi bài học vào sổ.
+  - Fanpage, X, Threads đo qua API. TikTok, YouTube, Facebook cá nhân đọc số **công khai** từ link bài bằng yt-dlp: không đăng nhập, không tải video.
+  - Bài đăng qua trình duyệt (TikTok, Facebook cá nhân): đăng xong phần mềm tự mở danh sách nội dung TikTok Studio hoặc trang cá nhân Facebook, tìm bài có chữ đầu trùng bài vừa đăng rồi lưu link. Phần mềm chỉ đọc trang, không bấm thích hay cuộn dạo. TikTok còn xử lý video thì thử lại sau 20 phút, tối đa 3 lần, mỗi lần cách 2 giờ. Vẫn không tìm được thì anh dán link bài (Chia sẻ → Sao chép liên kết).
+  - Bài chữ trên Facebook cá nhân thường không đọc được số: bấm **Nhập số tay**.
+  - Thời gian xem và tỷ lệ xem hết chỉ chủ tài khoản thấy, phần mềm không có số này.
+- **Sổ kinh nghiệm**: mỗi bài học có loại *Nên / Tránh*, bài làm bằng chứng và độ tin cậy. Bài áp dụng bài học mà vượt mức thường thì độ tin cậy tăng, kém thì giảm. Anh có thể ghim (AI luôn theo), sửa, tắt, xoá hoặc tự ghi bài học (bắt đầu ở 60%).
+- **Phân tích link**: dán link bất kỳ, kể cả video viral của kênh khác. AI đọc số công khai, nói vì sao bài chạy, rút công thức và gợi ý ý tưởng cho kênh của anh. Phần mềm chỉ học công thức, không chép nội dung. Tick *Phân tích sâu* thì phần mềm tải video về để đếm nhịp cắt và nghe lời (chỉ video dưới 10 phút). Bài học lấy từ link vào sổ ở mức tin cậy 20%.
+
+Khi viết bài, AI dùng các bài học đang bật có độ tin cậy từ 25% trở lên, cùng mọi bài học đã ghim. Lịch tự động cho khoảng 80% số bài áp dụng bài học, ghi chú bài là *Áp dụng bài học #…*. Khoảng 20% còn lại là bài *Thử nghiệm* góc mới để học thêm. Phần mềm tự đo và mổ xẻ mỗi 30 phút, tối đa 3 bài mỗi lượt để tiết kiệm lượt AI.
+
+## 💰 Nội dung ra tiền
+
+Trang `#/ra-tien` nối chuỗi **bài/video → lượt xem → click → đơn → tiền** cho 7, 30 hoặc 90 ngày. Phần mềm xếp hạng góc kể, sản phẩm, giờ đăng, nhân vật, loại nội dung và kênh theo số tiền mang về (chưa có tiền thì theo lượt xem mỗi bài), rồi đưa ra lời khuyên làm gì tiếp. Click và đơn lấy từ báo cáo affiliate (mã `mlt…`); doanh thu lấy từ đơn của khách trong Phễu khách hàng.
+
+## 🎬 Bố cục dựng video
+
+Ở Xưởng video có ô **Bố cục dựng**: *Tự chọn* (video bán hàng chọn theo góc kể), *Cổ điển* (ảnh full khung, phụ đề karaoke), *Chữ động theo lời* (chữ to hiện theo từng từ đang đọc), *Ảnh sản phẩm nổi* (tự cắt nền ảnh sản phẩm), *So sánh trước – sau*, *Thẻ review có giá* (tên + giá + nút MUA NGAY). Tất cả dựng trên máy bằng FFmpeg, không tốn lượt, không tốn phí.
+
+## 📲 Chuẩn bị đăng TikTok / Shorts / Reels
+
+Ba nền tảng này không cho phần mềm ngoài đăng hộ một cách an toàn, nên phần mềm **chuẩn bị sẵn** để anh tự đăng trong 1 phút:
+1. Bấm **📲 Chuẩn bị đăng** trong khung soạn bài, hoặc trên video đã dựng xong ở Xưởng.
+2. Chọn tab TikTok / Shorts / Reels: có sẵn chú thích, hashtag (lấy theo tên sản phẩm, chủ đề), tiêu đề (Shorts), link. Bấm để chép.
+3. **📂 Mở thư mục** chứa video, **Mở trang đăng** của nền tảng, kéo video vào, dán chú thích.
+- Có khoá AI thì chú thích do AI viết; không có thì dùng mẫu. Bấm **Viết lại** để viết bản khác.
+
+## 💬 Nhắn Zalo, báo bình luận, bớt phụ thuộc group
+
+- Trong Hộp thư khách và Việc hôm nay của Phễu khách, khách có số điện thoại thì có nút **💬 Nhắn Zalo**: phần mềm chép sẵn lời nhắn rồi mở Zalo với số đó, anh chỉ việc dán và gửi.
+- Cài đặt → **Báo về điện thoại khi có bình luận mới**: bình luận trên kênh của anh cũng báo qua Telegram như tin nhắn (bật sẵn).
+
+## 🔗 Trang link sản phẩm (link-in-bio)
+
+Menu **Bán hàng → Trang link sản phẩm**: một trang gom link mua, nút Zalo và nút gọi điện, dán vào phần tiểu sử TikTok, Facebook, Instagram, YouTube.
+1. Điền tên trang, giới thiệu, số điện thoại/Zalo, chọn màu, tích các sản phẩm từ Kho link.
+2. **Lưu và xuất trang** → có tệp `index.html` trong thư mục dữ liệu `bio`. Bấm **Xem thử** để xem.
+3. Kéo cả thư mục `bio` vào **Netlify Drop** (miễn phí) để có địa chỉ riêng, dán địa chỉ đó vào tiểu sử các kênh.
+- Link mua gắn mã `mltbio`, nên khi nhập báo cáo affiliate anh biết bao nhiêu click/đơn đến từ trang này. Trang không có mã theo dõi nào khác.
+
+## 🧭 Hướng dẫn lần đầu
+
+Máy mới chưa thiết lập xong thì trang Hôm nay tự mở **Bắt đầu trong 10 phút**: chọn mục tiêu (xây kênh / affiliate / bán hàng) → nối một kênh → tạo một nhân vật → ra video đầu tiên. Bước nào xong tự đánh dấu ✓. Mở lại bằng nút **Hướng dẫn** ở trang Hôm nay.
+
+## 🌙 Viết đêm
+
+AI trên máy (Ollama) viết chậm, cỡ 10 phút một kịch bản trên card 4 GB. Trang Hôm nay → **🌙 Viết đêm**: gõ mỗi dòng một chủ đề, chọn viết thành bài Facebook / kịch bản video ngắn / chú thích, chọn dự án (để AI dùng giọng văn và kiến thức của dự án), bấm **Xếp vào đêm nay**.
+- Phần mềm viết trong khung **22h–6h**, mỗi chủ đề thành một **bài nháp** chờ anh duyệt. Không tự đăng.
+- Sáng ra, việc "bài AI viết đêm qua đã xong" hiện ở trang Hôm nay. Bài lỗi thì bấm **Thử lại**.
+- Cần gấp thì bấm **▶ Viết ngay** (máy sẽ bận trong lúc viết). Đã dán khoá AI (Gemini, Claude…) thì dùng khoá đó, nhanh hơn.
+
+## 🔗 Chủ đề 4 kênh (TikTok + YouTube + Facebook → nhóm Zalo)
+
+Mỗi **Dự án** là một chủ đề. Mở **Dự án & bộ não AI → chọn dự án → tab 🔗 Chủ đề 4 kênh**:
+- **Bảng tổng:** người theo dõi và số lượt đăng 7 ngày của TikTok, YouTube, Facebook; số thành viên nhóm Zalo (anh nhập tay mỗi lần xem).
+- **Nhận diện chung:** tên, tiểu sử, ảnh đại diện, link và tên nhóm Zalo, câu mời vào nhóm. Đổi một thứ thì dấu "đã cập nhật" ở cả 4 nơi bị bỏ, để anh sửa đủ 4 nơi rồi tích lại.
+- **Đã cập nhật trên từng nơi?** Phần mềm không đọc được hồ sơ TikTok / YouTube / Zalo, nên anh tự xem rồi tích. Dấu tích hết hạn sau 30 ngày.
+- **Kiểm tra đồng bộ:** báo thiếu link Zalo, chưa gắn kênh, nơi chưa xác nhận, video đã lên nền tảng này mà thiếu nền tảng kia, video chưa có link nhóm Zalo. Bật *Báo chỗ lệch ở trang Hôm nay* để thấy ngay mỗi sáng.
+- **Đăng 1 video ra 3 nền tảng:** chọn video đã dựng, gõ ý chính, bấm *Soạn mô tả 3 nền tảng* (AI hoặc mẫu). Sửa mô tả từng nơi (YouTube: dòng đầu là tiêu đề), bình luận ghim mời vào nhóm Zalo đã điền sẵn. Để trống giờ là lưu **nháp**; chọn giờ là hẹn giờ cả 3 nơi cùng lúc.
+- **Nhóm Zalo:** nhóm không có cách nối chính thức để phần mềm tự đăng. Bấm *Soạn bài tổng hợp tuần* để có bài gom link các video 7 ngày qua, chép rồi dán và ghim trong nhóm.
+
+## 💬 Dùng Meta AI không cần khoá API
+
+Vào **Cài đặt → AI → AI chính**, có hai cách:
+
+**Cách 1: Chat web trên trình duyệt (miễn phí).** Dùng được Meta AI, Muse, ChatGPT, Gemini, Claude. Mỗi khi anh bấm một việc cần AI, bảng *Hỏi Meta AI* hiện ở góc màn hình:
+1. Bấm *Chép câu hỏi và mở Meta AI*, sang đó Ctrl+V rồi Enter.
+2. AI viết xong thì bấm nút chép ở khối trả lời.
+3. Quay lại Mr Lưu Tools. Phần mềm tự nhận nếu trình duyệt được phép đọc bộ nhớ tạm; không thì bấm *Dán câu trả lời*.
+
+Mỗi câu hỏi có một mã riêng, câu trả lời phải mang đúng mã đó. Dán nhầm câu của việc khác hoặc câu bị cắt thì phần mềm báo, không nhận bừa. Việc chạy ngầm (tự trả lời khách, chấm điểm khách) không dùng cách này, phần mềm chuyển sang AI dự phòng.
+
+**Cách 2: Muse Code (gói tháng của Meta).** Tự chạy ngầm, không phải dán. Mở PowerShell gõ `irm https://dev.meta.ai/install.ps1 | iex`, rồi `muse login`. Cần mua gói Muse Code trong Trung tâm tài khoản Meta.
+
+## 🗂 Quản lý chủ đề
+
+Menu **Quản lý chủ đề** (ngay dưới *Bảng điều khiển*) gom mọi chủ đề về một trang:
+- **Thẻ từng chủ đề:** số việc chờ anh, đang làm, chưa làm. Bấm thẻ để xem chủ đề đó.
+- **Việc chờ anh:** mọi việc của mọi chủ đề đang cần anh duyệt hoặc đã quá hạn. Trang *Hôm nay* cũng nhắc.
+- **Công việc:** thêm, sửa, xoá, đổi trạng thái. **Tài khoản, Lịch sắp tới, Nhật ký:** chỉ xem.
+
+Trang này đọc thẳng các tệp `CONG-VIEC.md`, `TAI-KHOAN.md`, `LICH.md`, `NHAT-KY.md` trong thư mục của chủ đề và tự đọc lại mỗi phút. Sửa việc trên trang là sửa vào `CONG-VIEC.md`. Thêm chủ đề: bấm *Thêm chủ đề*, chọn dự án và thư mục.
+
+## 🔑 Kích hoạt phần mềm
+
+Phần mềm miễn phí nhưng cần **khoá kích hoạt theo mã máy**: chép *mã máy* ở màn hình kích hoạt → mở bot Telegram của tác giả → dán mã máy → bot trả khoá `MLT1-…` → dán khoá vào phần mềm. Khoá chỉ đúng với máy đó. Máy của tác giả tự kích hoạt.
+
+Tác giả: tạo một bot mới ở @BotFather, dán mã bot ở trang **Tác giả & Mời cà phê → Máy chủ cấp khoá**. Bot chỉ chạy trên máy có khoá ký riêng (`%USERPROFILE%\.mrluu\license_signing.key`, tuyệt đối không chia sẻ tệp này).
+
+Luật của bot cấp khoá:
+- **Phải vào nhóm cộng đồng** của tác giả mới nhận được khoá. Chưa vào thì bot gửi nút *Vào nhóm* và nút *Tôi đã vào nhóm, cấp khoá* để kiểm tra lại.
+- **Khoá dùng 6 tháng.** Ngày hết hạn nằm ngay trong khoá (`MLT2-YYYYMMDD-…`) và được ký, không sửa được. Còn 14 ngày phần mềm nhắc; hết hạn thì màn hình kích hoạt hiện lại, gửi lại mã máy cho bot để nhận khoá gia hạn (dữ liệu giữ nguyên). Gia hạn sớm thì ngày còn lại được cộng nối tiếp. Khoá cũ `MLT1` cấp trước 05/12/2026 dùng tới 05/06/2027.
+- **Mỗi máy chỉ một khoá**, gắn với tài khoản Telegram xin đầu tiên. Tài khoản khác xin khoá cho máy đó bị từ chối. Một tài khoản xin tối đa 5 máy mới mỗi ngày.
+- Tin nhắn trả khoá là **ảnh VietQR mời cà phê kèm khoá** (người nhận tự nhập số tiền).
+- **Báo cáo cho tác giả**: mỗi khoá mới kèm tổng số khoá đã cấp, bản tổng kết 21:00 hằng ngày, gõ `/baocao` để xem bất cứ lúc nào.
+
+Cài cho tác giả (trang Tác giả → Máy chủ cấp khoá):
+1. Gửi `/tacgia <mã xác nhận>` cho bot (mã hiện trong thẻ, dùng một lần) để bot nhận anh là tác giả và gửi báo cáo về.
+2. Thêm bot vào nhóm (nếu là kênh thì cho bot làm quản trị viên). Đã làm bước 1 thì mã nhóm tự điền; không thì gõ `@tennhom` hoặc mã `-100…`.
+3. Dán **link mời vào nhóm** và tên nhóm, bấm *Lưu nhóm*. Màn hình kích hoạt của người dùng sẽ có thêm bước *Tham gia nhóm*.
+
+## ☕ Tác giả, mời cà phê, phiên bản
+
+- Trang **Tác giả & Mời cà phê** (nút ở chân menu): thông tin người làm phần mềm, cách gửi tặng.
+- **Mã QR chuyển khoản VietQR** do phần mềm tự tạo trên máy từ *Ngân hàng + Số tài khoản* tác giả nhập ở **Sửa thông tin tác giả**. Không ghi sẵn số tiền: người chuyển tự nhập, quét bằng app ngân hàng nào cũng được.
+- **Phiên bản**: chân menu ghi số phiên bản; phần mềm tự kiểm tra bản mới 12 giờ một lần (đường dẫn `version.json` tác giả đặt ở Sửa thông tin tác giả) và báo khi có bản mới.
+
+## 🧠 Bộ não AI (Obsidian, thư mục, web)
+
+Menu **1 · Chuẩn bị nền tảng → Bộ não AI**.
+
+- **Nối nguồn**: kho Obsidian, thư mục tài liệu (md, txt, docx, html; pdf khi cài thêm gói `pypdf`), trang web, Google Docs / Sheets để chế độ ai có link cũng xem được. NotebookLM: xuất ghi chú ra tệp rồi thêm thư mục đó.
+- Phần mềm cắt tài liệu thành đoạn và lập chỉ mục tìm kiếm **trên máy**. Mỗi lần AI viết (bài, kịch bản, trả lời khách…), phần mềm lấy các đoạn liên quan nhất đưa kèm cho AI, tối đa số chữ anh chọn.
+- **Dùng cho**: nguồn chung cho mọi dự án, hoặc chỉ một dự án.
+- **Thử tra kho**: gõ một câu như khi nhờ AI, xem AI sẽ được đọc những đoạn nào.
+- Tự quét lại mỗi ngày: thư mục chỉ đọc tệp mới hoặc đã sửa, trang web 7 ngày một lần. Bấm *Bỏ* chỉ gỡ nguồn khỏi bộ não, không xoá tệp.
+- Lưu ý: khi dùng AI trên mạng (Gemini, Claude…), các đoạn được chọn gửi kèm yêu cầu tới nhà cung cấp đó. Ollama thì mọi thứ ở trên máy.
+
+## 🎁 Chia sẻ phần mềm cho cộng đồng (tác giả)
+
+**Công cụ bổ trợ → Bộ cài .exe cho cộng đồng** (chỉ hiện trên máy tác giả): dịch toàn bộ mã sang mã máy bằng Nuitka rồi đóng `MrLuuTools-Setup-<phiên bản>.exe` trong thư mục *Mr Luu Tools - chia se*.
+
+- Bộ cài không còn mã nguồn Python, chỉ có tệp mã máy (.pyd), giao diện, skill, thông tin tác giả. Không có dữ liệu, tài khoản, khoá AI, khoá ký hay hồ sơ trình duyệt; tự dừng nếu lẫn tệp riêng tư.
+- Người dùng bấm đúp bộ cài: phần mềm cài vào `%LOCALAPPDATA%\Programs\MrLuuTools`, cài Python 3.12 từ bộ cài đóng kèm (không cần winget, không tải Python từ mạng), các gói (FFmpeg có sẵn trong gói imageio-ffmpeg), Chrome nếu máy chưa có, tạo lối tắt ngoài màn hình và tự bật cùng Windows.
+- Ra bản mới: tăng `SOURCE_VERSION` trong `updates.py`, chạy `python dong-goi-exe.py "--ghi-chu=Có gì mới"`. Lệnh này đóng bộ cài **và** chuẩn bị bản tự cập nhật trong thư mục *github* (kho tệp `update/f/` đặt tên theo mã băm + `version.json` có chữ ký của tác giả). Đẩy thư mục *github* lên GitHub là mọi máy tự nhận bản mới; đăng bộ cài lên Releases với tên `MrLuuTools-Setup.exe` cho người cài mới.
+- **Kiểm tra tự động trước khi đóng gói** (`kiem-tra.py`, `dong-goi-exe.py` tự chạy; có lỗi thì không đóng gói).
+  - Kiểm tra gồm: biên dịch mọi tệp Python và JavaScript, mọi đường dẫn `#/trang` có trang thật, gói cần thiết nạp được khi chạy như pythonw.
+  - Sau đó chép phần mềm sang thư mục tạm với **dữ liệu trống** (giống máy mới cài) và bật máy chủ thử ở cổng 8799. Máy chủ thử gọi mọi API đọc, rồi mở từng trang bằng Chrome chạy nền và bắt lỗi JavaScript.
+  - Dữ liệu thật không bị đụng tới. Mất khoảng 40 giây.
+  - Chạy riêng: `python kiem-tra.py` (thêm `--nhanh` để bỏ phần mở trang).
+  - `kiem-tra.py` và `dong-goi-exe.py` là công cụ của tác giả, không vào bộ cài hay gói chia sẻ.
+- **Tự cập nhật** (bản đã cài): mỗi máy đọc `version.json` 12 giờ một lần, kiểm chữ ký của tác giả (sai chữ ký thì bỏ qua), chỉ tải tệp đã đổi và kiểm mã băm từng tệp. Bản mới được áp dụng khi mở lại phần mềm: tự làm lúc 2–5 giờ sáng nếu máy rảnh (không dựng video, không gửi bình luận), hoặc người dùng bấm **Cập nhật ngay** ở trang Tác giả. Chạy ổn 60 giây thì xác nhận; không mở được thì tự quay về bản cũ và không tải lại bản lỗi đó. Tắt được ở trang Tác giả.
+- **Báo lỗi**: phần mềm tự ghi lỗi (gộp lỗi giống nhau) ở trang Tác giả → *Lỗi phần mềm*. Báo cáo đã che tên thư mục người dùng, email, số điện thoại, khoá. Người dùng bấm **Sao chép báo cáo** → **Mở bot** → dán và gửi; bot cấp khoá nhận tin bắt đầu bằng `#baoloi`, lưu lại và chuyển cho tác giả (tối đa 5 báo cáo mỗi người mỗi ngày). Không có gì tự gửi đi.
+- Khác với **Đóng gói chuyển máy** (gói cả dữ liệu và khoá của anh để chuyển sang máy anh khác, phải giữ kín).
+
+## 🔐 Tài khoản AI (hàng trăm tài khoản)
+
+Menu **1 · Chuẩn bị nền tảng → Tài khoản AI**.
+
+- **Thêm hàng loạt**: dán danh sách, mỗi dòng một tài khoản `email|mật khẩu|mã 2FA|cookie` (thiếu cột nào để trống; cũng nhận Tab hoặc `email:mật khẩu`). Phần mềm kiểm tra từng dòng trước khi nhập: mới, đã có, trùng, lỗi.
+- **Mã hoá**: mật khẩu, 2FA, cookie mã hoá bằng khoá của tài khoản Windows trên máy này. Chép phần mềm sang máy khác thì không đọc được.
+- **Mỗi tài khoản một trình duyệt riêng** (hồ sơ ở `datai_profiles\<số>`): bấm **Mở**; cookie đã dán được nạp ở lần mở đầu. Chọn trình duyệt (Chrome, Edge, Brave, Cốc Cốc hoặc tệp .exe khác) cho từng dịch vụ ở **Dịch vụ & trình duyệt**, hoặc cho từng tài khoản ở **Sửa**.
+- **2FA**: bấm nút *2FA* để lấy mã 6 số (tự chép, đếm ngược 30 giây). Nút chìa khoá chép mật khẩu, bấm vào email để chép email.
+- **Lọc & thao tác hàng loạt**: theo dịch vụ, nhóm, trạng thái (Dùng tốt / Cần đăng nhập / Hết lượt / Bị khoá / Tạm nghỉ), cookie sắp hết hạn, chưa mở lần nào; sắp xếp *Ít dùng nhất* để xoay vòng. Chọn nhiều (giữ Shift để chọn cả đoạn) rồi: mở / đóng trình duyệt, đặt trạng thái, nhóm, trình duyệt, chuyển dịch vụ, ghi chú, xuất, làm sạch hồ sơ, xoá.
+- Số cửa sổ mở cùng lúc theo mức ở **Đa nhiệm & sức máy**.
+
+## ⚙ Đa nhiệm & sức máy
+
+Menu **Hệ thống → Đa nhiệm & sức máy**. Mỗi loại việc có hàng đợi riêng nên nhân vật A đang vẽ 50 ảnh thì video khác vẫn dựng, bài vẫn viết.
+
+- **Chế độ chạy**: *Tiết kiệm* (máy mượt để anh làm việc khác), *Cân bằng* (mặc định), *Tối đa* (để máy chạy qua đêm).
+- **Số việc cùng lúc** cho: video dựng, ảnh AI vẽ, luồng tự động, cửa sổ trình duyệt tài khoản AI. Để *Tự động* thì phần mềm tính theo RAM trống, số nhân CPU; hoặc tự đặt số.
+- **Ưu tiên thấp cho FFmpeg** (bật sẵn): Windows nhường máy cho việc anh đang làm, video vẫn dựng đều.
+- **Chỉ dựng video ban đêm** (máy yếu): video bấm dựng ban ngày vẫn vào hàng đợi, ghi "Chờ tới 22:00", tới 22:00–6:00 máy mới dựng.
+- **AI trên máy (Ollama)**: chọn model theo card đồ hoạ. Card dưới 6 GB (vd GTX 1050 Ti 4 GB) nên dùng **qwen2.5:3b** (1,9 GB, nằm gọn trong card nên trả lời nhanh hơn nhiều); card 6 GB trở lên dùng **qwen2.5** (7B, viết tốt hơn). Model chưa có thì bấm chọn, phần mềm hỏi rồi tải nền ở Công cụ bổ trợ. Máy mới cài chưa chọn gì thì phần mềm tự chọn theo card.
+
+## 📚 Kho skill & viết kịch bản
+
+Menu **3 · Sản xuất nội dung → Kho skill & viết kịch bản**.
+
+- Kho gom skill từ: bộ skill riêng của phần mềm (thư mục `skills\`), iMuse, mẫu ý tưởng iCast, bộ skill dựng video, skill Claude trên máy. Phần mềm **đọc tại chỗ**, không chép nội dung của phần mềm khác vào đây; khi chia sẻ phần mềm chỉ kèm bộ skill riêng. Thêm thư mục của anh ở **Nguồn skill**.
+- **Viết bằng skill**: ghi mục đích thật cụ thể, chọn dạng (video ngắn, phim ngắn, câu chuyện, quảng cáo, bài đăng, podcast, bộ prompt), độ dài, nhân vật; chọn tối đa 3 skill hoặc để AI tự chọn. Kết quả chép được hoặc tạo bài ngay.
+- Khi dựng video ở **Giọng đọc & Video**, mục *Kịch bản → Skill viết kịch bản* mặc định *Tự chọn skill hợp chủ đề*.
+- Chất lượng phụ thuộc AI đang dùng: AI trên máy (Ollama) chậm và kém hơn Claude / Gemini / ChatGPT.
+
+## 🎞 Phim viết bằng code (100 kiểu phim)
+
+Menu **3 · Sản xuất nội dung → Phim viết bằng code**. AI tự viết code vẽ từng khung hình, tự soạn nhạc, tự lồng tiếng: không quay, không cần AI tạo video. Kiểu phim lấy từ thư viện **Lemo-Opuscar** của Lemomo (LemoLab): màu nước, tranh khắc gỗ, game pixel, neon, bản vẽ kỹ thuật, mô hình 3D…
+
+- **Cần trên máy**: Node.js 20+ (nodejs.org, bản LTS), Python 3.11+, FFmpeg, và **Claude Code đã đăng nhập gói Claude** (xem *Tài khoản AI*). Trang tự kiểm và hiện ✓ / ✗ từng thứ.
+- **Lần đầu**: bấm **Tải thư viện và cài**. Máy tải thẳng từ GitHub của tác giả (khoảng 120 MB) rồi cài gói, mất vài phút. Máy đã có sẵn thư viện thì bấm **Dùng thư mục có sẵn**. **Cập nhật thư viện** lấy bản mới nhất, giữ gói đã cài.
+- **Dựng**: chọn một kiểu (xem ảnh mẫu), ghi chủ đề thật cụ thể, chọn thời lượng, khung hình, ngôn ngữ, giọng nữ / nam / không lời → **Dựng phim**. Xong phim tự vào **Thư viện**. Bấm **Mở thư mục** để xem toàn bộ tệp của phim.
+- **Tốn kém**: mỗi phim khoảng 30–60 phút và tốn nhiều lượt gói Claude; mỗi lần dựng một phim. *Claude Opus* đẹp nhất, *Claude Sonnet* tiết kiệm hơn. Kiểu có dấu ✦ cần thêm một công cụ vẽ ảnh AI riêng.
+- **Giấy phép**: phim bạn làm ra là của bạn, dùng thương mại được. Thư viện là của tác giả: tài liệu theo CC BY-NC 4.0 (không bán, không đóng gói lại), mã theo MIT. Phần mềm **không chép** thư viện vào bộ cài. Không dùng nhân vật Clawd, logo, giao diện của thương hiệu khác trong phim.
+
+## 🎛 Trình tạo video chuyên nghiệp
+
+Ở **Giọng đọc & Video**, các mục gập mở:
+- **Âm thanh & giọng nói**: có lời / chỉ nhạc (nhân vật không nói, chữ ngắn trên màn hình) / chỉ lời; tiếng Việt hoặc tiếng Anh; nam / nữ; vùng giọng; cách nói; tốc độ.
+- **Kịch bản**: khuôn kịch bản, câu mở 3 giây, nhịp cảnh, skill, link mua / affiliate.
+- **Hình ảnh**: 15 phong cách, ánh sáng, bảng màu, cỡ cảnh, góc máy, bối cảnh, trang phục, điều cần tránh.
+- **Dựng & hậu kỳ**: khung hình, chuyển động máy, màu phim, chuyển cảnh, kiểu và vị trí phụ đề, logo.
+- Lưu bộ lựa chọn thành mẫu để dùng lại.
+
+## Điều khiển qua Telegram
+
+Sau khi dán mã bot báo tin và mã cuộc trò chuyện ở **Cài đặt → Hộp thư thông minh**, bot vừa báo tin vừa nhận lệnh (chỉ nghe đúng cuộc trò chuyện đó, lệnh cũ hơn 10 phút bỏ qua):
+
+- `/baocao` — báo cáo hôm qua · `/choduyet` — từng bài tự động đang chờ, có nút **✅ Duyệt / ⏭ Bỏ qua** · `/khach` — khách đang chờ, có nút **✅ Gửi câu AI soạn / 👁 Đã xem**.
+- Tin báo khách mới cũng kèm sẵn các nút đó. Gửi từ Telegram vẫn tính giới hạn 6 lượt/giờ, 25 lượt/ngày.
+- Dùng bot riêng cho báo tin; nếu trùng bot của kênh Telegram bán hàng thì phần nhận lệnh tự tắt.
+
+## Tự thử lại khi đăng lỗi
+
+Bài đăng lỗi tạm thời (mạng, máy chủ nền tảng bận) được tự thử lại **một lần** sau 15 phút. Chỉ áp dụng cho kênh API hoặc lỗi mạng rõ ràng; kênh trình duyệt lỗi giữa chừng thì không tự thử lại để tránh đăng trùng. Lỗi đăng nhập, bị chặn thì không thử lại.
+
+## Chức năng
+
+| Màn hình | Làm gì |
+|---|---|
+| Tổng quan | Thẻ từng kênh, bài sắp đăng, hoạt động gần đây |
+| Xây kênh kiếm tiền | Dự án kênh (kiếm tiền từ nội dung / bán sản phẩm / giới thiệu dịch vụ): AI lập chiến lược, việc cần làm, kế hoạch nội dung có kịch bản video, số liệu và tiến độ tới mốc kiếm tiền |
+| Xu hướng mới | AI tìm trên Internet chủ đề, định dạng, trend và thay đổi chính sách mới nhất theo lĩnh vực |
+| Lịch đăng | Lịch tuần/tháng; bấm ô trống để tạo bài vào giờ đó; cột bản nháp |
+| Tạo bài | Nội dung chung + nội dung riêng cho từng kênh (AI viết bản phù hợp từng nền tảng); cảnh báo quá độ dài; nút **Giờ trống tiếp theo**; **+ Chữ ký**; mục **Sau khi đăng**: bình luận đầu tiên, plug, lặp lại |
+| Tất cả bài / Hàng đợi | Trạng thái từng lượt đăng, link bài, lỗi, chạy lại |
+| Nghiên cứu trước khi đăng | AI gợi ý khách mục tiêu, góc nội dung, hook, hashtag, giờ đăng |
+| Trợ lý AI | Lên kế hoạch N ngày → lưu nháp/hẹn giờ hàng loạt; chuyển 1 bài cho nhiều nền tảng |
+| Tin nhắn / Bình luận | Hộp thư chung Fanpage, Telegram, Zalo OA; nút AI gợi ý; trả lời chỉ gửi khi bấm |
+| Tìm khách trong group | Quét group 30 ngày, AI giữ bài hỏi thật (loại chia sẻ/tặng/rao) hoặc lọc theo từ khoá, AI soạn câu trả lời, anh duyệt từng cái rồi phần mềm gửi lần lượt |
+| Kênh & tài khoản | Thêm, kiểm tra, mở Chrome để đăng nhập, cho chạy lại khi bị tạm nghỉ |
+| Cài đặt | Giới hạn lượt/giờ, lượt/ngày (mặc định 6/giờ, 25/ngày); giãn cách bình luận; chữ ký; RSS; số giờ tự nghỉ khi bị chặn (0 = chạy tiếp); khoá Claude; giọng thương hiệu; bật thông báo trên máy tính |
+
+## Xây kênh kiếm tiền
+
+1. **Xây kênh kiếm tiền → + Dự án kênh**: tên, mục tiêu (nội dung / bán sản phẩm / dịch vụ), lĩnh vực, sản phẩm, khách mục tiêu, nguồn lực; chọn nền tảng (Facebook, TikTok, YouTube, X, Threads) và gắn các kênh đã kết nối.
+2. **✦ AI lập chiến lược**: định vị, gợi ý tên kênh, tiểu sử từng nền tảng, ảnh đại diện/bìa, trụ cột nội dung, phễu bán hàng, lộ trình, chỉ tiêu 30 ngày, điều cần tránh, và danh sách việc cần làm (đánh dấu khi xong).
+3. **✦ Tìm xu hướng**: Claude tìm trên Internet (cần khoá Claude; Ollama chỉ dựa trên hiểu biết sẵn có).
+4. **Kế hoạch nội dung**: chọn số ngày → AI viết nội dung cho từng nền tảng, video có câu mở và kịch bản quay → sửa → **Đưa vào lịch**. Bài chữ có thể hẹn giờ luôn; bài video lưu nháp có giờ dự kiến, quay/dựng xong (iMuse, iCast, bộ skill dựng video…) thì mở bài, thêm video, bấm Hẹn giờ.
+5. **Tiến độ**: nhập số liệu hằng tuần (hoặc **Lấy tự động** cho Fanpage, X, Threads) để xem % tới mốc kiếm tiền của từng nền tảng. Điều kiện kiếm tiền ghi kèm nguồn, kiểm tra ngày 04/12/2026; nền tảng hay đổi nên luôn xem lại trong trang quản lý của nền tảng.
+
+## ⚡ Tự động hoá: vòng khép kín theo dự án
+
+Vào **Tự động hoá**, bật cho từng dự án. Cứ 10 phút phần mềm kiểm tra một lần và tự chạy vòng sau:
+
+1. **Lên kế hoạch** khi lịch phía trước còn dưới 2 ngày. Kế hoạch 3–14 ngày (mặc định 7), dựa trên chiến lược, xu hướng và bài học từ số liệu.
+2. **Viết bài** bằng bộ não AI của dự án. Nếu bật A/B, mỗi tài khoản cùng nền tảng nhận một câu mở đầu khác nhau, để biết câu nào ăn khách.
+3. **Làm video** cho các mục video:
+   - **iCast**: miễn phí, giọng đọc kèm phụ đề.
+   - **iMuse**: video AI, tốn lượt Flow, giới hạn số video mỗi ngày.
+   - **Không**: anh tự quay rồi gắn video.
+4. **Chờ anh duyệt** (mặc định; Telegram báo khi có bài chờ). Hoặc chọn chế độ **AI tự hẹn giờ đăng**.
+5. **Đăng** theo giờ trong kế hoạch, vẫn giữ giới hạn 6 lượt/giờ, 25 lượt/ngày của từng kênh.
+6. **Đo** lượt xem, thích, bình luận, chia sẻ sau 1 giờ, 24 giờ và 7 ngày.
+7. **Gom khách**: AI trả lời, khách vào **Khách hàng & đơn**, quá 24 giờ chưa chốt thì nhắc anh.
+8. **Học mỗi tuần**:
+   - AI rút bài học từ bài tốt và bài kém, rồi ghi vào bộ não dự án;
+   - tự đổi khung giờ đăng sang 3 giờ hiệu quả nhất (cần ít nhất 8 bài có số liệu);
+   - mỗi ngày AI viết lại một bài điểm cao đã đăng trên 45 ngày để đăng lại.
+
+Sau bước 8, vòng quay lại bước 1.
+
+Nút **Lên kế hoạch ngay**, **Chạy một vòng** và **Học từ số liệu** dùng khi không muốn chờ.
+
+**Chưa tự động được:**
+- Cắt video dài thành nhiều short: dùng bộ skill cắt short. Anh đưa video vào `D:\EDIT VIDEO CLAUDE\VIDEO-GOC` rồi nhờ em.
+- Số liệu của Facebook cá nhân, Group, TikTok, YouTube: các kênh này đăng qua trình duyệt nên chưa đo được.
+
+## 📊 Thống kê
+
+**Theo chủ đề** (bảng đầu trang, thêm 12/12/2026): so các chủ đề với nhau, **tính cả video đăng ngoài phần mềm** (tự đăng tay, đăng từ máy khác).
+- Mở **⚙ Link kênh** dưới tên chủ đề, dán link trang kênh YouTube (`https://www.youtube.com/@tenkenh`), TikTok (`https://www.tiktok.com/@tenkenh`), Facebook. Bấm **Lưu link**, rồi **↻ Đọc số liệu kênh** để lấy số ngay.
+- Phần mềm đọc trang kênh **công khai** bằng yt-dlp, mỗi ngày 1 lần sau 7 giờ sáng: không đăng nhập, không tải video. Lấy được danh sách video, lượt xem, thích (YouTube đọc chi tiết 12 video mới mỗi lần), người theo dõi YouTube.
+- **TikTok hay chặn đọc trang kênh.** Khi chip TikTok báo ⚠, dán link **1 video bất kỳ** của kênh vào ô *Link 1 video TikTok*: phần mềm lấy mã kênh từ video đó để đọc. TikTok không cho biết số người theo dõi theo cách này.
+- **Facebook** không cho đọc kiểu này: nhập tay *Số người theo dõi hôm nay*. Thành viên nhóm Zalo vẫn nhập ở Quản lý chủ đề.
+- Cột: Theo dõi (kèm tăng/giảm trong kỳ), Video mới, Xem video mới (lượt xem của video đăng trong kỳ), Xem tăng (lượt xem cả kênh tăng thêm, cần ít nhất 2 ngày đọc), Tương tác, Zalo, Bài qua app, Khách / chốt.
+- Bấm tên chủ đề để xem **chi tiết**: biểu đồ lượt xem tăng mỗi ngày, 5 video nhiều xem nhất, **video vượt trội** (lượt xem ≥ 2 lần mức giữa của chính kênh đó, cần mỗi kênh từ 5 video) và danh sách video đăng trong kỳ.
+- Đọc lỗi thì giữ số của lần đọc được gần nhất, rê chuột lên chip để xem lý do. Phần mềm không tự đoán số.
+- Báo cáo sáng có thêm mỗi chủ đề một dòng (24 giờ qua).
+
+**Theo tài khoản**, chọn khoảng 7, 30 hoặc 90 ngày:
+- người theo dõi và mức tăng/giảm (Fanpage, X, Threads, Telegram; lấy mỗi ngày);
+- số bài, lượt xem, thích, bình luận, chia sẻ;
+- tỉ lệ tương tác và điểm trung bình;
+- số khách và đơn chốt;
+- giờ đăng tốt nhất.
+
+**Theo bài viết**: xếp theo điểm, kèm số khách mỗi bài mang về.
+
+**Biểu đồ theo ngày**: lượt xem và lượt tương tác.
+
+Điểm bài được tính như sau: thích + 2 × bình luận + 3 × chia sẻ + lượt xem / 100.
+
+## Khách hàng & đơn
+
+Khách có điểm cao, để lại số điện thoại hoặc hỏi mua tự vào danh sách, đi qua các giai đoạn **Mới → Đang tư vấn → Đã chốt / Không mua**:
+- Anh trả lời khách thì khách tự chuyển sang **Đang tư vấn**.
+- Khi chốt, anh nhập giá trị đơn.
+- Trang này cho biết **kênh nào, bài nào ra tiền**. Bài mang về khách được tính từ bình luận dưới bài.
+
+## Báo cáo sáng & sức khoẻ kênh
+
+**Báo cáo sáng**: mỗi sáng (8 giờ, đổi được ở Cài đặt) phần mềm gửi về Telegram và máy tính:
+- hôm qua đăng gì, lỗi gì;
+- tin nhắn mới, khách mới, đơn chốt và doanh thu;
+- bài tốt nhất tuần;
+- việc hôm nay: bài đã hẹn, bài chờ duyệt.
+
+**Sức khoẻ kênh**: 6 giờ/lần phần mềm kiểm tra các kênh. Anh nhận báo khi kênh hỏng và khi kênh hoạt động lại, không báo lặp. Các lỗi được kiểm tra:
+- token hết hạn hoặc bị thu hồi;
+- hai lần đăng liền lỗi đăng nhập;
+- kênh bị chặn.
+
+## Chi phí AI
+
+- Chấm điểm và phân loại tin nhắn (việc nhiều, đơn giản) dùng **Claude Haiku 5.5**, rẻ hơn Opus nhiều.
+- Viết bài, chiến lược, kế hoạch và bài học dùng **Claude Opus 5.5**.
+- Phần hướng dẫn và bộ não dự án được lưu đệm (prompt caching), nên các lần gọi liên tiếp rẻ hơn.
+
+## Bộ não AI theo dự án (Dạy AI)
+
+Mỗi dự án trong **Xây kênh kiếm tiền** gom một nhóm kênh, ví dụ dự án Xanh gồm 5 tài khoản Facebook và 3 tài khoản TikTok. Mỗi dự án có **bộ não AI riêng** ở tab **🧠 Dạy AI**. Bộ não gồm:
+- giọng văn và cách xưng hô;
+- quy tắc nên / không được;
+- kiến thức tư vấn riêng;
+- bài mẫu văn phong (có nút lấy từ bài đã đăng);
+- ví dụ hỏi → đáp.
+
+Mọi việc AI làm cho kênh thuộc dự án đều dùng bộ não đó:
+- viết bài, đổi giọng, chuyển nền tảng;
+- soạn trả lời và chấm điểm khách;
+- soạn bình luận group;
+- lập chiến lược và kế hoạch.
+
+Kênh không thuộc dự án nào dùng cài đặt AI chung.
+
+**Tự học:** câu trả lời anh tự gửi cho khách (kể cả khi sửa từ bản AI soạn) và bình luận group anh duyệt được lưu thành ví dụ. Mỗi dự án giữ 300 ví dụ mới nhất, và AI đọc 14 ví dụ mỗi lần. Bấm 📌 để ghim ví dụ hay, AI luôn đọc ví dụ ghim trước. Câu AI tự gửi không được tính, để AI không tự học lại chính nó.
+
+**Thử hỏi như khách:** gõ câu khách hay hỏi để xem AI chấm điểm và trả lời thế nào, rồi sửa bộ não cho đến khi vừa ý.
+
+## ✨ Video AI nhân vật (miễn phí)
+
+Xưởng video → tab **✨ Video AI nhân vật**. Nhân vật (KOL ảo) cử động, cầm sản phẩm như quay thật, giữ gương mặt theo ảnh mẫu.
+
+- **Miễn phí, tự chọn máy:** mỗi cảnh phần mềm thử lần lượt
+  1. **iMuse** (đang mở trên máy, cổng 8095) — dùng các tài khoản Muse anh đã thêm trong iMuse.
+  2. **Google Flow** — tài khoản Google của anh, lượt miễn phí hằng ngày (mỗi clip 8 giây ≈ 10 tín dụng; vẽ ảnh 0 tín dụng). Lần đầu bấm **🔑 Mở Google Flow để đăng nhập** rồi đăng nhập trong cửa sổ Chrome hiện ra. Lần đầu tải ảnh mẫu, Google hỏi *Quyền sử dụng hình ảnh* — anh tự đọc và bấm **Tôi đồng ý**.
+  3. Không máy nào làm được video → vẽ **ảnh** (iMuse / Flow, miễn phí) rồi cho chuyển động nhẹ.
+  4. Vẫn không được → xưởng **dựng trên máy** (ảnh + giọng + phụ đề), không cần mạng AI.
+- Tick/bỏ tick **dùng iMuse**, **dùng Google Flow** ngay trên form. **Gemini Omni** là API **trả phí** (~0,07 USD/giây) — tắt sẵn, chỉ bật nếu anh chấp nhận tốn tiền.
+- **Nhập:** ý tưởng, nhân vật (ảnh mẫu), dự án, phong cách, số cảnh (tối đa 8), khung 9:16 / 16:9, ảnh sản phẩm, link mua.
+- **Âm thanh:** *Giọng đọc* (phần mềm đọc lời, lồng lên cảnh — chắc nhất cho tiếng Việt; lời dài hơn clip thì clip tự chậm lại cho vừa), *Nhân vật tự nói* (chỉ Gemini Omni làm khớp môi), *Chỉ nhạc*.
+- Phần mềm viết kịch bản, tạo các cảnh, nối, gắn phụ đề, chuẩn âm lượng, làm ảnh bìa rồi lưu vào Thư viện (tick *Tạo bài* để có bài nháp kèm video). Nhật ký ghi rõ cảnh nào làm bằng máy nào.
+- **Tự động hoá:** trong Tự động theo dự án chọn công cụ video **Video AI nhân vật**. Lượt Flow mỗi ngày có hạn — đặt số bài video/ngày vừa phải; hết lượt thì phần mềm tự chuyển sang cách miễn phí kế tiếp.
+
+## Dựng video bằng iMuse (tuỳ chọn)
+
+Mở một bài có kịch bản (vd bài video từ Kế hoạch nội dung) → mục **Kịch bản video** → chọn phong cách, khung (9:16 cho TikTok/Shorts/Reels, 16:9 cho YouTube dài), số cảnh (mỗi cảnh 8 giây), giọng → **Dựng video**. iMuse (phải đang mở, cổng 8095) viết phân cảnh, dựng từng cảnh bằng tài khoản Google Flow của iMuse rồi ghép phim; Mr Lưu Tools hỏi tiến độ mỗi phút, xong thì tải video về và **tự gắn vào bài**. Sau đó chỉ cần chọn kênh và bấm Hẹn giờ. Cảnh nào lỗi thì mở iMuse dựng lại cảnh đó rồi bấm **Kiểm tra lại**.
+
+## Phối hợp iCast, iTube, iContent
+
+- **iCast** (cổng 8080, miễn phí, giọng đọc trên máy) — trong ô video của bài, chọn một trong ba việc:
+  - **Đọc kịch bản thành video**: ảnh nền là ảnh đầu tiên của bài, có sóng âm và phụ đề.
+  - **Lồng tiếng** video trong bài bằng kịch bản.
+  - **Tự dịch + thuyết minh** video trong bài sang tiếng Việt.
+
+  Xong thì video tự gắn vào bài; ở hai việc lồng tiếng, video mới thay video cũ. Cần bật iCast → Cài đặt → Trợ lý AI và tạo một khoá; Mr Lưu Tools tự đọc khoá trên máy, không lưu lại.
+- **Lấy video từ iContent / iCast / iMuse**: chọn video thành phẩm có sẵn trong `D:\Dữ liệu AI` (vd video Trung → Việt đã dịch ở iContent) và gắn thẳng vào bài.
+- **iTube** (cổng 8777): trang Xu hướng mới → **Gợi ý từ khoá** người Việt đang tìm trên YouTube, dùng cho tiêu đề, mô tả, hashtag.
+- iMail chưa chạy trên máy nên chưa nối.
+
+## Khách tiềm năng: không sót khách
+
+Mỗi lần quét hộp thư (mặc định 10 phút), các tin nhắn và bình luận mới từ Fanpage, Telegram, Zalo OA, X và Threads được xử lý theo 4 bước:
+1. **Lọc bằng luật**, chạy cả khi chưa có AI:
+   - số điện thoại;
+   - từ khoá hỏi giá hoặc muốn mua (giá, ship, đặt, còn hàng, ib…);
+   - khiếu nại;
+   - rác: link quảng cáo, vay tiền… Tin rác tự chuyển vào mục Rác.
+2. **AI chấm điểm 0–100** và đọc cả các tin trước trong cùng cuộc trò chuyện. AI:
+   - phân loại: muốn mua, hỏi giá, cần hỗ trợ, khiếu nại, khen, rác;
+   - tóm tắt nhu cầu và lấy số điện thoại;
+   - soạn câu trả lời **chỉ dựa trên “Kiến thức tư vấn”** trong Cài đặt;
+   - đánh dấu **Cần anh xử lý** khi thiếu thông tin, gặp khiếu nại hoặc khách bực.
+3. **Cách trả lời** (Cài đặt):
+   - **Tắt**: chỉ lọc và báo.
+   - **AI soạn sẵn** (khuyên dùng): anh đọc rồi bấm gửi.
+   - **AI tự trả lời**: chỉ tự gửi khi khách muốn mua, hỏi giá hoặc cần hỗ trợ, AI chắc chắn và tin không cần người xử lý.
+
+   Khách nhắn nhiều tin liền thì chỉ trả lời một lần. Mọi lần trả lời tính vào giới hạn 6 lượt/giờ, 25 lượt/ngày của kênh; hết lượt thì để lại cho anh.
+4. **Báo tin** về khách từ ngưỡng điểm trở lên (mặc định 60) và tin cần anh xử lý:
+   - **góc màn hình máy tính**, chạy cả khi không mở giao diện;
+   - **Telegram**: tạo bot riêng ở @BotFather, dán mã bot ở Cài đặt, nhắn /start cho bot rồi bấm **Tự lấy** và **Gửi thử thông báo**.
+
+Trang **Khách tiềm năng** xếp tin cần xử lý lên đầu, rồi theo điểm. Nút **↻ Chấm lại** cho AI chấm và soạn lại một tin. Tin có sẵn trước khi bật tính năng này không bị chấm lại.
+
+**Kiến thức tư vấn càng đủ thì AI càng ít phải báo anh.** Nên ghi:
+- sản phẩm và giá;
+- khuyến mãi đang chạy;
+- phí và vùng giao hàng;
+- giờ mở cửa và địa chỉ;
+- đổi trả;
+- câu hỏi hay gặp.
+
+## Nhiều tài khoản, proxy, cookie
+
+- Mỗi tài khoản là một kênh riêng ở trang **Kênh & tài khoản** (nút **+ Thêm tài khoản** hoặc các nút thêm nhanh). Tài khoản qua trình duyệt có hồ sơ Chrome riêng, đăng nhập một lần là nhớ.
+- **Proxy riêng** cho từng tài khoản: nhập khi thêm/sửa kênh (`http://user:pass@host:port`, `host:port:user:pass` hoặc `socks5://host:port` không mật khẩu). Bấm **Xem IP** để chắc proxy đang chạy. Group dùng chung phiên của kênh FB cá nhân thì dùng proxy của kênh đó.
+- **Giới hạn riêng** lượt/giờ, lượt/ngày cho từng tài khoản (tài khoản mới nên thấp).
+- **Nạp cookie**: xuất cookie bằng tiện ích Cookie-Editor ở trình duyệt đang đăng nhập rồi dán vào; cookie được nạp vào hồ sơ Chrome của kênh, phần mềm không lưu bản sao.
+- Hạn chế bị quét: một proxy cố định cho mỗi tài khoản (dân cư/4G Việt Nam), tài khoản mới đăng ít và tương tác tay vài ngày trước, không đăng nội dung y hệt lên nhiều tài khoản cùng lúc. Không có cách nào bảo đảm tuyệt đối.
+
+## AI: 5 loại, mỗi loại nhiều khoá
+
+Cài đặt → AI. Chọn **AI chính** trong: Google Gemini, DeepSeek, OpenAI (ChatGPT), Meta Muse, Claude, hoặc Ollama trên máy. Mỗi loại có một khung riêng:
+
+- **Thêm khoá**: mỗi dòng một khoá (mỗi khoá một tài khoản). Bấm **Lưu cài đặt** rồi **Kiểm tra khoá** để xem khoá nào dùng được và danh sách model.
+- Phần mềm dùng một khoá tới khi hết lượt hoặc hết tiền, rồi tự chuyển sang khoá kế tiếp. Khoá đang nghỉ tự được dùng lại khi hết hạn nghỉ. Mỗi khoá hiện trạng thái và số lượt hôm nay, có nút Xoá; khoá chỉ hiện 4 số cuối.
+- **Dự phòng** (bật sẵn): khi mọi khoá của AI chính đều không dùng được, phần mềm chuyển sang loại AI khác đã có khoá, theo thứ tự Gemini → DeepSeek → OpenAI → Meta → Claude.
+- Việc cần tra Internet (xu hướng, chiến lược kênh) ưu tiên Claude hoặc Gemini, vì hai loại này tự tìm được.
+- Model đổi được trong ô Model. Mặc định:
+  - Gemini: `gemini-3.8-flash` / `gemini-3.5-flash-lite`
+  - DeepSeek: `deepseek-flash`
+  - OpenAI: `gpt-6.1-terra` / `gpt-6-luna`
+  - Meta: `muse-spark-1.3`
+  - Claude: Opus 5.5 / Haiku 5.5
+
+Lưu ý:
+- Gói ChatGPT Plus/Pro và Claude Pro/Max **không** dùng làm khoá API được. Khoá API phải lấy ở platform.openai.com và console.anthropic.com, trả theo lượt dùng.
+- Khoá Gemini **cùng một dự án Google dùng chung hạn mức**. Gói miễn phí của Google có thể dùng nội dung gửi lên (kể cả tin nhắn khách) để cải thiện sản phẩm của họ.
+- Máy chủ DeepSeek ở Trung Quốc.
+- Tin khách có thông tin nhạy cảm thì nên dùng khoá trả phí.
+
+## 🎬 Giọng đọc & Video (thay iCast)
+
+Trang **Sản xuất → Giọng đọc & Video** làm video và giọng đọc ngay trong Mr Lưu Tools, không cần mở iCast hay iMuse.
+
+Sáu loại việc:
+- **Video kể chuyện / chia sẻ**: mỗi dòng ý tưởng là một video. Chọn kiểu (kể chuyện, mẹo, vlog, tin tức), độ dài, nhân vật dẫn.
+- **Video bán hàng**: mỗi dòng một sản phẩm (tên, mô tả, công dụng thật), có thể ghi giá và chọn ảnh sản phẩm. Cảnh cuối là lời mời mua.
+- **Podcast 2 người**: chọn người A và người B (nhân vật). Mỗi người đọc bằng giọng riêng. Ra tệp mp3 và video có sóng âm, phụ đề, ảnh người đang nói.
+- **Đọc thành tiếng**: dán bài, ra tệp mp3.
+- **Lồng tiếng video**: xem mục riêng bên dưới.
+- **Huấn luyện giọng**: xem mục riêng bên dưới.
+
+Cách một video được làm:
+1. AI viết kịch bản theo cảnh, bằng giọng nhân vật nếu có chọn nhân vật.
+   - Chưa có khoá AI thì tích **Tôi tự viết lời**: dòng đầu ngắn là tít, mỗi đoạn là một cảnh.
+2. Đọc lời từng cảnh.
+3. Lấy ảnh cho từng cảnh:
+   - AI vẽ, giữ đúng gương mặt nhân vật (cần khoá Gemini đã bật thanh toán, hoặc khoá OpenAI);
+   - hoặc ảnh mẫu nhân vật và ảnh trong Thư viện;
+   - hoặc ảnh anh tự chọn.
+4. Dựng video:
+   - ảnh chuyển động nhẹ, tít mở đầu, tên kênh ở góc;
+   - phụ đề chạy chữ theo giọng đọc;
+   - nhạc nền tự nhỏ đi khi có giọng;
+   - âm lượng chuẩn mạng xã hội.
+5. Video vào **Thư viện**, đồng thời tạo **bài nháp** kèm chữ đăng.
+
+Giọng đọc:
+- **VieNeu** (chạy ngay trên máy, miễn phí, không cần khoá): 25 giọng Việt đủ 3 miền.
+  - Bắc: Trúc Ly, Mai Anh, Hải Đăng, Thiện Minh…
+  - Trung: Ngọc Trân (nữ), Quang Sơn (nam).
+  - Nam: Thùy Dung, Mỹ Duyên, Thái Sơn, Minh Triết…
+  - Lần đầu đọc mất khoảng 10 giây để nạp mô hình; sau đó mỗi câu 1–2 giây.
+- **English**: 8 giọng tiếng Anh Microsoft (Mỹ, Anh, Úc) cho nhân vật nói tiếng Anh.
+- **Microsoft**: miễn phí, không cần khoá. Có 2 giọng Bắc (Hoài My nữ, Nam Minh nam). Phụ đề khớp từng chữ.
+- **Gemini**: dùng khoá Gemini. Có 30 giọng và đọc được giọng miền Nam / Trung.
+- **OpenAI**: dùng khoá OpenAI.
+- Mỗi nhân vật chọn được giọng riêng ở trang Nhân vật (ô **Giọng đọc**, có nút ▶ nghe thử).
+- Nếu để tự chọn: phần mềm chọn theo giới tính, vùng miền và ô **Ngôn ngữ nói** trong hồ sơ.
+  - Nhân vật miền Nam → Thùy Dung / Thái Sơn; miền Trung → Ngọc Trân / Quang Sơn; miền Bắc → Trúc Ly / Hải Đăng.
+  - Ngôn ngữ nói ghi "English" → giọng tiếng Anh.
+
+Hàng đợi:
+- Làm lần lượt từng việc, hiện tiến độ từng bước.
+- **Làm tiếp** khi lỗi: giữ kịch bản, lời đọc và ảnh đã có, nên không tốn lượt.
+- **Xem / sửa kịch bản**: sửa lời hoặc ảnh từng cảnh rồi bấm **Dựng lại**.
+- **AI viết lại từ đầu**: bỏ kịch bản cũ, viết kịch bản mới.
+
+Nối với các phần khác:
+- Trong khung soạn bài có nút **Tự dựng video**. Video làm từ kịch bản hoặc nội dung bài, xong tự gắn vào bài.
+- Ở Tự động hoá, mục **Làm video bằng** mặc định là **Mr Lưu Tools tự dựng**. Nếu chọn iCast / iMuse mà phần mềm đó chưa mở, phần mềm tự chuyển sang tự dựng.
+
+Mặc định cho mọi video (cuối trang): giọng, cách lấy ảnh, kiểu phụ đề, tên kênh, nhạc nền, tên model.
+- Nhạc nền: tải tệp mp3 vào Thư viện rồi chọn ở đây.
+
+Cần có: FFmpeg và gói giọng đọc Microsoft (edge-tts). Nên có: VieNeu, faster-whisper. Thiếu thì bấm cài ở **Công cụ bổ trợ**.
+
+### 🎙 Huấn luyện giọng (nhân vật nói bằng giọng của anh)
+
+1. Vào **Giọng đọc & Video → Huấn luyện giọng** (hoặc nút 🎙 cạnh ô Giọng đọc ở trang Nhân vật).
+2. Bấm **Bắt đầu ghi âm**, đọc to đoạn mẫu 10–15 giây ở chỗ yên tĩnh, rồi bấm **Dừng**.
+   - Hoặc tải tệp ghi âm / video có giọng anh (lấy tối đa 15 giây đầu có tiếng).
+3. Nghe lại, đặt tên, chọn giới tính, miền, nhân vật cần gắn (vd nhân vật lấy ảnh của anh).
+4. Đánh dấu xác nhận đây là giọng của anh (hoặc người đã đồng ý), bấm **Lưu giọng**.
+5. Bấm **▶ Thử đọc** để nghe giọng nhân bản đọc một câu mới.
+
+- Giọng được nhân bản ngay trên máy bằng VieNeu, không gửi lên mạng.
+- Nhân vật đã gắn giọng: mọi video, podcast, lồng tiếng của nhân vật đó nói bằng giọng anh.
+- Giọng còn xuất hiện ở nhóm **🎙 Giọng của tôi** trong mọi ô chọn giọng.
+- Mẫu càng rõ, không nhạc nền, không tiếng vang thì giọng nhân bản càng giống.
+- Hình miệng nhép theo lời (lip-sync) vẫn làm ở iMuse.
+
+### 🌐 Lồng tiếng video (thay iContent)
+
+1. Vào **Giọng đọc & Video → Lồng tiếng video**, tải một hoặc nhiều video lên (hoặc chọn từ Thư viện).
+2. Chọn:
+   - **Ngôn ngữ gốc** (để Tự nhận biết cũng được).
+   - **Lồng sang**: tiếng Việt, tiếng Anh, hoặc **Giữ nguyên lời, chỉ đổi giọng** (video tiếng Việt muốn đổi sang giọng khác / giọng của anh).
+   - **Giọng**: theo nhân vật, giọng VieNeu theo miền, hoặc giọng anh đã huấn luyện.
+   - **Tiếng nền**: giữ tiếng gốc nhỏ 15%, tách nhạc nền bằng AI, khử giọng giữa, hoặc tắt.
+   - **Che chữ gốc**: làm mờ dải chữ cũ (dưới, giữa-dưới, giữa, trên) hoặc không che.
+   - **Phụ đề Việt**, **tăng tốc tối đa** khi câu dịch dài (mặc định 1,35 lần).
+   - **Ghi chú cho AI dịch**: xưng hô, tên riêng, tên shop.
+3. Bấm **Lồng tiếng**. Mỗi video là một việc trong Hàng đợi:
+   - nghe lời gốc kèm thời gian (faster-whisper chạy trên máy, có card đồ hoạ thì dùng card);
+   - AI dịch theo lô, mỗi câu dài vừa khung thời gian;
+   - đọc từng câu, câu dài thì tăng tốc; vẫn dài thì AI rút gọn câu một lần rồi đọc lại;
+   - trộn tiếng nền, làm mờ chữ gốc, gắn phụ đề, xuất mp4 → Thư viện + bài nháp.
+4. Bấm **✎ Kịch bản** để xem lời gốc và lời lồng tiếng từng câu, sửa câu chưa hay rồi **Dựng lại** (không phải nghe lại, câu không đổi không phải đọc lại).
+
+- Dịch cần khoá AI (Gemini / Claude / OpenAI…). Chế độ "Giữ nguyên lời" không cần khoá.
+- **Tách nhạc nền bằng AI**: bấm Cài đặt "Tách nhạc nền (UVR)" ở Công cụ bổ trợ (tải mô hình ~64 MB một lần).
+- Video 40 giây làm khoảng 1–2 phút trên máy này.
+
+**Dán link video Trung Quốc (giống iContent)**: ở ô **Dán link** dán một hoặc nhiều link (mỗi dòng một link,
+dán nguyên đoạn chia sẻ có chữ cũng được) — Douyin, Bilibili, Kuaishou, Xiaohongshu, TikTok, YouTube…
+Hệ thống tự tải về (bản gốc lưu vào Thư viện với chữ [Gốc]), tự đặt ngôn ngữ gốc là tiếng Trung rồi dịch, lồng tiếng.
+- Douyin và Bilibili chặn công cụ tải nên phần mềm mở một cửa sổ Chrome riêng (hồ sơ `data/profiles_web/…`)
+  trong vài giây để lấy video. Nếu trang đòi đăng nhập / xác minh: Công cụ bổ trợ → **Hồ sơ Chrome Douyin/Bilibili → Mở**,
+  làm xong đóng cửa sổ là lưu.
+
+### 🎥 Dựng từ video thô (học từ iCut)
+
+**Giọng đọc & Video → Dựng từ video thô**: 3 bước.
+1. **Thả video vào** (tối đa 10 video tự quay: cửa hàng, sản phẩm, vlog, bài giảng) — kéo thả, chọn tệp hoặc lấy từ Thư viện.
+2. **Kiểu dựng**: Quảng bá sản phẩm / cửa hàng · Video ngắn TikTok / Reels · Vlog · Bài giảng · Cắt video dài thành
+   nhiều clip. **Phong cách**: Tự nhiên, Năng động, Nhẹ nhàng, Sang trọng, Vui, Cảm động, Cổ điển (màu, chuyển cảnh,
+   kiểu phụ đề đi theo phong cách).
+3. **Tuỳ chọn**: độ dài, khung hình, phụ đề, nhạc nền, **âm hiệu ứng** (âm mở đầu + tiếng whoosh khi đổi cảnh quay, lấy
+   từ Thư viện âm thanh), sản phẩm + giá, link mua, **dặn dò thêm cho AI**.
+
+Khi tự làm trên máy, phần mềm: nghe lời nói (mốc thời gian từng chữ) → cắt sát lời, bỏ khoảng lặng và tiếng "ờ, ừm"
+đầu/cuối câu → câu nói hỏng rồi nói lại thì giữ lần sau → AI chọn đoạn hay và xếp thứ tự (quảng bá: vấn đề → sản phẩm
+→ lợi ích → lời mời), đặt chữ mở đầu 3 giây và lời mời cuối → phụ đề theo đúng giọng anh, nhạc nền tự nhỏ khi có giọng
+→ Thư viện + bài nháp chờ duyệt. Video không lời thì tách cảnh, lấy đoạn đẹp rải đều. Không có AI thì giữ các câu theo
+thứ tự tới đủ độ dài.
+
+### ⚙ Cách xử lý: tự làm, qua bộ phần mềm AI, hay linh hoạt
+
+**Cài đặt → Cách xử lý video & giọng đọc** (mỗi lần dựng vẫn chọn lại riêng được):
+- **Linh hoạt cả hai** (mặc định): phần mềm AI nào đang mở thì dùng, chưa mở hoặc lỗi thì Mr Lưu Tools tự làm.
+- **Mr Lưu Tools tự làm trên máy**: không gọi phần mềm ngoài.
+- **Qua bộ phần mềm AI** (iMuse, iCast, iContent, iTube, iCut): phần mềm chưa mở thì báo lỗi, không tự làm thay.
+
+Đang áp dụng cho: Dựng từ video thô (iCut), Video AI nhân vật (iMuse), video của Tự động hoá (iMuse, iCast).
+Gửi sang iCut: iCut chưa có khoá AI thì chỉ dựng kiểu cơ bản; khung hình theo kiểu dựng của iCut (video ngắn là 9:16).
+Phần đăng bài của iCut **không dùng** — Mr Lưu Tools vẫn là nơi đăng (giữ giới hạn lượt và bài nháp chờ duyệt).
+
+### ✂ Chia nhỏ video (TikTok, Reels, Shorts)
+
+**Giọng đọc & Video → Chia nhỏ video**: tải video / chọn từ Thư viện / dán link.
+- **Cách chia**: *Thông minh* (cắt đúng chỗ hết câu hoặc khoảng lặng, gần độ dài anh chọn), *AI chọn đoạn hay*
+  (AI đọc lời, lấy N đoạn hấp dẫn nhất — cần khoá AI), *Đều nhau*.
+- Khung dọc 9:16 / vuông / ngang; video ngang chuyển dọc thì nền mờ, cắt giữa hoặc viền đen.
+- Tuỳ chọn phụ đề, nhãn "Phần 1/3", tiêu đề trên đầu. Đoạn cuối quá ngắn tự gộp vào đoạn trước.
+- Mỗi phần thành một video trong Thư viện + một bài nháp riêng, đăng rải theo lịch.
+- Video đã lồng tiếng xong có nút **✂ Chia nhỏ** để cắt luôn.
+
+### 🎞 Ghép thành video dài (YouTube)
+
+**Giọng đọc & Video → Ghép video dài**: chọn từ 2 video trở lên, sắp thứ tự bằng ↑↓, đặt tên chương.
+- Tự đưa về cùng khung (16:9 cho YouTube), cùng âm lượng, chuyển cảnh mờ dần, hiện tên chương đầu mỗi đoạn,
+  nhạc nền tuỳ chọn (tự nhỏ đi khi có lời).
+- Mô tả bài nháp có sẵn **Mục lục** `00:00 Tên chương` — dán lên YouTube là thành chương.
+
+## 🔀 Luồng tự động (kéo thả)
+
+Mục **2 · Sản xuất nội dung → Luồng tự động**. Mọi luồng đều phục vụ 2 mục tiêu: **kiếm tiền từ nội dung** và **bán hàng**.
+
+**Cách nhanh nhất: ra một lệnh.** Gõ vào ô "Ra lệnh cho AI", ví dụ:
+`Tìm 3 video mẹo vặt nhà bếp bên Trung Quốc, lồng tiếng Việt, chia nhỏ đăng TikTok và Facebook, gắn link sản phẩm nồi chiên`.
+AI tự hiểu và dựng luồng: tìm video → chọn video hay → tải → lồng tiếng → chia nhỏ (TikTok) hoặc ghép dài (YouTube)
+→ viết mô tả → **gắn chào hàng** → đăng. Bấm **Dựng & chạy luôn** hoặc **AI dựng luồng** để xem trước rồi sửa.
+
+**Tự kéo thả**: kéo khối ở cột trái vào bảng, kéo từ chấm tròn bên phải khối này sang khối kia để nối,
+bấm vào đường nối để xoá. Bấm một khối để chỉnh ở cột phải. Nút − ⤢ + ở góc bảng để thu nhỏ, vừa khung, phóng to.
+
+Các khối:
+- **Tìm video Trung Quốc** (Bilibili, Douyin theo từ khoá), **Dán link video**, **Video trong Thư viện**.
+- **AI chọn video**, **Tải video về máy**, **Dịch & lồng tiếng**, **Chia nhỏ (TikTok/Reels)**, **Ghép video dài (YouTube)**,
+  **AI viết mô tả** (chỉ tiếng Việt).
+- **🛒 Gắn chào hàng**: lấy sản phẩm / link / ưu đãi của dự án → câu kêu gọi mua và bình luận đầu tiên có link.
+- **Đăng lên kênh**: tự chọn kênh hợp (TikTok chỉ nhận video dọc ≤ 3 phút, YouTube nhận video dài);
+  mặc định để **bản nháp chờ duyệt**, có thể chọn xếp lịch hoặc đăng ngay. Vẫn giữ giới hạn 6 bài/giờ, 25 bài/ngày.
+
+**Hẹn giờ**: ô Lịch chạy nhận `daily 08:00` (mỗi ngày 8 giờ) hoặc `every 6` (6 tiếng một lần), bật "Đang bật".
+
+Lưu ý: Douyin đôi khi bắt xác minh (captcha). Khi đó vào **Công cụ bổ trợ → Douyin → Mở**, tự xác minh trong cửa sổ,
+rồi chạy lại. Phần mềm không tự vượt captcha.
+
+## 🎯 Phễu khách hàng (CRM)
+
+Mục **4 · Khách hàng → Phễu khách hàng**, 4 thẻ:
+- **⏰ Việc hôm nay**: danh sách tự lập mỗi ngày gồm khách **đến hẹn**, khách **im lặng chưa chốt** (nhắc ở mốc 1, 3, 7 ngày)
+  và khách **đã mua tới mốc chăm sóc** (3 ngày sau đơn hỏi thăm, 30 ngày mời mua lại). Mỗi khách có sẵn câu nhắn từ
+  mẫu trả lời (tên khách, sản phẩm tự điền): sửa câu → **Sao chép** gửi qua Zalo / điện thoại → **✓ Đã nhắn** để ghi vào hồ sơ
+  (đếm nhắc lại từ đầu). **Hẹn mai / Hẹn 3 ngày** để dời, **Thôi nhắc** để ngừng nhắc khách đó. Đổi mốc ở Cài đặt → Nhắc việc.
+  Đến mốc thì phần mềm báo về máy tính / Telegram. Nhập đơn mới cho khách thì mốc chăm sóc tính lại từ đơn đó.
+- **Phễu (kéo thả)**: 7 cột Mới lọc được → Đã liên hệ → Đang tư vấn → Đã báo giá → Đã chốt đơn → Chăm sóc sau bán → Mất khách.
+  Kéo thẻ khách sang cột khác để chuyển giai đoạn (chuyển sang "Mất khách" sẽ hỏi lý do).
+  Bấm thẻ để mở hồ sơ: thông tin liên hệ, nhu cầu, ngân sách, thẻ, **việc tiếp theo + giờ hẹn** (đến giờ báo Telegram),
+  ghi lại mỗi lần liên hệ, đơn hàng, dòng thời gian.
+- **Báo cáo phễu**: số khách qua từng giai đoạn, tỉ lệ chuyển, doanh thu, giá trị đơn trung bình,
+  khách đến từ nguồn / kênh / **bài viết** nào nhiều nhất, lý do mất khách.
+- **Cách tìm khách**: 6 cách tìm khách bằng công cụ này, mỗi cách có nút đi thẳng tới chỗ làm.
+
+Đưa khách vào phễu:
+- Nút **➜ Vào phễu** ở Hộp thư và ở Tìm khách trong group (không bị trùng: nhận ra theo số điện thoại hoặc tên + kênh).
+- **+ Thêm khách** hoặc **Dán danh sách** (mỗi dòng một khách: tên, số điện thoại, ghi chú).
+- Tự động: người bình luận có từ khoá mua hàng ("giá", "ib", "còn không", "ship"…) được đánh dấu khách nóng
+  và vào cột "Mới lọc được". Sửa từ khoá ở thẻ Cách tìm khách.
+
+## 📝 Mẫu trả lời nhanh
+
+Hộp thư → **📝 Mẫu trả lời**: sẵn 8 mẫu (báo giá, chốt đơn, hỗ trợ, khiếu nại, cảm ơn, hỏi lại, hỏi thăm sau mua,
+mời mua lại), sửa / thêm / xoá tuỳ ý. Biến tự điền: **{ten}** tên khách, **{san_pham}** sản phẩm khách quan tâm hoặc đã mua
+(trống thì thành "sản phẩm bên em"), **{kenh}** tên kênh, **{sdt}** số của anh (Cài đặt → Nhắc việc).
+Ở mỗi tin trong Hộp thư, ô **📝 Mẫu trả lời…** đưa mẫu hợp ý định khách lên đầu (★); chọn là câu hiện vào ô trả lời để sửa rồi gửi.
+Không cần AI, chạy cả khi không có mạng.
+
+## 📊 Đếm click & đơn của video affiliate
+
+Phần mềm chạy trên máy anh nên không tự đếm được click của người xem; thay vào đó dùng **mã phụ** và **báo cáo của sàn**:
+1. Khi tạo video ở **Video Affiliate**, để bật ô *Gắn mã riêng cho từng video*: mỗi video (mỗi góc kể) có mã riêng dạng
+   `mlt12`, gắn vào link mua ở bình luận đầu (Shopee `sub_id`, Lazada `sub_aff_id`, sàn khác `utm_content` — đổi được ở
+   tab Hiệu quả → Tên tham số).
+2. Vào trang affiliate của sàn, tải **báo cáo click** và/hoặc **báo cáo đơn hàng** (CSV hoặc Excel).
+3. Tab **📊 Hiệu quả từng video** → **Chọn tệp báo cáo**: phần mềm tìm mã mlt… ở mọi cột, nhận cột click / số đơn /
+   hoa hồng / doanh thu theo tên cột (tiếng Việt hoặc tiếng Anh; báo cáo mỗi dòng một đơn thì đếm theo mã đơn),
+   cộng cho từng video và đánh dấu **góc tốt nhất** (nhiều đơn nhất, rồi tới click). Nhập lại cùng kỳ thì số mới thay số cũ.
+- Sàn bỏ mất tham số khi chuyển hướng (báo cáo không có mã): tạo link riêng trên trang affiliate với Sub ID = mã của video
+  rồi dán vào bình luận đầu, hoặc gõ tay số liệu ngay trong bảng.
+- Tệp báo cáo chỉ đọc trên máy, không gửi đi đâu.
+
+## 🛒 Kênh affiliate (Shopee, Lazada, TikTok Shop)
+
+Mục **3 · Sản xuất nội dung → Kênh affiliate**:
+- **Thẻ theo sàn**: hoa hồng, click, đơn, số video của từng sàn + nút **Mở trang affiliate**
+  (Shopee affiliate.shopee.vn, Lazada adsense.lazada.vn, TikTok Shop shop.tiktok.com/streamer/welcome).
+  Phần mềm không đăng nhập hộ, không lưu mật khẩu: anh tự đăng nhập trên trình duyệt.
+- **Tài khoản affiliate**: thêm mỗi tài khoản một dòng (sàn, tên gọi, mã đối tác để ghi nhớ, trang quản lý nếu khác mặc định).
+  *Tham số gắn mã riêng* (nâng cao): để trống thì theo cài đặt chung của sàn (tab Hiệu quả); điền nếu tài khoản đó
+  dùng tên khác, vd `sub_id1`.
+- **Kho link sản phẩm**: tạo link affiliate trên trang của sàn rồi **+ Thêm link** (tên, link sản phẩm gốc, link affiliate,
+  giá, % hoa hồng, trạng thái Đang chạy / Tạm dừng / Đã ngừng, ghi chú). Lọc theo sàn, tài khoản, trạng thái, tìm theo tên;
+  ⧉ sao chép link, ↗ mở link.
+- Bấm **🎬 Tạo video** ở một link: sang Video Affiliate với tên, giá, ghi chú, link affiliate và tài khoản điền sẵn
+  (bấm *Lấy thông tin* để đọc thêm ảnh, mô tả từ trang sản phẩm). Video tạo ra được gắn với tài khoản và link đó,
+  nên click / đơn / hoa hồng nhập từ báo cáo sàn được cộng theo sàn, theo tài khoản, theo từng link.
+- Xoá tài khoản hoặc link không xoá số liệu video đã có, chỉ bỏ gắn.
+
+## 🗂 Nơi lưu thư viện
+
+**Cài đặt → Nơi lưu thư viện**: bấm **📁 Chọn thư mục…** để chọn ổ / thư mục chứa video, ảnh, giọng đọc
+(ví dụ ổ D hoặc ổ cứng rời cho rộng). Tích "Chuyển file cũ sang" để mang file đang có sang chỗ mới.
+**Về mặc định** để quay lại thư mục `data\media` của phần mềm. Không đổi được khi đang dựng video hoặc chạy luồng.
+
+## 🤖 AI trên máy (dự phòng)
+
+Khi chưa có khoá AI hoặc khoá hết lượt, phần mềm tự dùng **Ollama** (qwen2.5, máy card yếu dùng bản 3B) chạy ngay trên máy: miễn phí,
+không cần mạng, nhưng chậm hơn (khoảng 20–30 giây một lần) và viết kém hơn. Dán khoá Gemini miễn phí ở
+**Cài đặt** để AI nhanh và hay hơn.
+
+## 🔎 Nghiên cứu YouTube (thay iTube)
+
+Mục **1 · Chuẩn bị → Nghiên cứu YouTube**, 3 thẻ:
+- **Từ khoá**: nhập từ khoá gốc → hàng trăm từ khoá người Việt đang gõ trên YouTube (lấy từ ô gợi ý tìm kiếm),
+  chấm điểm 0–100 theo độ phổ biến, chia loại chủ đề / câu hỏi / mua bán.
+- **Video đang nổi**: chủ đề + khoảng thời gian (hôm nay, tuần, tháng, năm) → video xếp theo lượt xem, lọc Shorts / video dài.
+- **Phân tích kênh**: dán link hoặc @tên kênh đối thủ → lượt xem trung vị, video vượt trội (gấp ≥ 3 lần trung vị).
+- Bấm **✨ AI gợi ý** (cần khoá AI): điểm chung của video nổi, 10 ý tưởng có tiêu đề + câu mở đầu, mô tả và thẻ mẫu.
+  Mỗi ý tưởng có nút **Làm video** mở Giọng đọc & Video với ý tưởng đó điền sẵn.
+- Chỉ đọc dữ liệu công khai, kết quả lưu đệm vài giờ. Cần gói yt-dlp (Công cụ bổ trợ).
+
+## 🎭 Nhân vật (KOL ảo)
+
+Mỗi nhân vật thuộc một dự án và có:
+- **Bộ ảnh mẫu**: 1 ảnh chính và tối đa 12 ảnh thêm (chính diện, nghiêng, toàn thân, cận mặt, trang phục khác, cầm sản phẩm…), mỗi ảnh ghi góc / khung. iMuse nhận ảnh chính và 6 ảnh thêm đầu tiên, nên đưa ảnh quan trọng lên trước bằng nút ◀.
+- **Hồ sơ chi tiết** 6 nhóm, 35 ô:
+  - Lý lịch: tuổi, quê, vùng miền, nghề, gia đình, câu chuyện đời.
+  - Ngoại hình: dáng, mặt, tóc, đặc điểm nhận dạng, mô tả tiếng Anh cho iMuse.
+  - Thời trang: gu, trang phục đặc trưng, màu, phụ kiện, trang điểm.
+  - Giọng & văn phong: chất giọng, xưng hô, câu cửa miệng, từ địa phương, emoji.
+  - Tính cách: giá trị, sở thích, điều ghét, điều không bao giờ nói.
+  - Nội dung & khán giả: chuyên môn, định dạng, bối cảnh quay, quan hệ với nhân vật khác.
+- **Mức đầy đủ của hồ sơ** hiện trên thẻ nhân vật. Hồ sơ càng đủ, AI càng viết và trả lời đúng giọng nhân vật.
+- **✦ AI hoàn thiện hồ sơ**: anh viết vài ô chính rồi bấm nút này, AI điền các ô còn trống cho khớp và viết luôn mô tả ngoại hình tiếng Anh. Ô anh đã viết giữ nguyên. Ô AI điền được tô vàng để anh xem lại trước khi Lưu.
+- Giọng iMuse và các kênh do nhân vật phụ trách.
+
+Bấm **Lấy nhân vật từ iMuse** để đưa các nhân vật sẵn có về. Bấm **⇪ iMuse** để đưa nhân vật làm ở đây sang iMuse.
+
+Nhân vật nối với các phần khác như sau:
+- Bài gắn nhân vật: AI viết bằng giọng nhân vật, iMuse dựng video đúng gương mặt và giọng nhân vật đó.
+- Tự động hoá: nhân vật chính của dự án (đang dùng, điểm bài cao nhất) đứng tên các bài tự lên kế hoạch.
+- Kênh do nhân vật phụ trách: AI trả lời khách bằng giọng nhân vật, nhưng không tự nhận là người thật.
+- Bài có nhân vật tự thêm nhãn cuối bài “Nhân vật ảo do AI tạo” (sửa chữ hoặc tắt được từng nhân vật). Nhãn này để minh bạch với người xem; TikTok và Facebook đều yêu cầu gắn nhãn nội dung AI trông như thật.
+- Mỗi nhân vật có số liệu: số bài, lượt đăng, điểm trung bình, số khách mang về.
+
+## 🧰 Công cụ bổ trợ
+
+Trang **Hệ thống → Công cụ bổ trợ** kiểm tra máy có đủ những thứ phần mềm cần hay chưa:
+- Nền tảng: Python, thư mục dữ liệu và chỗ trống trên ổ, Internet, winget, tự bật cùng Windows.
+- Đăng bài: gói Playwright, Google Chrome, bộ đăng bài dangbai.
+- AI: khoá AI, gói Claude, Ollama và model của Ollama, bot Telegram.
+- Video: FFmpeg.
+- Phần mềm AI cùng bộ: iMuse, iCast, iTube, iContent (đang chạy hay chưa).
+
+Cách dùng:
+- Mục **Thiếu** thì bấm **Cài đặt**. Phần mềm tự cài chạy nền bằng pip hoặc winget, hiện nhật ký, cài xong tự kiểm tra lại. Bấm **Cài tất cả** để cài một lượt các mục bắt buộc.
+- Phần mềm AI cùng bộ có nút **Mở**. Các phần mềm này không tự cài được: cài bằng bộ cài riêng của từng phần mềm.
+- Khoá AI và Telegram dẫn sang Cài đặt để anh tự dán.
+- Bảng điều khiển có bước “Cài công cụ bổ trợ còn thiếu” khi máy thiếu mục bắt buộc.
+- Chuyển sang máy mới: chép thư mục phần mềm sang, mở trang này rồi bấm cài các mục còn thiếu.
+
+## 🗂 Thư viện
+
+Mọi ảnh, video, âm thanh tự vào Thư viện: tệp tải lên, video iMuse, iCast, video lấy từ iContent, ảnh nhân vật. Mỗi tệp ghi rõ thuộc dự án, nhân vật và bài nào.
+- Tab **Bài viết** gồm mọi bài, xếp được theo **Hiệu quả nhất** (điểm đo được) để **Dùng lại** bài hay.
+- Lọc theo dự án, nhân vật; tìm theo tên hoặc thẻ.
+- **Tạo bài** từ một tệp. Trong khung soạn bài có nút **🗂 Từ thư viện**, tự lọc đúng dự án và nhân vật của bài.
+- **Xoá** là xoá hẳn tệp khỏi máy. Tệp đang được bài chưa đăng dùng thì không xoá được.
+
+## 🎵 Thư viện âm thanh
+
+Menu **Sản xuất nội dung → Thư viện âm thanh**: nhạc nền, âm hook / mở đầu, chuyển cảnh (whoosh) và hiệu ứng để dựng
+video. Tệp lưu trên máy ở `data/media/am-thanh/<loại>/`.
+- **Âm thanh của tôi**: lọc theo loại, nghe thử ▶, gắn sao ★ (dựng tự động sẽ ưu tiên âm có sao), **Đặt làm nhạc
+  mặc định** (nhạc nền dùng khi không chọn nhạc khác), sửa tên / đổi loại, xoá.
+- **Gói có sẵn**: lần đầu mở, phần mềm tự tạo 12 âm thanh (whoosh, swipe, pop, ding, ting ting, riser, boom, click,
+  glitch, thông báo, tích tắc) — tự tạo nên không có bản quyền.
+- **Tìm & tải miễn phí**: chọn loại, gõ từ khoá (tiếng Anh tìm được nhiều hơn) hoặc bấm gợi ý, bấm **⬇ Tải về** là lưu
+  vào máy. Nguồn: Freesound, Jamendo, ccMixter, Wikimedia (qua Openverse, không cần khoá). Có khoá Freesound / Jamendo
+  riêng (miễn phí) thì dán ở mục "Thêm nguồn bằng khoá riêng" để tìm thẳng ở nguồn.
+- **Chỉ hiện bài dùng được cho video bán hàng**: CC0, Public Domain (tự do) và CC BY, CC BY-SA (cần ghi công). Bài
+  "phi thương mại" (NC) hay "không sửa" (ND) bị loại. Video dùng bài cần ghi công thì bài nháp tự có dòng
+  "🎵 Âm thanh: tên bài — tác giả (nguồn), giấy phép".
+- **Thêm từ máy**: nhạc anh tải tay ở Pixabay, Mixkit, YouTube Audio Library, Incompetech (không có cổng tự tải) hoặc
+  tự thu; video thì phần mềm tự tách tiếng.
+- Ô **Nhạc nền** ở mọi kiểu dựng video lấy danh sách từ đây.
+
+## Lấy ý tưởng từ Postiz
+
+- **Bình luận đầu tiên** (Fanpage): đăng xong thì tự thêm một bình luận, vd link mua hàng.
+- **Plug** (Fanpage): bài đạt N lượt thích thì tự thêm một bình luận. Kiểm tra 30 phút/lần trong 3 ngày.
+- **Lặp lại bài**: hằng ngày hoặc hằng tuần, cùng giờ, số lần tuỳ chọn.
+- **Khung giờ đăng** của từng kênh (Kênh → Sửa), dùng cho nút "Giờ trống tiếp theo".
+- **Chữ ký** cuối bài, có thể tự thêm vào mọi bài mới.
+- **RSS → bản nháp**: web/blog có bài mới thì tự tạo bản nháp (AI viết bài giới thiệu nếu bật).
+
+## Tìm khách trong group (hỏi thật / từ khoá)
+
+Tinh thần: **không tìm người đang chia sẻ, tìm người đang hỏi** — và trả lời công khai, hữu ích trước, dưới chính bài của họ.
+
+1. Thêm kênh Facebook cá nhân (hoặc Group), bấm **Mở để đăng nhập**, đăng nhập tài khoản đã là thành viên các group.
+2. Vào **Tìm khách trong group → + Chiến dịch**: chọn kênh, dán link group, chọn **Cách lọc**:
+   - **🙋 Chỉ bài hỏi thật** (mặc định): phần mềm đọc bài trong **N ngày gần nhất** (mặc định 30), AI (chạy trên máy được) xếp từng bài vào *hỏi / chia sẻ / tặng tài liệu / rao bán / không rõ* và chỉ giữ người **đang hỏi cho chính họ**, kèm một câu tóm "người này đang cần gì". Ô *Từ khoá / chủ đề* để trống = giữ mọi câu hỏi; có thì chỉ giữ câu hỏi đúng chủ đề. Bài bị loại nằm ở tab **AI đã loại** (để anh kiểm tra AI lọc có đúng không) và lần quét sau không đọc lại.
+   - **Theo từ khoá**: lọc bài có từ khoá (không phân biệt dấu) như trước.
+3. Bấm **Quét ngay** (hoặc đặt tự quét N giờ/lần). Phần mềm chỉ đọc bài (không thả cảm xúc, không nhắn tin).
+4. Với từng bài: bấm **AI soạn**, đọc và sửa, rồi bấm **Duyệt & xếp hàng gửi**. Bài không hợp thì **Bỏ qua**.
+5. Bình luận đã duyệt được gửi lần lượt: giãn cách ngẫu nhiên 4–10 phút, tính vào giới hạn lượt/giờ và lượt/ngày của kênh. Mỗi bài chỉ bình luận một lần trong 30 ngày. Bị chặn thì kênh tự nghỉ và các bình luận chờ trở về "Đã soạn".
+
+Không có bình luận nào được gửi nếu anh chưa bấm Duyệt.
+
+## Các loại kênh
+
+| Kênh | Cách kết nối | Đăng bài | Hộp thư |
+|---|---|---|---|
+| Facebook Fanpage | API chính thức (Page token) | chữ, 1–10 ảnh, 1 video | bình luận; tin nhắn khi Meta duyệt `pages_messaging` |
+| Telegram | Bot API | chữ, ảnh, video, album | tin nhắn gửi cho bot |
+| Zalo OA | Open API (OA token; nhập thêm App ID, Secret key, Refresh token để tự làm mới token) | không | đọc và trả lời tin nhắn |
+| Facebook cá nhân | Chrome riêng, tự đăng nhập 1 lần | chữ, ảnh hoặc video | không |
+| Group Facebook | Chrome (dùng chung phiên FB cá nhân được) | chữ, ảnh hoặc video | không |
+| TikTok | Chrome riêng, tự đăng nhập 1 lần | 1 video + caption | không |
+| YouTube | Chrome riêng, đăng nhập 1 lần (YouTube Studio) | 1 video; dòng đầu nội dung = tiêu đề, phần sau = mô tả; đăng Công khai | không |
+| X (Twitter) | API chính thức: API Key, API Key Secret, Access Token, Access Token Secret (app quyền Read and Write ở developer.x.com; X có thể tính phí API) | chữ tối đa 280 ký tự, tối đa 4 ảnh | nhắc tên và trả lời (@kênh). Gói API miễn phí của X không cho đọc; cần gói Basic trở lên. Phần mềm báo một lần trong Nhật ký |
+| Threads | Threads API của Meta: user ID + access token dài hạn | chữ tối đa 500 ký tự | trả lời dưới 10 bài gần nhất. Token cần quyền `threads_read_replies` và `threads_manage_replies` |
+
+Kênh Fanpage và Telegram đã thiết lập bằng công cụ `dangbai` thì bấm **Nhập kênh từ công cụ dangbai** để lấy sang.
+
+## 📦 Chuyển sang máy khác
+
+1. Máy cũ: **Công cụ bổ trợ → Chuyển máy → Đóng gói**. Tệp zip nằm ở `D:\Mr Luu Tools - chuyen may\`
+   (gồm phần mềm, cơ sở dữ liệu, ảnh/video, giọng huấn luyện, mô hình tách nhạc, mã bộ đăng bài dangbai).
+2. Chép zip sang máy mới, giải nén vào thư mục muốn đặt (không cần trùng ổ / tên cũ), bấm đúp **CAI-DAT.bat**:
+   cài Python 3.12 đóng kèm, các gói (gồm FFmpeg), Chrome nếu chưa có, tạo tự bật cùng Windows rồi mở phần mềm.
+3. Đường dẫn cũ trong dữ liệu tự đổi sang thư mục mới ở lần chạy đầu.
+4. Phải làm lại: đăng nhập các kênh dùng Chrome (cookie bị Windows khoá theo máy); chép `~/.dangbai/config.json`
+   từ máy cũ (hoặc thêm lại Fanpage/Telegram ở trang Kênh). Mô hình VieNeu ~1 GB tự tải lại lần đầu.
+- Gói chứa khoá AI, mã bot và cấu hình kênh — giữ như mật khẩu, chuyển xong thì xoá zip.
+- Mở phần mềm bằng **Mo Mr Luu Tools.bat** (tự tìm Python trên máy, không còn ghi cứng đường dẫn).
+
+## An toàn
+
+- Kênh qua trình duyệt là tự động hoá tài khoản cá nhân, **trái điều khoản** của Facebook/TikTok, có thể bị hạn chế hoặc khoá. Nên dùng tài khoản phụ.
+- Mặc định mỗi kênh tối đa 6 lượt/giờ, 25 lượt/ngày (đổi trong Cài đặt). Vượt thì bài tự dời.
+- Nền tảng báo chặn thì kênh tự nghỉ 24 giờ (đổi được, 0 = chạy tiếp), các bài chờ của kênh tự dừng. Bấm **Cho chạy lại** khi muốn tiếp tục.
+- Bình luận group cần anh duyệt từng bình luận. Không có chức năng tự thả cảm xúc, kết bạn hay tương tác hàng loạt.
+- Mã khoá, phiên đăng nhập và lịch đăng nằm trong thư mục `data/` trên máy này. Không gửi thư mục đó cho ai.
+- Cơ sở dữ liệu tự sao lưu mỗi ngày vào `data/backup/` (giữ 7 bản).
+
+## Kỹ thuật
+
+- Python 3.12, thư viện `anthropic` và `playwright`, cần Google Chrome.
+- Mã nguồn: `server.py` (máy chủ, hàng đợi, giới hạn), `connectors.py` (API), `browser.py` (Chrome), `vidgen.py` (nối iMuse dựng video), `grow.py` (xây kênh, chiến lược, số liệu), `engage.py` (bình luận group, plug, lặp lại, khung giờ, RSS), `ai.py` (Claude/Ollama), `static/` (giao diện).
+- Phần đăng Facebook/Telegram dùng lại `~/.claude/skills/dangbai/scripts/dangbai.py`.
