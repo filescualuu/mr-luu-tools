@@ -1,7 +1,7 @@
 {
- "version": "1.1.2",
+ "version": "1.1.3",
  "date": "2026-12-14",
- "notes": "Báo động khi trực chat Zalo, Messenger rớt; ô dán khoá Gemini lần đầu; bộ cài có tiến độ; đếm lượt cài ẩn danh (tắt được).",
+ "notes": "Trang Tạo kênh mới, trang Tải video nhiều link, lồng tiếng tự dò chữ gốc và chọn giọng mặc định, khung AI gọn hơn, chat web tự động (Muse…).",
  "url": "https://github.com/filescualuu/mr-luu-tools/releases/latest/download/MrLuuTools-Setup.exe",
  "patch": {
   "base": "https://raw.githubusercontent.com/filescualuu/mr-luu-tools/main/update/f/",
@@ -79,8 +79,8 @@
     408576
    ],
    "cliai.cp312-win_amd64.pyd": [
-    "9de972c0c31d1cdb71c314af6c1c333a673bb210401ee01ae424520bf9c32d8e",
-    525312
+    "b303d953705e4320b945ef97f822a8e9bc216e6cf05f60ecc9fe94e0c6f5ef71",
+    529920
    ],
    "connectors.cp312-win_amd64.pyd": [
     "9a562daea1806feaa43b118447798103351cbfa4f61466c4873cf02b0c8942f0",
@@ -99,12 +99,12 @@
     872960
    ],
    "db.cp312-win_amd64.pyd": [
-    "e7c2260d7ab92105fd855a1ae7940b6f7a59ea30f77b53d101becf2dc6d55621",
-    541184
+    "2d3200d93fbfb12ca7dd8a2a2d431c321f03a1784bfc89e605c7650791fa3d00",
+    541696
    ],
    "dub.cp312-win_amd64.pyd": [
-    "569ab03eb5a0b6644f3e5c5db4bbb76d623261ce931945a23cffa1811aa158c8",
-    731648
+    "cade6eeddb7c2bb44659ef09794e6df193c082731590178c0a5c7c95b561714f",
+    805888
    ],
    "ed25519.cp312-win_amd64.pyd": [
     "533a58e477d9e42b38ffd8204a1bbf1852a66cdaef474613b94694e8f4e2174e",
@@ -123,7 +123,7 @@
     670720
    ],
    "flows.cp312-win_amd64.pyd": [
-    "e3589f47abf2f8ad98fff183732339e4bacec308a24c9b333bafa1021055530f",
+    "ab6b869f5eec5bc0b52e6170e50081c7d79d25ee56910aba8120ffe59351ed4f",
     1011200
    ],
    "flowvid.cp312-win_amd64.pyd": [
@@ -135,8 +135,8 @@
     680448
    ],
    "gemini.cp312-win_amd64.pyd": [
-    "3a0b478a3d0c4e948ca23c669e2243077f4b1ad180ebe4b5239b79ae836f7b63",
-    487424
+    "b48f37c84eb9944d0cf702100c7f18eb275604b754866239cafe055e6862ef87",
+    493568
    ],
    "grow.cp312-win_amd64.pyd": [
     "7a9d1a6fcf97b454fe83d2bed3d83b0d144a20125f16faca73bc51851f209873",
@@ -255,8 +255,8 @@
     516096
    ],
    "server.cp312-win_amd64.pyd": [
-    "19a773a30da7f2405d5ed23cce82d52ca60a6cb6a0b36522d88c168dd2ece835",
-    1422848
+    "116187a84fcd7ee1891118a4b0e293092cbb06f2bbfced4d167ee41acb938ba0",
+    1442304
    ],
    "skills/01-hook-3-giay.mlt": [
     "37ec84b7de85fa6b1b92e688616b97c848dcfca8755f31c19d5dff1236872376",
@@ -311,8 +311,8 @@
     28316
    ],
    "static/app.js": [
-    "b7d0be97f33483050a79781dffdb5014684ad2c3b3f52ccfa1c49952e29c1c18",
-    252165
+    "e25adc5ecd4cd2c6691d39bc249903fee4339d86d3ff8e9140818b4aa7b8aaff",
+    255075
    ],
    "static/author/avatar.jpg": [
     "bb98ade2b8e5f51ff531690c6cb2f8fdc2dd183723c047931cd26de34f195dd6",
@@ -339,8 +339,8 @@
     20661
    ],
    "static/index.html": [
-    "d76a210edaddacd16a03c210a1dd531c2f569c9362183a49e2924b549994a456",
-    12731
+    "d382d53676faa76548377c5a98948019211cb406f8ba56bc84a7a1a0cf6590a3",
+    13071
    ],
    "static/logo-full.svg": [
     "fab53f630090af52ea6411a6230d51d11e09732eefb6752323cc565575095fa2",
@@ -386,6 +386,14 @@
     "c3f4ae6134fb2e951e6d343e10295646e8f197eda4506495ce219c42eebc12ea",
     65009
    ],
+   "static/taivideo.js": [
+    "0978f6e5d722193bde0dd8558078114d6fa0cd2216b44f074a83f2aa7c3f2fbd",
+    4206
+   ],
+   "static/taokenh.js": [
+    "9dd914cbec0dd7c3ce89c6f84aba09f8de3a49015e3e10a509e44cd2dd961d5f",
+    8370
+   ],
    "static/today.js": [
     "b5184aa1a34fc9cb88b0abb36eab413046f1abc1b04e466f2f1a8ebed0be70fe",
     7791
@@ -413,6 +421,14 @@
    "sysmon.cp312-win_amd64.pyd": [
     "bcfe60f1097c356a633c51237cf2c0028b3841e4fe67302429aba5961b42559d",
     451072
+   ],
+   "taivideo.cp312-win_amd64.pyd": [
+    "05d9b4ea54c2ba2796fc221012f0282051117d2162c0d4c3174c4affcae089aa",
+    504832
+   ],
+   "taokenh.cp312-win_amd64.pyd": [
+    "7606b1e6d942e30fc5fa948beabb5ed0054fc2b6e8cd7a976c7a0187534932aa",
+    511488
    ],
    "tgbot.cp312-win_amd64.pyd": [
     "53b19ec09e30cfdd3cd8f379de164e3619712d737251d04ea5fb482f7cf13a34",
@@ -443,11 +459,11 @@
     676352
    ],
    "updates.cp312-win_amd64.pyd": [
-    "2a9b59a0c7ccadcb0b42b90da270e6d5990ec2a2e3060f79df5c66401c852070",
+    "7ab5243213b8ee57e1bd61da1894f8ff527b35d0457d61a8808d158a3f7e9ac8",
     610816
    ],
    "version.txt": [
-    "83d0c4f9ddc089ab58e322e298b6190f2bf591dc225ff5cdd77d05e6a8420619",
+    "41587ea1713d3bf12da3b6fc68818db489ba7fa7a7458198cea111009132f2c9",
     5
    ],
    "videos.cp312-win_amd64.pyd": [
@@ -470,9 +486,13 @@
     "b157b1b1ec67796eb442a9c63a20aa4da99fdf4b3cd4f31b769e98dbcf20ca3c",
     508928
    ],
+   "webauto.cp312-win_amd64.pyd": [
+    "4e88e710f6f87ac00e9443cd46c8d66b6811ba7905d62b5adea4587a4af3e1fb",
+    463872
+   ],
    "webchat.cp312-win_amd64.pyd": [
-    "23276aa8cbd6565f1c3fdc201ebc27bcbbda973b0a50046a7e602d31bfef79d1",
-    473600
+    "65f9c39c1f99940d88b81f2db67fd242d65882e8f36313f70515134aa2068f14",
+    480256
    ],
    "yt.cp312-win_amd64.pyd": [
     "6d6da546ff7d5d9f9db750789b1b9c09ebae89901e56a112e5499e58be2c67ab",
@@ -497,6 +517,6 @@
    "faster-whisper",
    "vieneu"
   ],
-  "sig": "Mckb3LdD+R2xIfihp0iliFZmpwhFMyZJtIyEcAnyvXX2jabSfGyW8AK/jxcZgsMc1HoEIM4PbL8IVpPQ7ApsBg=="
+  "sig": "3VVFl55Ivf5KnvHWpsYF/H5lZRPj7aGmUjoAO+FbBKcVTF/Ed71ayl3skHZWXrV+G7Fu7GF+t5ZEIDuetOYrAw=="
  }
 }
