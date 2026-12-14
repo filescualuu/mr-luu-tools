@@ -87,11 +87,17 @@ Mỗi máy một khoá, dùng 6 tháng. Gần hết hạn nhắn bot là gia h�
 
 Bài nào cũng để **nháp** cho anh em duyệt trước. Mỗi kênh tối đa **6 bài một giờ, 25 bài một ngày**, để tài khoản không bị khoá.
 
-Dữ liệu khách, kịch bản, video nằm trên máy anh em, không gửi về máy chủ nào của tôi.
+Dữ liệu khách, kịch bản, video nằm trên máy anh em, không gửi về máy chủ nào của tôi. Từ bản 1.1.2, cài xong 10 phút phần mềm gửi đúng một lượt đếm ẩn danh lên GitHub để tôi biết bao nhiêu máy cài được. Không kèm tên, mã máy hay dữ liệu nào. Không muốn thì tắt ở trang Giới thiệu.
 
 ## Các bản cập nhật
 
 Phần mềm tự kiểm tra bản mới và chỉ tải phần đã đổi.
+
+**1.1.2** (14/12/2026)
+- Trực chat Zalo, Messenger rớt đăng nhập hoặc Chrome đóng thì báo ngay qua Telegram và máy tính, chạy lại cũng báo.
+- Lần mở đầu có ô dán khoá Gemini miễn phí, kèm 3 bước lấy khoá.
+- Bộ cài có thanh tiến độ từng bước. Máy chưa có Chrome không còn báo "cài chưa đủ", vì phần mềm tự tải Chromium dùng thay.
+- Đếm lượt cài ẩn danh, tắt được.
 
 **1.1.1** (13/12/2026)
 - Trực chat: lúc rảnh quét tin khách 1 phút một lần, có khách nhắn thì 10 giây một lần, im 5 phút thì về lại 1 phút.

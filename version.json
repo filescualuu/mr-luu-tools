@@ -1,7 +1,7 @@
 {
- "version": "1.1.1",
- "date": "2026-12-13",
- "notes": "Trực chat Zalo, Messenger (thử nghiệm) và chatbot gắn trang web: lúc rảnh quét tin khách 1 phút một lần, có khách nhắn thì 10 giây một lần, im 5 phút thì về 1 phút. Hạn mức trả lời tin nhắn tách riêng khỏi lượt đăng bài. Chủ shop tự gõ thì AI nhường. Có bản mới là phần mềm tự báo. Gồm cả bản 1.1.0: đăng YouTube bằng API chính thức, bảng Sẵn sàng, hạn mức tiền AI, một token Facebook thêm mọi Trang.",
+ "version": "1.1.2",
+ "date": "2026-12-14",
+ "notes": "Báo động khi trực chat Zalo, Messenger rớt; ô dán khoá Gemini lần đầu; bộ cài có tiến độ; đếm lượt cài ẩn danh (tắt được).",
  "url": "https://github.com/filescualuu/mr-luu-tools/releases/latest/download/MrLuuTools-Setup.exe",
  "patch": {
   "base": "https://raw.githubusercontent.com/filescualuu/mr-luu-tools/main/update/f/",
@@ -255,8 +255,8 @@
     516096
    ],
    "server.cp312-win_amd64.pyd": [
-    "a1c27bda1bfa0c45a6bba19ac73627ac438c82ee30d6fb5adcc32848d92276ac",
-    1421824
+    "19a773a30da7f2405d5ed23cce82d52ca60a6cb6a0b36522d88c168dd2ece835",
+    1422848
    ],
    "skills/01-hook-3-giay.mlt": [
     "37ec84b7de85fa6b1b92e688616b97c848dcfca8755f31c19d5dff1236872376",
@@ -295,8 +295,8 @@
     675840
    ],
    "static/about.js": [
-    "71ba4e786a8d1f081c25f40d5d4f0c07d7382d17a2c9055efe14cd5bfe022178",
-    35879
+    "3d3cd5720d6ed169ce07a738b89b8be636490d5c696a72e09b8f73e25869acc7",
+    36418
    ],
    "static/affiliate.js": [
     "1758c859b6b0709cfdb0d8a0f17418e4eb905a9b04630bca88dfcd314358fba1",
@@ -351,8 +351,8 @@
     1137
    ],
    "static/night.js": [
-    "f5cb17c6dcd089779a72b8e19a8d3a511211e68fbf431581ca4b5ae95075b6fa",
-    7638
+    "5f38e1935b7428972c30eef69a575b0a903b309c8423454bc25b356f82c2f8ad",
+    8830
    ],
    "static/phim.js": [
     "2d18b23c82694c851f9846beb1a6382ba7fa89023dca737cb0effb1c48a7e713",
@@ -419,8 +419,8 @@
     545280
    ],
    "today.cp312-win_amd64.pyd": [
-    "380855df2ecc709501c0870e6538fd1f747f4a383b7a9846b9e2ad8cdf0f4721",
-    507904
+    "1f1087dacaf51bfc42352e760b08528551163318e6ac3a85b7dfc4cd5e6cf502",
+    508416
    ],
    "tools.cp312-win_amd64.pyd": [
     "853be4da0f48c2a4d3f756eecdd8335ac56b4e3811c9da63854b10283a9bff96",
@@ -439,15 +439,15 @@
     625664
    ],
    "truc_chat.cp312-win_amd64.pyd": [
-    "2be0e63ce1fbd7db6034cd91cb51d037511e76d35a78c3f5ed674ddf93eee0ed",
-    664576
+    "617fe1827f02f5435723c868879ba27a598fa589e9b8b0732c34b0d82636a823",
+    676352
    ],
    "updates.cp312-win_amd64.pyd": [
-    "f5204ac299b978307f60b5f8909b4252bc5a30deec289fd68e961ed6bcbe984e",
-    592896
+    "2a9b59a0c7ccadcb0b42b90da270e6d5990ec2a2e3060f79df5c66401c852070",
+    610816
    ],
    "version.txt": [
-    "c5752c93158aa0bc87f4665057b3d30a36b996345fc4250a69368f3ce46277ce",
+    "83d0c4f9ddc089ab58e322e298b6190f2bf591dc225ff5cdd77d05e6a8420619",
     5
    ],
    "videos.cp312-win_amd64.pyd": [
@@ -497,6 +497,6 @@
    "faster-whisper",
    "vieneu"
   ],
-  "sig": "eD2/2IKjBxNcJQrG7ufUKQJZW+OmuxDro63/fZer+pWkHCXhmVsQX1e8uAYUF208R4tyfIhVyiIMXJXxdPgiDg=="
+  "sig": "Mckb3LdD+R2xIfihp0iliFZmpwhFMyZJtIyEcAnyvXX2jabSfGyW8AK/jxcZgsMc1HoEIM4PbL8IVpPQ7ApsBg=="
  }
 }
