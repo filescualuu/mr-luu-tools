@@ -1,7 +1,7 @@
 {
- "version": "1.1.3",
- "date": "2026-12-14",
- "notes": "Trang Tạo kênh mới, trang Tải video nhiều link, lồng tiếng tự dò chữ gốc và chọn giọng mặc định, khung AI gọn hơn, chat web tự động (Muse…).",
+ "version": "1.1.4",
+ "date": "2026-12-15",
+ "notes": "Lồng tiếng video dài không còn dừng khi mạng chậm (tự dịch lại đợt bị quá giờ). Lỗi nối Trang Facebook (100/33, 190, 200) báo bằng tiếng Việt kèm cách sửa. Trang Công cụ bổ trợ liệt kê đủ 46 phần mềm phụ liên kết, có nút Mở.",
  "url": "https://github.com/filescualuu/mr-luu-tools/releases/latest/download/MrLuuTools-Setup.exe",
  "patch": {
   "base": "https://raw.githubusercontent.com/filescualuu/mr-luu-tools/main/update/f/",
@@ -95,16 +95,16 @@
     652800
    ],
    "dangbai.cp312-win_amd64.pyd": [
-    "cbf7a4b7e93bc75729de676c831e54a23f459844a332ca79836819021329b034",
-    872960
+    "4aae85e83ded04af1e6ac46786273c11a75ee9753b2e9347da70e428f2544850",
+    877568
    ],
    "db.cp312-win_amd64.pyd": [
     "2d3200d93fbfb12ca7dd8a2a2d431c321f03a1784bfc89e605c7650791fa3d00",
     541696
    ],
    "dub.cp312-win_amd64.pyd": [
-    "cade6eeddb7c2bb44659ef09794e6df193c082731590178c0a5c7c95b561714f",
-    805888
+    "6f91f8904ea36583cf5572592b822129eb47bb1d02f1108f672e0b544a2e60ef",
+    806912
    ],
    "ed25519.cp312-win_amd64.pyd": [
     "533a58e477d9e42b38ffd8204a1bbf1852a66cdaef474613b94694e8f4e2174e",
@@ -439,8 +439,8 @@
     508416
    ],
    "tools.cp312-win_amd64.pyd": [
-    "853be4da0f48c2a4d3f756eecdd8335ac56b4e3811c9da63854b10283a9bff96",
-    686592
+    "7d437df32a84b2cdc312f92e07f8dc85b3838e65fd559b8a8cbe35a0dbfdd8f1",
+    738304
    ],
    "topic.cp312-win_amd64.pyd": [
     "19fbab46ae2cdc274edae57ae43689121dee3e067eb751c271132f917457537c",
@@ -459,11 +459,11 @@
     676352
    ],
    "updates.cp312-win_amd64.pyd": [
-    "7ab5243213b8ee57e1bd61da1894f8ff527b35d0457d61a8808d158a3f7e9ac8",
+    "ed20f521825c2c72aef1c8d3ebeaf53c63df0dc92630a01331f5550e378ce865",
     610816
    ],
    "version.txt": [
-    "41587ea1713d3bf12da3b6fc68818db489ba7fa7a7458198cea111009132f2c9",
+    "b389fd695d0f1725d524f22834c6aabefebc74cb314e9532f7e8a25c29ee47d2",
     5
    ],
    "videos.cp312-win_amd64.pyd": [
@@ -517,6 +517,6 @@
    "faster-whisper",
    "vieneu"
   ],
-  "sig": "3VVFl55Ivf5KnvHWpsYF/H5lZRPj7aGmUjoAO+FbBKcVTF/Ed71ayl3skHZWXrV+G7Fu7GF+t5ZEIDuetOYrAw=="
+  "sig": "HE7ixdhLj9I9p4LCVlEId/WZw++VvLb2dJEmRwohpyjqbh1ARPw9JNJHm871XziHEACJ+MbwkeOMT7KwHnTdAw=="
  }
 }
