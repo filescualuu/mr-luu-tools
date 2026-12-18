@@ -1,7 +1,7 @@
 {
- "version": "1.1.5",
+ "version": "1.1.6",
  "date": "2026-12-18",
- "notes": "Giọng lồng to được tới 200%, tắt được in phụ đề khi lồng tiếng, phim dài không bị cắt ngang, giữ lại tệp giọng lồng, chạy ẩn không chiếm màn hình, trang Tài khoản theo chủ đề.",
+ "notes": "Sửa lỗi báo nhầm thiếu Bộ đăng bài (thành tuỳ chọn, chỉ đường sang trang Kênh); cài Chrome được cả khi máy thiếu winget; trang Công cụ bổ trợ ghi chú rõ hơn. Gồm đủ thay đổi của 1.1.5.",
  "url": "https://github.com/filescualuu/mr-luu-tools/releases/latest/download/MrLuuTools-Setup.exe",
  "patch": {
   "base": "https://raw.githubusercontent.com/filescualuu/mr-luu-tools/main/update/f/",
@@ -451,8 +451,8 @@
     508416
    ],
    "tools.cp312-win_amd64.pyd": [
-    "7d437df32a84b2cdc312f92e07f8dc85b3838e65fd559b8a8cbe35a0dbfdd8f1",
-    738304
+    "1175a42c055fd461133403902f0c3c1850234762675fab2c48d3d42a14492ad8",
+    744448
    ],
    "tools_kiem_giong.cp312-win_amd64.pyd": [
     "6ae9eef883ccc1247c2f7a535be692a4164de87bf0fadeb9a22f09c54ed99b83",
@@ -483,11 +483,11 @@
     676352
    ],
    "updates.cp312-win_amd64.pyd": [
-    "7fe7a38a4d98b4dd8f7be06eeb55201761bcbb14cf8175087d05e2caff2863e8",
+    "6de2dc1eef428f4474981ace64f31039e84f734754fc36d1a14f8bf1f68636c9",
     610816
    ],
    "version.txt": [
-    "2306deab5abc025bcdea64017c121b95106baf78145aaf4eda3883e93979ce48",
+    "04d8966c7aad626e657e229f411cca5d32f69c1ae76f06e93542ac6b5ef12d47",
     5
    ],
    "videos.cp312-win_amd64.pyd": [
@@ -541,6 +541,6 @@
    "faster-whisper",
    "vieneu"
   ],
-  "sig": "PDPH9QDsHcThIi7em+dM3N8INOvSLxRIzYJKOTMndl0nO02aKTEWxy+psy+cEc0c5PVjthI3VMwyXpabr375Ag=="
+  "sig": "fNluD5AOkpoOxmgEFDl7eR5pZCp0tqno7K76Mf5b7bRdJ8DDSW26fapkOwYtf1vlfjuIDSAXJS7RptpCRTIKCA=="
  }
 }
