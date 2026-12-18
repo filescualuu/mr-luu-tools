@@ -50,6 +50,7 @@
       <a href="#/chu-de" data-p="chu-de" class="nav-home"><svg class="ic"><use href="#i-flow"/></svg><span class="l">Quản lý chủ đề</span></a>
       <section class="nav-sec"><div class="nav-group"><i>1</i>Chuẩn bị nền tảng</div>
         <a href="#/kenh" data-p="kenh"><svg class="ic"><use href="#i-chan"/></svg><span class="l">Kênh &amp; tài khoản</span></a>
+        <a href="#/tai-khoan" data-p="tai-khoan"><svg class="ic"><use href="#i-users"/></svg><span class="l">Tài khoản &amp; hồ sơ Chrome</span></a>
         <a href="#/tao-kenh" data-p="tao-kenh"><svg class="ic"><use href="#i-spark"/></svg><span class="l">Tạo kênh mới</span></a>
         <a href="#/xay-kenh" data-p="xay-kenh"><svg class="ic"><use href="#i-proj"/></svg><span class="l">Dự án &amp; bộ não AI</span></a>
         <a href="#/nhan-vat" data-p="nhan-vat"><svg class="ic"><use href="#i-char"/></svg><span class="l">Nhân vật KOL ảo</span></a>
@@ -134,5 +135,6 @@
 <script src="/webchat.js"></script>
 <script src="/staff.js"></script>
 <script src="/phim.js"></script>
+<script src="/chromeacc.js"></script>
 </body>
 </html>
