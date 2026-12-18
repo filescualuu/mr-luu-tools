@@ -1,7 +1,7 @@
 {
- "version": "1.1.7",
+ "version": "1.1.8",
  "date": "2026-12-18",
- "notes": "D:/Mr Luu Tools - chia se/release/GHI-CHU-1.1.7.md",
+ "notes": "D:/Mr Luu Tools - chia se/release/GHI-CHU-1.1.8.md",
  "url": "https://github.com/filescualuu/mr-luu-tools/releases/latest/download/MrLuuTools-Setup.exe",
  "patch": {
   "base": "https://raw.githubusercontent.com/filescualuu/mr-luu-tools/main/update/f/",
@@ -59,8 +59,8 @@
     464896
    ],
    "boot.cp312-win_amd64.pyd": [
-    "91f57f2b6fd63f151fd71cbe09da9b2a6f029e6f2efe155df02fb2622362848a",
-    479232
+    "8e591d837e174bfbb1bb89c127f32184283cc9b9cfdbf921b5e4162941398acd",
+    486912
    ],
    "brain.cp312-win_amd64.pyd": [
     "27c6814f30233f7204b07b1ca6e2155c3bf169a6bc16c5fa8323cb6d2dc3ddef",
@@ -263,8 +263,8 @@
     516096
    ],
    "server.cp312-win_amd64.pyd": [
-    "3b54bc60cd563f2c77b0cd37a1af0d447f74467c63cd0830d46b9274a5df1bbf",
-    1468416
+    "fc1ed1c160c6694b745ab68661b69eb8d9a4e0d4fc76b6755b3002bc2efe674f",
+    1468928
    ],
    "skills/01-hook-3-giay.mlt": [
     "37ec84b7de85fa6b1b92e688616b97c848dcfca8755f31c19d5dff1236872376",
@@ -303,8 +303,8 @@
     675840
    ],
    "static/about.js": [
-    "c641fdcaa1f51be1512cf4f5f1c6b83808cea68c2298a1d18a84e2aef3b2f113",
-    40468
+    "292688776c80c912adc348968bc388a289ace0f58f537b98e02f824af081281d",
+    41639
    ],
    "static/affiliate.js": [
     "8ed0127dfb925d3d67a0f41bf40d33d60a095708e8b273b07b05bafbcf506798",
@@ -483,11 +483,11 @@
     676352
    ],
    "updates.cp312-win_amd64.pyd": [
-    "9e225565db324cad43209e164109a327da91703ba256a9976243c992d66b44c3",
-    648192
+    "4223ac98842ea068cb5e9eaefdab49e5de32e704f6c9ddf927e3f6f34138b212",
+    655872
    ],
    "version.txt": [
-    "a15c279bee3a547db747a27e302199263e396fe44be6166527cd4a3f349338cb",
+    "9939ef896c5fbb7d93767ae2c17222f4bed5d3c18988829ef71bd78f7410b7f9",
     5
    ],
    "videos.cp312-win_amd64.pyd": [
@@ -536,11 +536,8 @@
    "yt-dlp",
    "pyyaml",
    "numpy",
-   "onnxruntime",
-   "anthropic",
-   "faster-whisper",
-   "vieneu"
+   "anthropic"
   ],
-  "sig": "GlLlz0jQZ8U/Raiu/n1dAumpqglE3dZRaSE2p8u4ciKszEQP4Fo27cBaeAyatQNHnf3VcYaa/s2SvECoZWQ4Dg=="
+  "sig": "WOIz0/76ag8BXbdadxwBrUcUHiVBYTWHdPLFOHZt8U6ipXPOUniqxYG/CbYbYAxjK9nwRwhjOxg1Ket7bhy3Bg=="
  }
 }
