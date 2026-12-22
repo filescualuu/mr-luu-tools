@@ -1,7 +1,7 @@
 {
- "version": "1.1.8",
- "date": "2026-12-18",
- "notes": "D:/Mr Luu Tools - chia se/release/GHI-CHU-1.1.8.md",
+ "version": "1.1.9",
+ "date": "2026-12-22",
+ "notes": "D:/Mr Luu Tools - chia se/release/GHI-CHU-1.1.9.md",
  "url": "https://github.com/filescualuu/mr-luu-tools/releases/latest/download/MrLuuTools-Setup.exe",
  "patch": {
   "base": "https://raw.githubusercontent.com/filescualuu/mr-luu-tools/main/update/f/",
@@ -19,7 +19,7 @@
     619520
    ],
    "ai.cp312-win_amd64.pyd": [
-    "d1dd84f9a0c248c67b136ff0f788b2cfbb351cab659a4451ad9750d2786dd880",
+    "23e5da106c4e146df581a05ab14cb1d36040bb20e60da7b0375ec6b5e8620e38",
     740864
    ],
    "aiacc.cp312-win_amd64.pyd": [
@@ -27,7 +27,7 @@
     726016
    ],
    "aispend.cp312-win_amd64.pyd": [
-    "70998f5c9f51a0e216ed6ff288a5c6a270f95188f1a77ccc8493ed9dff93ab87",
+    "9a10207b62d6b9e499c1802b13d392cad4df45ab4b80f90aea27f21243aedad6",
     463872
    ],
    "aivideo.cp312-win_amd64.pyd": [
@@ -103,7 +103,7 @@
     877568
    ],
    "db.cp312-win_amd64.pyd": [
-    "08d8a51a12c799130892dbfd44cb63ed2edb01e045fe2263b3d488fc5c939332",
+    "c33788b460f909c2ea1d4dbd44971b00b4d3805c18012d2e89a8233b8d24886e",
     542208
    ],
    "dub.cp312-win_amd64.pyd": [
@@ -155,8 +155,8 @@
     659968
    ],
    "keyring.cp312-win_amd64.pyd": [
-    "9ff9823dfa49a3ee0939e2440fa7d264a19a7f4f75b038d70c94d83945c28b03",
-    579072
+    "f278fc6f5e7de6160680c5ea1806992b5c9c88c069cd5a33787d223ed4682ac7",
+    580096
    ],
    "layouts.cp312-win_amd64.pyd": [
     "d3070caa2a203736b86cbbf085a83d9dba34058732ae2030ab8850688cd492bb",
@@ -219,8 +219,8 @@
     393216
    ],
    "oai.cp312-win_amd64.pyd": [
-    "c5969c9442aefbf044eb54ecbd19e34984fc594d7570e5312abb1ec2b2a85f69",
-    478720
+    "64cea512176b3e974c3ed24e260371c7b4710d00f3f84f2e7bdfbefa2ac97d6b",
+    486400
    ],
    "pack.cp312-win_amd64.pyd": [
     "2b761b0c2c3f0a23ee048e2848fe76dcf1794367d725d2508238f94472d658a0",
@@ -263,8 +263,8 @@
     516096
    ],
    "server.cp312-win_amd64.pyd": [
-    "fc1ed1c160c6694b745ab68661b69eb8d9a4e0d4fc76b6755b3002bc2efe674f",
-    1468928
+    "cd7cf4b95d85c71e3357e456a10e752d131e2a85c7bf58a2529fb7c0391a94ce",
+    1469440
    ],
    "skills/01-hook-3-giay.mlt": [
     "37ec84b7de85fa6b1b92e688616b97c848dcfca8755f31c19d5dff1236872376",
@@ -319,8 +319,8 @@
     28324
    ],
    "static/app.js": [
-    "a6467e1dbf1300ab100016961cfa32148453c49f54bbf92b4bcb5bbc52ebf47c",
-    261025
+    "b2d1776c559d1501e172aa0c9d707f9d071237fc979e86779c8e04a3a92f6d56",
+    261691
    ],
    "static/author/avatar.jpg": [
     "bb98ade2b8e5f51ff531690c6cb2f8fdc2dd183723c047931cd26de34f195dd6",
@@ -483,11 +483,11 @@
     676352
    ],
    "updates.cp312-win_amd64.pyd": [
-    "4223ac98842ea068cb5e9eaefdab49e5de32e704f6c9ddf927e3f6f34138b212",
+    "d31c67557c3df0a776acdb973dd33bb092c1ab4bc44d10ba3c621ed0fbe70c29",
     655872
    ],
    "version.txt": [
-    "9939ef896c5fbb7d93767ae2c17222f4bed5d3c18988829ef71bd78f7410b7f9",
+    "48456eb771dfaa1b1fd60fff3c52b3593a0bf94489a61cf96b4c8309d0426726",
     5
    ],
    "videos.cp312-win_amd64.pyd": [
@@ -538,6 +538,6 @@
    "numpy",
    "anthropic"
   ],
-  "sig": "WOIz0/76ag8BXbdadxwBrUcUHiVBYTWHdPLFOHZt8U6ipXPOUniqxYG/CbYbYAxjK9nwRwhjOxg1Ket7bhy3Bg=="
+  "sig": "w/hLofzlVae5Lts5H5AFDp6/n156gc1r5GOk48/SrcLtJLzn6bwSMa3wxGdeVm4LVAVnqhP6rNbNdWIXM1oJBA=="
  }
 }
