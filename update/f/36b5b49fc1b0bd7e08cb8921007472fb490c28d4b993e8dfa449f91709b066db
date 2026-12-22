@@ -67,7 +67,9 @@
         <a href="#/kho-skill" data-p="kho-skill"><svg class="ic"><use href="#i-book"/></svg><span class="l">Kho skill & viết kịch bản</span></a>
         <a href="#/xuong" data-p="xuong"><svg class="ic"><use href="#i-film"/></svg><span class="l">Giọng đọc &amp; Video</span></a>
         <a href="#/phim-code" data-p="phim-code"><svg class="ic"><use href="#i-film"/></svg><span class="l">Phim viết bằng code</span></a>
+        <a href="#/anh-video" data-p="anh-video"><svg class="ic"><use href="#i-film"/></svg><span class="l">Ảnh thành video</span></a>
         <a href="#/video-affiliate" data-p="video-affiliate"><svg class="ic"><use href="#i-coins"/></svg><span class="l">Video Affiliate</span></a>
+        <a href="#/loc-san-pham" data-p="loc-san-pham"><svg class="ic"><use href="#i-search"/></svg><span class="l">Lọc sản phẩm affiliate</span></a>
         <a href="#/kenh-affiliate" data-p="kenh-affiliate"><svg class="ic"><use href="#i-box"/></svg><span class="l">Kênh affiliate</span></a>
         <a href="#/tai-video" data-p="tai-video"><svg class="ic"><use href="#i-film"/></svg><span class="l">Tải video</span></a>
         <a href="#/thu-vien" data-p="thu-vien"><svg class="ic"><use href="#i-lib"/></svg><span class="l">Thư viện</span></a>
@@ -119,6 +121,8 @@
 <script src="/aiacc.js"></script>
 <script src="/skills.js"></script>
 <script src="/affiliate.js"></script>
+<script src="/anhvideo.js"></script>
+<script src="/affpick.js"></script>
 <script src="/sounds.js"></script>
 <script src="/affnet.js"></script>
 <script src="/viral.js"></script>

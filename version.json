@@ -1,7 +1,7 @@
 {
- "version": "1.1.9",
+ "version": "1.2.0",
  "date": "2026-12-22",
- "notes": "D:/Mr Luu Tools - chia se/release/GHI-CHU-1.1.9.md",
+ "notes": "D:/Mr Luu Tools - chia se/release/GHI-CHU-1.2.0.md",
  "url": "https://github.com/filescualuu/mr-luu-tools/releases/latest/download/MrLuuTools-Setup.exe",
  "patch": {
   "base": "https://raw.githubusercontent.com/filescualuu/mr-luu-tools/main/update/f/",
@@ -13,6 +13,10 @@
    "affnet.cp312-win_amd64.pyd": [
     "081448636657fdd717bd1daa892fddd168f7d89698a7b4fbdf5db08193b6ff88",
     492544
+   ],
+   "affpick.cp312-win_amd64.pyd": [
+    "624af0475120b8ca6dafda684ad203d0e3525be3fbeec60237644ec2c9ad92f4",
+    560640
    ],
    "afftrack.cp312-win_amd64.pyd": [
     "e86b87132ab6d0ad120c261547b56fd85d9f613b43c3ef991bd3d43735f0e6a8",
@@ -33,6 +37,10 @@
    "aivideo.cp312-win_amd64.pyd": [
     "4cc7ac14119aab2a06a158bcd861f20f68e903eaaffe834641533e328704d4c4",
     699392
+   ],
+   "anhvideo.cp312-win_amd64.pyd": [
+    "e2d1305bb7b08aca8158dc47bc6bcdfd2bcdc71a28e1d9998acf99988f429fcb",
+    459776
    ],
    "apps.cp312-win_amd64.pyd": [
     "da6d43cc49e7705571bc88d4f41f83d0875d41f0fc7c6fb14da9f34ebf04a88d",
@@ -139,8 +147,8 @@
     681984
    ],
    "gemini.cp312-win_amd64.pyd": [
-    "b48f37c84eb9944d0cf702100c7f18eb275604b754866239cafe055e6862ef87",
-    493568
+    "4f002f5d7f19bda138bcd0990ee6540b0a8e93c06d06c5c063339ceb7acd7829",
+    504320
    ],
    "grow.cp312-win_amd64.pyd": [
     "7a9d1a6fcf97b454fe83d2bed3d83b0d144a20125f16faca73bc51851f209873",
@@ -263,8 +271,8 @@
     516096
    ],
    "server.cp312-win_amd64.pyd": [
-    "cd7cf4b95d85c71e3357e456a10e752d131e2a85c7bf58a2529fb7c0391a94ce",
-    1469440
+    "0cec672699dc3db635370582fdbba1be167897cc57535537f700c0a444afb531",
+    1495040
    ],
    "skills/01-hook-3-giay.mlt": [
     "37ec84b7de85fa6b1b92e688616b97c848dcfca8755f31c19d5dff1236872376",
@@ -314,9 +322,17 @@
     "e4b598c95de701b1f6806e629ae08f4930ba2e37a13829841e6769e35b2d09bd",
     13377
    ],
+   "static/affpick.js": [
+    "3039353d8a5cf1517cb17b770a1e9b08b6550656c95788f27ac4413af9d0eb1b",
+    6872
+   ],
    "static/aiacc.js": [
     "e46d5182826825e6066e00bf95a2bc3fc96bffd6331900dd2f96ddf1fe3e244b",
     28324
+   ],
+   "static/anhvideo.js": [
+    "eb0ef931d99c413375a9b21a17ce1ed9dd654015aaeb6960f733bad5d7e6f915",
+    7469
    ],
    "static/app.js": [
     "b2d1776c559d1501e172aa0c9d707f9d071237fc979e86779c8e04a3a92f6d56",
@@ -351,8 +367,8 @@
     20663
    ],
    "static/index.html": [
-    "fd5e54c70b52ac90268a5ddd82ba4cfa49d29b6f743bdcb3437da42d8b45007a",
-    13264
+    "36b5b49fc1b0bd7e08cb8921007472fb490c28d4b993e8dfa449f91709b066db",
+    13631
    ],
    "static/logo-full.svg": [
     "fab53f630090af52ea6411a6230d51d11e09732eefb6752323cc565575095fa2",
@@ -483,16 +499,16 @@
     676352
    ],
    "updates.cp312-win_amd64.pyd": [
-    "d31c67557c3df0a776acdb973dd33bb092c1ab4bc44d10ba3c621ed0fbe70c29",
+    "533c100c8655334610339045162d4ca1acf4ee99b5c5f59a1c416276226943bd",
     655872
    ],
    "version.txt": [
-    "48456eb771dfaa1b1fd60fff3c52b3593a0bf94489a61cf96b4c8309d0426726",
+    "9f77034b1eb57d24f21ac7deb65c9cc99f63b72775e311f1f280ab2b6c2e06a2",
     5
    ],
    "videos.cp312-win_amd64.pyd": [
-    "389f679c98b61d3b9d1ccd00281d412ede14a20f8639ead3f7bf7f3f075a5448",
-    985600
+    "abb5adaeacc2c2ffb4d36e2871df2b8739dfddc59d3c8d3a9576d78a105fe167",
+    989184
    ],
    "vidgen.cp312-win_amd64.pyd": [
     "e229275822d4c1ab9dc005b52a10e687d321aff17f054f23bd2c8b62a763e756",
@@ -538,6 +554,6 @@
    "numpy",
    "anthropic"
   ],
-  "sig": "w/hLofzlVae5Lts5H5AFDp6/n156gc1r5GOk48/SrcLtJLzn6bwSMa3wxGdeVm4LVAVnqhP6rNbNdWIXM1oJBA=="
+  "sig": "PXZpPW/V/oVoINzkNnpSNUzbIQVOJ4MiS7N+Ch7gYP2U7HQNswYM/qNc2cilIkU68I0WOpmLebZFbwGGLLiuCg=="
  }
 }
