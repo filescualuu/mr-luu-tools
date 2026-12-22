@@ -1,6 +1,66 @@
 {
  "ban": [
   {
+   "version": "1.2.0",
+   "date": "2026-12-22",
+   "items": [
+    "Ảnh thành video (mục mới ở Sản xuất nội dung): thả 1–10 ảnh sản phẩm, quán, địa điểm. AI nhìn ảnh, đọc chữ trên ảnh, tra thêm thông tin dạng chữ rồi dựng video dọc 9:16 có giọng đọc, phụ đề, nhạc nền. Chọn được nhân vật KOL ảo có sẵn làm người dẫn chuyện (giọng, tính cách). Video thành bài nháp để bạn duyệt rồi mới hẹn đăng. Chỉ dùng ảnh của bạn, không tải ảnh hay video của người khác. Cần khoá Gemini để AI nhìn ảnh.",
+    "Lọc sản phẩm affiliate (mục mới): gõ từ khoá hoặc ngành, phần mềm mở trang Hoa hồng sản phẩm của Shopee Affiliate. Bạn tự đăng nhập tài khoản của bạn trong cửa sổ đó. Bảng xếp hạng theo % hoa hồng, lượt bán, đánh giá, giá; lọc theo lượt bán, đánh giá, khoảng giá. Có nút lấy link tiếp thị, tạo bài nháp và làm video. Phần mềm không lưu mật khẩu; mặc định không nhớ đăng nhập.",
+    "Mọi bài có link tiếp thị (cả video affiliate) đều tự thêm dòng \"Có link tiếp thị liên kết\" và #quangcao theo Luật Thương mại điện tử."
+   ]
+  },
+  {
+   "version": "1.1.9",
+   "date": "2026-12-22",
+   "items": [
+    "Dùng khoá AI mua của bên thứ ba: Cài đặt → AI có thêm nguồn Tương thích OpenAI (địa chỉ máy chủ riêng). Dán địa chỉ máy chủ (chỉ nhận https), khoá và tên model như bên bán cho, rồi bấm Kiểm tra khoá. Khoá được Windows mã hoá trên máy, chỉ hiện 4 ký tự cuối. Khoá bên thứ ba do bạn tự chịu trách nhiệm: nội dung gửi cho AI đi qua máy chủ của bên bán.",
+    "Gồm đủ thay đổi của 1.1.8: cập nhật một nút, báo rõ lý do khi cập nhật lỗi, gói nặng không chặn cập nhật."
+   ]
+  },
+  {
+   "version": "1.1.8",
+   "date": "2026-12-18",
+   "items": [
+    "Sửa lỗi máy không tự cập nhật được: máy nào lúc cài từng cài hỏng gói nặng (giọng VieNeu, nhận dạng lời nói, ONNX) thì bản cập nhật cũng hỏng theo. Nay gói nặng không còn chặn cập nhật; thiếu gói nào thì cài riêng ở trang Công cụ bổ trợ.",
+    "Cập nhật lỗi thì nói rõ lý do (mất mạng, phần mềm diệt virus chặn, ổ đầy…), có nút Thử lại và nút Tải bộ cài và cài đè.",
+    "Không còn nửa cũ nửa mới: thay tệp giữa chừng bị chặn thì phần mềm trả lại đủ bản cũ và vẫn mở được.",
+    "Gồm đủ thay đổi của 1.1.7: cập nhật một nút, bộ cài tự tắt bản cũ, khoá API trả phí của bạn (thêm OpenRouter, mã hoá trên máy)."
+   ]
+  },
+  {
+   "version": "1.1.7",
+   "date": "2026-12-18",
+   "items": [
+    "Cập nhật một nút: có bản mới thì đầu màn hình hiện dải báo. Bấm Cập nhật ngay, phần mềm tự tải, kiểm chữ ký, khởi động lại và mở lại ở bản mới, có thanh tiến trình. Máy đang dựng video hay đang gửi tin thì phần mềm báo và cho chọn Cập nhật khi xong việc. Bản mới lỗi thì tự quay về bản cũ.",
+    "Sửa lỗi cài đè vẫn thấy bản cũ: bộ cài tự tắt Mr Lưu Tools đang chạy ngầm trước khi chép tệp mới, và không quay về bản cũ sau khi cài đè.",
+    "Khoá API trả phí của bạn: thêm OpenRouter (một khoá dùng được nhiều hãng). Cùng với Claude, OpenAI, Gemini, DeepSeek, Meta: dán khoá ở Cài đặt → AI, bấm Kiểm tra khoá (miễn phí). Khoá được Windows mã hoá trên máy, giao diện chỉ hiện 4 ký tự cuối. Xếp được thứ tự dự phòng khi AI chính hết lượt. Mục Hạn mức chi tiêu ước tính tiền theo tháng.",
+    "Lời trong phần mềm gọi người dùng là \"bạn\". Trang Công cụ bổ trợ có thêm nơi tải Recordly (quay màn hình, miễn phí)."
+   ]
+  },
+  {
+   "version": "1.1.6",
+   "date": "2026-12-18",
+   "items": [
+    "Sửa lỗi trang Công cụ bổ trợ: máy đã cài bằng bộ cài báo nhầm \"thiếu Bộ đăng bài dangbai\" dù phần mềm có sẵn bộ này. Nay mục này hiện đúng là có sẵn.",
+    "Bộ đăng bài thành tuỳ chọn: chỉ cần khi đăng Fanpage hoặc Telegram. Chưa nối kênh nào thì phần mềm chỉ đường sang trang Kênh để thêm, không còn chặn như một mục bắt buộc.",
+    "Cài Chrome trên máy thiếu trình cài Windows (winget): nút Cài đặt tự tải bộ cài chính hãng của Google.",
+    "Trang Công cụ bổ trợ dễ hiểu hơn: phần mềm cùng bộ (iMuse, iCast, iTube, iContent, iCut) ghi rõ là phần mềm riêng, chỉ cần khi dùng chức năng đó; Obsidian và Handy có ghi nơi tải miễn phí.",
+    "Gồm đủ các thay đổi của bản 1.1.5: giọng lồng tới 200%, tắt được in phụ đề khi lồng tiếng, phim dài không bị cắt ngang, giữ tệp giọng lồng, chạy ẩn, trang Tài khoản theo chủ đề."
+   ]
+  },
+  {
+   "version": "1.1.5",
+   "date": "2026-12-18",
+   "items": [
+    "Âm lượng lồng tiếng: thêm ô \"Giọng lồng\" trong Cài đặt. Đặt 2 thì giọng lồng to gấp đôi (200%). Đi cùng mức sàn tiếng gốc 0.5: lúc nhân vật nói, tiếng gốc còn 50%.",
+    "Phim dài không còn bị cắt ngang: bước dựng video cuối được chờ lâu hơn gấp 3 lần, phim gần 2 tiếng chạy trên máy bận vẫn ra được.",
+    "Giữ lại giọng lồng: sau mỗi lần lồng, tệp giọng được lưu riêng, muốn trộn lại mức âm khác thì không phải lồng lại từ đầu.",
+    "Không bật cửa sổ chiếm màn hình: các tiến trình phụ chạy ẩn, Chrome mở thu nhỏ, không giật con trỏ khi anh chị đang làm việc khác hay chơi game.",
+    "Tắt in phụ đề khi lồng tiếng: Cài đặt có ô \"In phụ đề lên video lồng tiếng\". Bỏ chọn thì video chỉ che chữ gốc, không in phụ đề Việt, để in phụ đề khác (vd tiếng Anh) sau.",
+    "Trang Tài khoản: xem các tài khoản đăng bài theo chủ đề, tài khoản nào dùng chung nhiều chủ đề, kèm giới hạn 6 bài/giờ, 25 bài/ngày."
+   ]
+  },
+  {
    "version": "1.1.4",
    "date": "2026-12-15",
    "items": [
