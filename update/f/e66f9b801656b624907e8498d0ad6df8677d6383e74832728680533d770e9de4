@@ -37,9 +37,48 @@ Dữ liệu nằm trên máy bạn. Phần mềm miễn phí, cần khoá kích 
 5. **Tạo chủ đề:** *Dự án & bộ não AI → + Dự án*. Điền sản phẩm, khách mục tiêu, gắn kênh. Dán tài liệu, nối thư mục hoặc kho Obsidian để AI viết đúng giọng.
 6. **Ra bài đầu tiên:** trang *Hôm nay* có mục **Bắt đầu trong 10 phút**: chọn mục tiêu, chọn AI, nối một kênh, tạo một nhân vật, ra video đầu tiên. Bước nào xong tự đánh dấu ✓.
 
+## Mới trong bản 1.3.0
+
+- **Menu gọn lại:** 16 mục thay cho 35. Các trang cùng một việc gom vào một mục, chuyển qua lại bằng hàng thẻ dưới tiêu đề. Tên trang cũ giữ nguyên.
+- **Tìm nhanh:** bấm `Ctrl + K` rồi gõ việc muốn làm, không cần dấu, ví dụ “long tieng”, “hen gio”, “fanpage”.
+- **Tải cả kênh dạng lưới:** *Tải video* → *Lấy cả kênh*.
+- **Fanpage đăng cả khi tắt máy**, và chọn cách xử lý bài lỡ giờ hẹn: *Cài đặt* → *Giới hạn an toàn cho mỗi kênh*.
+- **Mở trang nhanh hơn nhiều:** Làm video, Cài đặt, Đa nhiệm mở gần như ngay, kể cả khi iMuse, iCast, iCut đang tắt.
+- **Nối Fanpage dễ hơn:** dán Page token hay token cá nhân đều được.
+
+### Tải cả kênh rồi làm video
+
+1. Mở *Tải video* → *Lấy cả kênh*, dán link trang kênh Douyin, TikTok, YouTube hoặc Bilibili, bấm **Xem video**. Bước này chỉ đọc danh sách, chưa tải gì.
+2. Sắp theo nhiều xem, lọc theo lượt xem hay độ dài, tích các video cần lấy rồi bấm **Tải**.
+3. Video tải xong thì hiện nút **Lồng tiếng Việt**, **Dựng lại**, **Chia nhỏ**. Bấm là video được đưa sẵn vào trang làm video.
+4. Kênh đã xem được nhớ lại để lần sau bấm một cái là xem video mới.
+
+Douyin mở một cửa sổ Chrome riêng. Nếu Douyin đòi đăng nhập hoặc xác minh, bạn tự làm trong *Công cụ bổ trợ* → *Hồ sơ Chrome Douyin*. Chỉ tải video bạn có quyền dùng.
+
+### Tắt máy thì bài hẹn có đăng không?
+
+- Mặc định **không**: phần mềm chạy trên máy bạn, máy phải bật và phần mềm đang chạy thì mới đăng.
+- Riêng **Fanpage** có thể đăng khi tắt máy: *Cài đặt* → *Bài hẹn giờ của Fanpage* → **Giao Facebook giữ lịch**. Bài được gửi trước lên Trang ở dạng đã lên lịch (xem được trong Meta Business Suite), Facebook tự đăng đúng giờ. Máy cần bật ít nhất 20 phút trước giờ đăng để kịp gửi. Sửa, huỷ, xoá bài trong phần mềm thì bản trên Facebook cũng được gỡ.
+- **Bài lỡ giờ** (máy tắt qua giờ hẹn hơn 30 phút), chọn một trong ba: đăng bù ngay khi mở máy (mặc định), dời sang khung giờ trống kế tiếp, hoặc dừng lại chờ bạn quyết. Cách nào cũng có thông báo.
+
+### Nối Fanpage báo lỗi thì xem đâu?
+
+Dán **Page token** hoặc **token cá nhân** vào ô token, ô ID Trang để trống cũng được. Bấm Lưu là phần mềm hỏi Facebook ngay và ghi rõ lý do nếu chưa được: token hết hạn, thiếu quyền, chưa tích chọn Trang, hay ID không khớp. Cần đủ quyền `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`.
+
 ## Phần mềm làm được gì (theo thứ tự trên menu)
 
 Menu xếp theo đúng trình tự công việc, đi từ trên xuống. Rê chuột lên mục menu hay nút bấm là hiện giải thích.
+
+| Nhóm | Mục trên menu và các trang bên trong |
+|---|---|
+| | **Hôm nay**: Việc hôm nay, Số liệu 7 ngày (trước là *Bảng điều khiển*) |
+| Chuẩn bị | **Kênh đăng bài**: Kênh & tài khoản, Hồ sơ Chrome, Tạo kênh mới. **Dự án**: Dự án, Quản lý chủ đề, Nhân vật KOL ảo. **Trí tuệ nhân tạo**: Nhân viên AI, Tài khoản AI, Bộ não AI |
+| Làm nội dung | **Tìm ý tưởng**: Trợ lý AI, Nghiên cứu YouTube, Chép công thức viral, Kho skill. **Tải video**. **Làm video**: Giọng đọc & Video, Ảnh thành video, Phim viết bằng code. **Thư viện**: Ảnh, video, bài viết; Âm thanh |
+| Đăng bài | **Bài và lịch đăng**: Lịch đăng, Tất cả bài, Hàng đợi đăng. **Tự động**: Tự động theo dự án, Luồng tự động |
+| Bán hàng | **Hộp thư khách**. **Khách hàng**: Phễu khách hàng, Tìm khách trong group. **Tiếp thị liên kết**: Lọc sản phẩm, Video Affiliate, Tài khoản & kho link, Trang link sản phẩm. **Kết quả**: Thống kê kênh, Nội dung ra tiền, Báo cáo bán hàng, Tự học |
+| Hệ thống | **Cài đặt**: Cài đặt, Công cụ bổ trợ, Đa nhiệm & sức máy, Nhật ký. **Hướng dẫn sử dụng** |
+
+Dưới đây là từng trang làm được gì:
 
 **Mở đầu**
 - **Hôm nay:** mọi việc trong ngày trên một danh sách: tin khách chưa trả lời, bài chờ duyệt, video dựng xong chưa đăng, khách đến hẹn. Xử lý xong thì tự gạch.
@@ -112,20 +151,7 @@ Phần mềm quản lý mạng xã hội chạy trên máy này. Phần mềm **
 
 Muốn tắt hẳn: mở Task Manager, kết thúc `pythonw.exe`. Muốn bỏ tự bật: xoá `Mr Lưu Tools.vbs` trong `shell:startup`.
 
-## Bố cục theo quy trình (bản 05/12/2026)
-
-Menu xếp đúng thứ tự công việc, đi từ trên xuống. Rê chuột lên mục menu hay nút bấm sẽ hiện giải thích.
-
-| Khâu | Trang | Làm gì |
-|---|---|---|
-| 🏠 | **Bảng điều khiển** | Lượt xem, bài đã đăng (xây kênh); khách tiềm năng, doanh thu (bán hàng); việc cần anh làm |
-| 1 · Chuẩn bị nền tảng | Kênh & tài khoản · Dự án & bộ não AI · Nhân vật KOL ảo · **Tài khoản AI** | Nối kênh, dạy AI theo dự án, tạo nhân vật, quản lý tài khoản các dịch vụ AI |
-| 2 · Tìm ý tưởng | Nghiên cứu YouTube · Trợ lý AI | Xu hướng, đối thủ, ý tưởng |
-| 3 · Sản xuất nội dung | **Kho skill & viết kịch bản** · Giọng đọc & Video · **Phim viết bằng code** · Thư viện · Tất cả bài | Viết kịch bản theo skill, dựng video, phim 100 kiểu không cần quay, quản lý ảnh/video |
-| 4 · Tự động & đăng | Luồng tự động · Tự động theo dự án · Lịch đăng · Hàng đợi đăng | Việc lặp lại chạy tự động |
-| 5 · Bán hàng | Hộp thư khách · Tìm khách trong group · Phễu khách hàng | Không sót khách, theo dõi đơn |
-| 6 · Đo & tối ưu | Thống kê kênh · Báo cáo bán hàng | |
-| Hệ thống | Cài đặt · Công cụ bổ trợ · **Đa nhiệm & sức máy** · Nhật ký · Hướng dẫn | |
+## Thanh trạng thái
 
 Góc phải dưới cùng hiện **CPU, RAM, GPU, VRAM** đang dùng (cập nhật 3 giây một lần); bấm vào đó để mở trang Đa nhiệm.
 
@@ -133,7 +159,8 @@ Góc phải dưới cùng hiện **CPU, RAM, GPU, VRAM** đang dùng (cập nh�
 
 Mở phần mềm là vào trang **Hôm nay**. Trang gom mọi việc trong ngày vào một danh sách: tin khách chưa trả lời, bài chờ duyệt, video dựng xong chưa đăng, khách đến hẹn, khách im lặng, báo cáo affiliate cần nhập, bài viết đêm đã xong…
 - Xử lý xong thì việc tự gạch đi. Bấm ô tròn để tự gạch nếu muốn để sau; có việc mới cùng loại thì nó hiện lại.
-- Ba con số trên cùng: **người theo dõi** tăng trong 7 ngày (các kênh nối API), **affiliate** (click, đơn, hoa hồng từ báo cáo anh nhập), **doanh thu** 7 ngày (đơn đã chốt).
+- Trên cùng: **người theo dõi** tăng trong 7 ngày (các kênh nối API) và **affiliate** (click, đơn, hoa hồng từ báo cáo bạn nhập).
+- Dải màu là **dòng chảy 7 ngày**: bài đã đăng, lượt xem, tương tác, tin nhắn, khách tiềm năng, đơn chốt, doanh thu. Dải dày hay mỏng theo số thật, chỗ nào thắt lại là chỗ cần sửa. Bấm vào số để mở trang chi tiết.
 - Ô 💡 gợi ý việc nên làm tiếp, lấy từ trang *Nội dung ra tiền*.
 
 ## 📖 Tự học (rút kinh nghiệm từ bài thật)
@@ -215,7 +242,7 @@ Mỗi câu hỏi có một mã riêng, câu trả lời phải mang đúng mã �
 
 ## 🗂 Quản lý chủ đề
 
-Menu **Quản lý chủ đề** (ngay dưới *Bảng điều khiển*) gom mọi chủ đề về một trang:
+Trang **Quản lý chủ đề** (mục *Dự án*) gom mọi chủ đề về một trang:
 - **Thẻ từng chủ đề:** số việc chờ anh, đang làm, chưa làm. Bấm thẻ để xem chủ đề đó.
 - **Việc chờ anh:** mọi việc của mọi chủ đề đang cần anh duyệt hoặc đã quá hạn. Trang *Hôm nay* cũng nhắc.
 - **Công việc:** thêm, sửa, xoá, đổi trạng thái. **Tài khoản, Lịch sắp tới, Nhật ký:** chỉ xem.

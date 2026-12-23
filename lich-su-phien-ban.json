@@ -1,6 +1,19 @@
 {
  "ban": [
   {
+   "version": "1.3.0",
+   "date": "2026-12-23",
+   "items": [
+    "Mở trang nhanh hơn nhiều: Làm video, Cài đặt, Đa nhiệm mở gần như ngay, kể cả khi các phần mềm đi kèm đang tắt.",
+    "Giao diện mới: gọn, rõ, có nền sáng, nền tối và bản xem trên điện thoại. Trang Hôm nay có dòng chảy 7 ngày, từ bài đăng, lượt xem tới đơn chốt và doanh thu.",
+    "Menu xếp lại theo thứ tự làm việc: chuẩn bị, làm nội dung, đăng bài, bán hàng. Còn 16 mục, các trang cùng việc nằm trong một mục. Bấm Ctrl + K để tìm chức năng, gõ không dấu cũng được.",
+    "Tải cả kênh dạng lưới: dán link kênh Douyin, TikTok, YouTube hoặc Bilibili, xem ảnh bìa, lượt xem, độ dài rồi tích chọn video cần tải. Tải xong bấm Lồng tiếng Việt, Dựng lại hoặc Chia nhỏ. Có kênh cần đăng nhập mới đọc được hết. Chỉ dùng video bạn có quyền dùng.",
+    "Fanpage đăng cả khi tắt máy: vào Cài đặt, mục Bài hẹn giờ của Fanpage, chọn Giao Facebook giữ lịch. Chức năng này mới, mặc định đang tắt, bạn nên thử với một bài trước. TikTok, YouTube, Zalo, Telegram vẫn cần bật máy.",
+    "Bài lỡ giờ hẹn vì máy tắt: chọn đăng bù khi mở máy, dời sang khung giờ kế tiếp, hoặc chờ bạn quyết. Cách nào cũng có thông báo.",
+    "Nối Fanpage dễ hơn: dán Page token hay token cá nhân đều được, ô ID Trang để trống cũng được. Chưa nối được thì phần mềm ghi rõ lý do bằng tiếng Việt."
+   ]
+  },
+  {
    "version": "1.2.0",
    "date": "2026-12-22",
    "items": [

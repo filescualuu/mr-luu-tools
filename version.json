@@ -1,7 +1,7 @@
 {
- "version": "1.2.0",
- "date": "2026-12-22",
- "notes": "D:/Mr Luu Tools - chia se/release/GHI-CHU-1.2.0.md",
+ "version": "1.3.0",
+ "date": "2026-12-23",
+ "notes": "- Mở trang nhanh hơn nhiều: Làm video, Cài đặt, Đa nhiệm mở gần như ngay, kể cả khi các phần mềm đi kèm đang tắt.\n- Giao diện mới: gọn, rõ, có nền sáng, nền tối và bản xem trên điện thoại. Trang Hôm nay có dòng chảy 7 ngày, từ bài đăng, lượt xem tới đơn chốt và doanh thu.\n- Menu xếp lại theo thứ tự làm việc: chuẩn bị, làm nội dung, đăng bài, bán hàng. Còn 16 mục, các trang cùng việc nằm trong một mục. Bấm Ctrl + K để tìm chức năng, gõ không dấu cũng được.\n- Tải cả kênh dạng lưới: dán link kênh Douyin, TikTok, YouTube hoặc Bilibili, xem ảnh bìa, lượt xem, độ dài rồi tích chọn video cần tải. Tải xong bấm Lồng tiếng Việt, Dựng lại hoặc Chia nhỏ. Có kênh cần đăng nhập mới đọc được hết. Chỉ dùng video bạn có quyền dùng.\n- Fanpage đăng cả khi tắt máy: vào Cài đặt, mục Bài hẹn giờ của Fanpage, chọn Giao Facebook giữ lịch. Chức năng này mới, mặc định đang tắt, bạn nên thử với một bài trước. TikTok, YouTube, Zalo, Telegram vẫn cần bật máy.\n- Bài lỡ giờ hẹn vì máy tắt: chọn đăng bù khi mở máy, dời sang khung giờ kế tiếp, hoặc chờ bạn quyết. Cách nào cũng có thông báo.\n- Nối Fanpage dễ hơn: dán Page token hay token cá nhân đều được, ô ID Trang để trống cũng được. Chưa nối được thì phần mềm ghi rõ lý do bằng tiếng Việt.",
  "url": "https://github.com/filescualuu/mr-luu-tools/releases/latest/download/MrLuuTools-Setup.exe",
  "patch": {
   "base": "https://raw.githubusercontent.com/filescualuu/mr-luu-tools/main/update/f/",
@@ -23,7 +23,7 @@
     619520
    ],
    "ai.cp312-win_amd64.pyd": [
-    "23e5da106c4e146df581a05ab14cb1d36040bb20e60da7b0375ec6b5e8620e38",
+    "9f21f402c452b5df47f423427a0bcda64df2793ac1cd3c2f1dd9ffeda49f6b84",
     740864
    ],
    "aiacc.cp312-win_amd64.pyd": [
@@ -43,8 +43,8 @@
     459776
    ],
    "apps.cp312-win_amd64.pyd": [
-    "da6d43cc49e7705571bc88d4f41f83d0875d41f0fc7c6fb14da9f34ebf04a88d",
-    555520
+    "411541632299935a67a17f26a8c17e5faf6c43b21ae06a3eaa83c7d143aacd9c",
+    556544
    ],
    "author.cp312-win_amd64.pyd": [
     "fd6c4e3d298b0fe2b8eb5705742eaeb22381e1f2fdf985cf7096b6ecd632a3d5",
@@ -55,7 +55,7 @@
     1304
    ],
    "autoedit.cp312-win_amd64.pyd": [
-    "3fda1b82797aa6f4047758a62a025a1f1f9bd64c5a5b089d22ae888153c0dfa2",
+    "15bb9d5783a3621508a583563062a49bbe9524bfc924f3ddbe8e01081f5fa16b",
     805888
    ],
    "autopilot.cp312-win_amd64.pyd": [
@@ -91,12 +91,12 @@
     413696
    ],
    "cliai.cp312-win_amd64.pyd": [
-    "1070735cef02f2d4a494d61798cdd847dc274d780e673a734241c0259e607517",
-    529920
+    "9705d0ed4a48b4f2dd2119915160bc9d2e604c5b0c927c092d78a61bfcd09c63",
+    537600
    ],
    "connectors.cp312-win_amd64.pyd": [
-    "83f994b81f1d426250e958ed3404470ed1c2e62cbc5f83f2b99e4efa1590ded2",
-    739328
+    "3f5035d90237282cc5e1d9ff624a11fee7e645fc3083269fe1c09f856663295f",
+    764416
    ],
    "crash.cp312-win_amd64.pyd": [
     "a3def3190ed126664e218418c254ba1b8a0c2f658e0b1bafa9d02101ce2d2757",
@@ -111,7 +111,7 @@
     877568
    ],
    "db.cp312-win_amd64.pyd": [
-    "c33788b460f909c2ea1d4dbd44971b00b4d3805c18012d2e89a8233b8d24886e",
+    "1b3394127f26d530930af4e02ccf01113b5130f7ea25dc1382c3aaf169185c32",
     542208
    ],
    "dub.cp312-win_amd64.pyd": [
@@ -131,8 +131,8 @@
     699904
    ],
    "fetchvid.cp312-win_amd64.pyd": [
-    "9204a29ff5dd9922b1241be1ad24efb2dd6025a004dda601d2534a8d0e724cb3",
-    670720
+    "cf637b88e9cf0133edfc9276cfdee95d1c4ad2dd6a50d945a870902d63fe8ec6",
+    786432
    ],
    "flows.cp312-win_amd64.pyd": [
     "2114fb75c6f9a90f6821fadde27ef0d8eaedb12508afcea9c2c1bb03d18b3c7b",
@@ -154,9 +154,13 @@
     "7a9d1a6fcf97b454fe83d2bed3d83b0d144a20125f16faca73bc51851f209873",
     549376
    ],
+   "hold.cp312-win_amd64.pyd": [
+    "306183dd620c59b2394041a2fa8dac77bf88ac1c38c1eecd27f6b90063ba9075",
+    497664
+   ],
    "HUONG-DAN.md": [
-    "dc578c9de24fb0614c28d2b7195304ddf4615b15bed1500f5fb6c3661937c4df",
-    96128
+    "e66f9b801656b624907e8498d0ad6df8677d6383e74832728680533d770e9de4",
+    99157
    ],
    "insights.cp312-win_amd64.pyd": [
     "936085a37c76865eaa0b58b0c1f731188a4872949a54581cc8dfa37cf4174e0b",
@@ -215,8 +219,12 @@
     330
    ],
    "museeng.cp312-win_amd64.pyd": [
-    "0cd6ed03e7192c2ed99881ebe7c0803b12cbc7a719b528cfb12274fe75b8ad0f",
-    488448
+    "329f07b661963810db8bdb88105dcb006304c11c291ad3adde3e8cf6a5d4dc7b",
+    489472
+   ],
+   "nhanh.cp312-win_amd64.pyd": [
+    "c4c18afc35ba8b69188a7ab4bc12c5149f7fbf0695c673d5d21faef7b6096e13",
+    413696
    ],
    "nightwrite.cp312-win_amd64.pyd": [
     "0cf05c085d6ac6a6a5731eaec399effd79083a190c22262f01e75b867fdce840",
@@ -235,8 +243,8 @@
     517632
    ],
    "parallel.cp312-win_amd64.pyd": [
-    "9a08cf4b081f9ac6c2673f592b51daf011f650426509071d2a247d256ec8486b",
-    534016
+    "3815a5d680b1bdb81cd482e6a808b070f8275971fd006c46e4387056b25e5c9b",
+    533504
    ],
    "phimcode.cp312-win_amd64.pyd": [
     "c724b84eacfaaf66274a1f13083589a6e88707b6398259feac3ea3f64138a536",
@@ -271,8 +279,8 @@
     516096
    ],
    "server.cp312-win_amd64.pyd": [
-    "0cec672699dc3db635370582fdbba1be167897cc57535537f700c0a444afb531",
-    1495040
+    "517d7d8183319acd13305bb8da2f984569dfec6446b34a5728c35e285b754aec",
+    1560576
    ],
    "skills/01-hook-3-giay.mlt": [
     "37ec84b7de85fa6b1b92e688616b97c848dcfca8755f31c19d5dff1236872376",
@@ -311,12 +319,12 @@
     675840
    ],
    "static/about.js": [
-    "292688776c80c912adc348968bc388a289ace0f58f537b98e02f824af081281d",
-    41639
+    "c0f1ce00fb5724bbf85f5f4d937c627345c74ac631692825f6076d1c8c97e000",
+    41627
    ],
    "static/affiliate.js": [
-    "8ed0127dfb925d3d67a0f41bf40d33d60a095708e8b273b07b05bafbcf506798",
-    13932
+    "381cc65736039f1c50d6237ca0e4a67fa3e53b2bceabe4be164e0a0337739fa1",
+    13914
    ],
    "static/affnet.js": [
     "e4b598c95de701b1f6806e629ae08f4930ba2e37a13829841e6769e35b2d09bd",
@@ -335,16 +343,16 @@
     7469
    ],
    "static/app.js": [
-    "b2d1776c559d1501e172aa0c9d707f9d071237fc979e86779c8e04a3a92f6d56",
-    261691
+    "4725f255eeae2769e566fb2975797437bf4127f008acc4bc82fb8dda9be5f5f5",
+    262322
    ],
    "static/author/avatar.jpg": [
     "bb98ade2b8e5f51ff531690c6cb2f8fdc2dd183723c047931cd26de34f195dd6",
     3711751
    ],
    "static/bio.js": [
-    "a0fb90307aa2544b847c9bf681d20f7eb0e44af1ed1cdda3399f32edd4cf297e",
-    3601
+    "af08bad9186eaf460baf62525db902ece6b3085b748375792a9f64e6be540459",
+    3625
    ],
    "static/brain.js": [
     "6633d52c15f86c3d74865dbdb6efc5be00292ed14b7132563e4801c49b00ae5c",
@@ -367,8 +375,8 @@
     20663
    ],
    "static/index.html": [
-    "36b5b49fc1b0bd7e08cb8921007472fb490c28d4b993e8dfa449f91709b066db",
-    13631
+    "b7b0f52d83cdc3e7d372ce27fd5e424952dcdb795bcdb6058a1f97f89ad5f7d7",
+    7389
    ],
    "static/logo-full.svg": [
     "fab53f630090af52ea6411a6230d51d11e09732eefb6752323cc565575095fa2",
@@ -377,6 +385,10 @@
    "static/logo.svg": [
     "35f835ea29521d05a00b013fee15670326fc2bfc759dabbae456ebf70ce91b00",
     1137
+   ],
+   "static/nav.js": [
+    "17387933e67bddd76f3e114ad863353a6d6a821453a072c91e64367fadecba1e",
+    9566
    ],
    "static/night.js": [
     "c910195df5496be42f0c593ac43ac57ec07a676caa5a025274f662aea7f5d7b4",
@@ -411,20 +423,20 @@
     10181
    ],
    "static/style.css": [
-    "6aa6794f96dc47cf1a9669c4de3398321d6d311ac6af1c23ffc803325de2ee98",
-    65653
+    "05a5d0fba999f25984da9a290ded94885aebd6524b52e859bce79062572f2442",
+    72395
    ],
    "static/taivideo.js": [
-    "0ce9d00e704d42b46285e93cdca1706d3f63bf35bb61152840033fe9fad24dee",
-    4208
+    "1a868d7c3967df7eb08a942a895cbc633afc3200f5fa0d086fbae3605f00b392",
+    11054
    ],
    "static/taokenh.js": [
     "821324c50a222ddaace1e1521e95a815b1c7691b7ba6f2c94ca7c1d4267ad8c0",
     8376
    ],
    "static/today.js": [
-    "f2770ab41f74f0f4bc4dbbb3ba6f25f7688c3f0645f00eddaf7fd392e94d1b38",
-    7801
+    "7bc4a738acaf1372d46ea88781e081596bfbb94c35361722f06acf63f8dd3143",
+    7536
    ],
    "static/topic.js": [
     "0eda88d528a3ac1bc1c4d7d7c56d89b74f6dbdc70d8438868c9c13ac851d13d1",
@@ -443,16 +455,16 @@
     3340
    ],
    "studio.cp312-win_amd64.pyd": [
-    "bcb271cb20e8696340d9366772d49cac1455ea85666fcfa1a719d00b69d2f47b",
-    752128
+    "cee11af0d66ad92ff721969202a94bfe2f251ef9b42dd199dfafc6bc98f54326",
+    752640
    ],
    "sysmon.cp312-win_amd64.pyd": [
-    "bcfe60f1097c356a633c51237cf2c0028b3841e4fe67302429aba5961b42559d",
-    451072
+    "7139162590d977e10fbd3736660cc2029521fc9584c97992ce9dbfedfedcef9c",
+    455168
    ],
    "taivideo.cp312-win_amd64.pyd": [
-    "05d9b4ea54c2ba2796fc221012f0282051117d2162c0d4c3174c4affcae089aa",
-    504832
+    "c5c94ea398c2fdecc84b8b0a4f25e116b149e1ee67c6479014b31b4b2cf61f49",
+    550912
    ],
    "taokenh.cp312-win_amd64.pyd": [
     "49598f68f7e3735a430c1229e840e2deb6148a78f5d7e8f2e620f20c084d8aca",
@@ -467,8 +479,8 @@
     508416
    ],
    "tools.cp312-win_amd64.pyd": [
-    "8e3f956ac322517753e811e304712ba9dccc9bd70e4b1fbd7a3d0054bb4f4478",
-    744448
+    "8cd94245656233bed519f9d2a1f84e50861be0726c045ab092ec0158be5c0c8b",
+    755712
    ],
    "tools_kiem_giong.cp312-win_amd64.pyd": [
     "6ae9eef883ccc1247c2f7a535be692a4164de87bf0fadeb9a22f09c54ed99b83",
@@ -499,11 +511,11 @@
     676352
    ],
    "updates.cp312-win_amd64.pyd": [
-    "533c100c8655334610339045162d4ca1acf4ee99b5c5f59a1c416276226943bd",
+    "0d4525b4ef3b6bc28613f5267d80c9fade9a1a79252e12be5277d19c6d8e5a0d",
     655872
    ],
    "version.txt": [
-    "9f77034b1eb57d24f21ac7deb65c9cc99f63b72775e311f1f280ab2b6c2e06a2",
+    "59296d23d623ce0adf7675d22156e83b1248c8508135a65dd8a9e38c497e94a8",
     5
    ],
    "videos.cp312-win_amd64.pyd": [
@@ -511,8 +523,8 @@
     989184
    ],
    "vidgen.cp312-win_amd64.pyd": [
-    "e229275822d4c1ab9dc005b52a10e687d321aff17f054f23bd2c8b62a763e756",
-    495616
+    "db11a3a6dcdb67a9123c9b63c3dc3a264f8d3f0801c49250e22c47f1d004b386",
+    496640
    ],
    "viral.cp312-win_amd64.pyd": [
     "5fc87be29325e04b9f39c8ff35c3ef1f17085bd8329299517c655a820e151e99",
@@ -554,6 +566,6 @@
    "numpy",
    "anthropic"
   ],
-  "sig": "PXZpPW/V/oVoINzkNnpSNUzbIQVOJ4MiS7N+Ch7gYP2U7HQNswYM/qNc2cilIkU68I0WOpmLebZFbwGGLLiuCg=="
+  "sig": "I2vVV+aps7tjoUxOjSFLerukN71UvWa5GjatdhD17/2VFXUA/Pea/ltpHcQoOJboIsCtrVeF06PFkfyPSlgQDw=="
  }
 }
