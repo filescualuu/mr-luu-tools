@@ -1,6 +1,15 @@
 {
  "ban": [
   {
+   "version": "1.6.0",
+   "date": "2026-12-23",
+   "items": [
+    "Chấm nhóm Facebook (mới): dán link các nhóm, phần mềm đọc khoảng 40 bài mới của từng nhóm rồi chấm điểm và xếp hạng: bao nhiêu phần trăm là người hỏi thật, bao nhiêu là rao bán, trung bình mấy bình luận một bài, mấy bài một ngày. Nhìn là biết nên đăng và tìm khách ở nhóm nào. Vào Khách hàng, mục Tìm khách trong group, bấm Chấm nhóm. Phần đếm người hỏi cần có AI (khoá Gemini miễn phí là được). Phần mềm chỉ đọc, không tự tham gia nhóm, không tự bình luận.",
+    "Tìm nhóm theo ngành hàng (mới): trong ô chiến dịch, gõ ngành hàng rồi bấm Tìm nhóm trên Facebook để xem sẵn số thành viên và số bài mỗi ngày.",
+    "Sửa Tìm khách trong group: Facebook đổi giao diện nên phần quét có thể không đọc được bài. Bản này đọc theo giao diện mới."
+   ]
+  },
+  {
    "version": "1.5.0",
    "date": "2026-12-23",
    "items": [

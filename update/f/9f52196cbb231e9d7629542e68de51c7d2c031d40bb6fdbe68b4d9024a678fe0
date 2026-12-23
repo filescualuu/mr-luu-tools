@@ -947,6 +947,14 @@ Tinh thần: **không tìm người đang chia sẻ, tìm người đang hỏi**
 
 Không có bình luận nào được gửi nếu anh chưa bấm Duyệt.
 
+### Chấm nhóm: nhóm nào đáng đăng và tìm khách (từ bản 1.6.0)
+
+1. Chưa có nhóm: trong ô chiến dịch, gõ ngành hàng rồi bấm **Tìm nhóm trên Facebook**. Trang tìm kiếm mở ra, có sẵn số thành viên và số bài mỗi ngày. Bạn tự bấm tham gia, chép link nhóm dán vào ô Link group.
+2. Bấm **Chấm nhóm** ở thẻ chiến dịch. Phần mềm đọc khoảng 40 bài mới của từng nhóm (chỉ đọc), mỗi nhóm khoảng một phút.
+3. Bảng **Điểm từng nhóm** xếp từ cao xuống thấp: phần trăm bài hỏi thật, phần trăm bài rao bán, bình luận mỗi bài, cảm xúc mỗi bài, số bài mỗi ngày.
+
+Cách tính điểm 10: hỏi thật 4 phần (đủ điểm từ 30% bài), bình luận 3 phần (đủ điểm từ 10 bình luận một bài), số bài mỗi ngày 3 phần (đủ điểm từ 10 bài). Có ghi Từ khoá / chủ đề thì chỉ đếm câu hỏi đúng chủ đề. Thiếu số nào thì bỏ phần đó ra và bảng hiện dấu hỏi. Điểm cho biết nhóm có người hỏi và chịu bình luận hay không, không phải lời hứa ra đơn.
+
 ## Các loại kênh
 
 | Kênh | Cách kết nối | Đăng bài | Hộp thư |

@@ -1,7 +1,7 @@
 {
- "version": "1.5.0",
+ "version": "1.6.0",
  "date": "2026-12-23",
- "notes": "- Thêm video dài vài tiếng: nhận tệp tới 50 GB (trước đây chỉ 1 GB), có hiện phần trăm khi thêm, đứt giữa chừng thì báo rõ. Fanpage nhận video dài theo từng khúc, khúc nào lỗi mạng chỉ gửi lại khúc đó. Mỗi nơi vẫn có giới hạn riêng: TikTok tối đa 60 phút, Telegram qua bot tối đa 50 MB, YouTube cần tài khoản đã xác minh.\n- Lồng tiếng sang 6 thứ tiếng (mới): Việt, Anh, Hàn, Nhật, Đức, Pháp. Tích nhiều ô thì mỗi thứ tiếng ra một video, có luôn phụ đề và chữ đăng kèm bằng tiếng đó. Vào Làm video, mục Lồng tiếng, chọn ở Lồng sang.\n- Video không có lời, AI xem hình rồi viết phụ đề (mới): chọn chỉ gắn phụ đề hoặc viết lời rồi đọc luôn. Vào Làm video, mục Lồng tiếng, chọn ở ô Video không có lời nói. Cần khoá Gemini. AI có thể nhìn nhầm, bấm Kịch bản để sửa trước khi đăng.\n- Tự hẹn giờ đăng tin tức (mới): thêm link RSS của trang tin, AI viết bài kèm link nguồn rồi tự vào lịch đăng, có số bài tối đa mỗi ngày. Vào Cài đặt, mục Tin tức từ web (RSS). Mặc định tắt.\n- Sửa lỗi treo khi AI quá tải: Gemini không trả lời thì phần mềm tự chuyển sang AI khác hoặc model nhẹ hơn.",
+ "notes": "- Chấm nhóm Facebook (mới): dán link các nhóm, phần mềm đọc khoảng 40 bài mới của từng nhóm rồi chấm điểm và xếp hạng: bao nhiêu phần trăm là người hỏi thật, bao nhiêu là rao bán, trung bình mấy bình luận một bài, mấy bài một ngày. Nhìn là biết nên đăng và tìm khách ở nhóm nào. Vào Khách hàng, mục Tìm khách trong group, bấm Chấm nhóm. Phần đếm người hỏi cần có AI (khoá Gemini miễn phí là được). Phần mềm chỉ đọc, không tự tham gia nhóm, không tự bình luận.\n- Tìm nhóm theo ngành hàng (mới): trong ô chiến dịch, gõ ngành hàng rồi bấm Tìm nhóm trên Facebook để xem sẵn số thành viên và số bài mỗi ngày.\n- Sửa Tìm khách trong group: Facebook đổi giao diện nên phần quét có thể không đọc được bài. Bản này đọc theo giao diện mới.",
  "url": "https://github.com/filescualuu/mr-luu-tools/releases/latest/download/MrLuuTools-Setup.exe",
  "patch": {
   "base": "https://raw.githubusercontent.com/filescualuu/mr-luu-tools/main/update/f/",
@@ -75,8 +75,8 @@
     633344
    ],
    "browser.cp312-win_amd64.pyd": [
-    "a37b519310ee020fc0436fa799619ddfe17d4b4048b4f08020ae69ba6dd32789",
-    878080
+    "58d22112b66631ae5081b78b8bc8e88e6fc163fed1b2e29717614d48f17ebf1d",
+    880640
    ],
    "chatbrowser.cp312-win_amd64.pyd": [
     "412ee034f9851e75de406f9723e610a06faa8dc1b5befe061bab7c456e558361",
@@ -111,8 +111,8 @@
     909824
    ],
    "db.cp312-win_amd64.pyd": [
-    "a04548fbd08abb5dd3e0d67b5add0bd3dbc5f934a9a211ad7a07f633997cfe23",
-    542208
+    "55fc75a06f068f46ae81d6f2fdf8330c22bf805461078b58ab433a1a9ce87e6d",
+    542720
    ],
    "dub.cp312-win_amd64.pyd": [
     "ef9f6c13d8e833827e3aa885d0ad97902cdf6cffd8ea81300f754332c65e93cf",
@@ -127,8 +127,8 @@
     620032
    ],
    "engage.cp312-win_amd64.pyd": [
-    "50180b3aaa10b05e961e1f11a9103694d7c73887201a512fba435132759d5008",
-    712704
+    "af5d49a7aefbfa1f3768af92663ddf8806ab02c507d1aabf981663bfd18c5ece",
+    797696
    ],
    "fetchvid.cp312-win_amd64.pyd": [
     "cf637b88e9cf0133edfc9276cfdee95d1c4ad2dd6a50d945a870902d63fe8ec6",
@@ -159,8 +159,8 @@
     497664
    ],
    "HUONG-DAN.md": [
-    "cc2529f0d49cd6d4d62840ed6fd0450ab568731a868f1dde963fed8f542a7095",
-    102418
+    "9f52196cbb231e9d7629542e68de51c7d2c031d40bb6fdbe68b4d9024a678fe0",
+    103597
    ],
    "insights.cp312-win_amd64.pyd": [
     "936085a37c76865eaa0b58b0c1f731188a4872949a54581cc8dfa37cf4174e0b",
@@ -279,8 +279,8 @@
     516096
    ],
    "server.cp312-win_amd64.pyd": [
-    "d16ce6a43dc6c3c32523281544aae5d3432e6f790a8edc760e39188adffbb666",
-    1565696
+    "3dfa5ef3b8a7872e26d009a08cb705271e9724260fbc5ca780817aa899bbeb98",
+    1566208
    ],
    "skills/01-hook-3-giay.mlt": [
     "37ec84b7de85fa6b1b92e688616b97c848dcfca8755f31c19d5dff1236872376",
@@ -343,8 +343,8 @@
     7349
    ],
    "static/app.js": [
-    "92526cdf81f0280e21d1a304b77d784d0f709b4f6d513371860172cd0851ed6d",
-    268402
+    "f00bdbfcca6656ec0b810ccc2988224c5f8171fff59856900bbcee85726e586f",
+    270391
    ],
    "static/author/avatar.jpg": [
     "bb98ade2b8e5f51ff531690c6cb2f8fdc2dd183723c047931cd26de34f195dd6",
@@ -515,11 +515,11 @@
     633856
    ],
    "updates.cp312-win_amd64.pyd": [
-    "f14f524d4cc3833b3801eaa2e7832feddab303210e767d0c6e02b2d210e2ef6a",
+    "004ddee8f9995a0188c184375f508fedc522a3705798cbb97a8ca83ac366294e",
     655872
    ],
    "version.txt": [
-    "1f4dc096d58f7d21e3875671aee6f29b120ab84218fa47db2cb53bc9eb5b4dac",
+    "562368b20a64be95651bb8246b7420f7fce55538dff999aefaa78662a14d0d39",
     5
    ],
    "videos.cp312-win_amd64.pyd": [
@@ -570,6 +570,6 @@
    "numpy",
    "anthropic"
   ],
-  "sig": "i3Q2Qhio7IXgz+NL+YXZnmu/k11HXohsUn02j8yDADIXnPf2/6j11slMarE2UYNkIlLSLe82+qyVX+rcYFtsCA=="
+  "sig": "bBu56zxCs/IQsebi790CDRvUQA+TJvANHh0mbi/PbXIpYE1a3JV8VfXiTuW1LB08cXd/Sl+4e8cv6xYlcCQZAg=="
  }
 }
