@@ -847,3 +847,10 @@ a.btn { color: var(--text); text-decoration: none; } a.btn.primary { color: var(
 @media (max-height: 900px) { .nav a { padding-block: 4.5px; } .nav-sec { margin-top: 7px; } .logo { padding-bottom: 12px; } }
 
 input[type=search] { width: 100%; border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; background: var(--panel); }
+
+/* Điều khiển từ xa */
+.remote-qr{display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin:14px 0;color:var(--text)}
+.remote-qr .qr-img{width:220px;padding:6px;background:#fff;border-radius:10px;flex:none}
+.remote-qr .qr-img svg{display:block;width:100%;height:auto}
+.remote-qr>div:last-child{flex:1;min-width:220px;max-width:46ch}
+#remote h4{margin:16px 0 4px}

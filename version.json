@@ -1,7 +1,7 @@
 {
- "version": "1.3.0",
+ "version": "1.4.0",
  "date": "2026-12-23",
- "notes": "- Mở trang nhanh hơn nhiều: Làm video, Cài đặt, Đa nhiệm mở gần như ngay, kể cả khi các phần mềm đi kèm đang tắt.\n- Giao diện mới: gọn, rõ, có nền sáng, nền tối và bản xem trên điện thoại. Trang Hôm nay có dòng chảy 7 ngày, từ bài đăng, lượt xem tới đơn chốt và doanh thu.\n- Menu xếp lại theo thứ tự làm việc: chuẩn bị, làm nội dung, đăng bài, bán hàng. Còn 16 mục, các trang cùng việc nằm trong một mục. Bấm Ctrl + K để tìm chức năng, gõ không dấu cũng được.\n- Tải cả kênh dạng lưới: dán link kênh Douyin, TikTok, YouTube hoặc Bilibili, xem ảnh bìa, lượt xem, độ dài rồi tích chọn video cần tải. Tải xong bấm Lồng tiếng Việt, Dựng lại hoặc Chia nhỏ. Có kênh cần đăng nhập mới đọc được hết. Chỉ dùng video bạn có quyền dùng.\n- Fanpage đăng cả khi tắt máy: vào Cài đặt, mục Bài hẹn giờ của Fanpage, chọn Giao Facebook giữ lịch. Chức năng này mới, mặc định đang tắt, bạn nên thử với một bài trước. TikTok, YouTube, Zalo, Telegram vẫn cần bật máy.\n- Bài lỡ giờ hẹn vì máy tắt: chọn đăng bù khi mở máy, dời sang khung giờ kế tiếp, hoặc chờ bạn quyết. Cách nào cũng có thông báo.\n- Nối Fanpage dễ hơn: dán Page token hay token cá nhân đều được, ô ID Trang để trống cũng được. Chưa nối được thì phần mềm ghi rõ lý do bằng tiếng Việt.",
+ "notes": "- Điều khiển từ xa bằng điện thoại (mới): duyệt bài, trả lời khách, tải video, xem tiến độ làm video ngay trên điện thoại khi không ngồi máy. Vào Cài đặt, mục Điều khiển từ xa bằng điện thoại, bấm Bật rồi bấm Ghép điện thoại và quét mã. Cần cài Tailscale (miễn phí cho cá nhân) trên cả máy tính và điện thoại, máy tính phải đang bật. Chức năng mặc định tắt, khoá AI và tài khoản kênh không mở được từ xa.\n- AI tự gửi tiếp khi hết lượt: khi chạm hạn mức, câu trả lời nằm chờ rồi tự gửi, tối đa 2 giờ. Quá giờ thì báo bạn. Bạn đang tự gõ trả lời thì AI không chen vào.\n- Tin nhắn khách không giới hạn theo ngày: mỗi kênh tối đa 60 câu trong một giờ, đổi được ở Cài đặt, mục Trực chat.\n- Bình luận Fanpage có hạn mức riêng: 20 câu một giờ, 100 câu một ngày, không còn dùng chung lượt với đăng bài. Đăng bài vẫn giữ 6 bài một giờ, 25 bài một ngày.",
  "url": "https://github.com/filescualuu/mr-luu-tools/releases/latest/download/MrLuuTools-Setup.exe",
  "patch": {
   "base": "https://raw.githubusercontent.com/filescualuu/mr-luu-tools/main/update/f/",
@@ -103,15 +103,15 @@
     475136
    ],
    "crm.cp312-win_amd64.pyd": [
-    "80c8619e2507ddf52b292a789b00d58b37c4f8a3f0631617bd7364054ddcaa13",
-    652800
+    "c141490f24d8e5678de93a8abc489f7b5f1deab9aadd22257d4ac47a7ca8c71e",
+    676352
    ],
    "dangbai.cp312-win_amd64.pyd": [
     "31bee48ea9e21fc34bf40dfcd371c4988ed50224e3b5aca31578eb1be83c727c",
     877568
    ],
    "db.cp312-win_amd64.pyd": [
-    "1b3394127f26d530930af4e02ccf01113b5130f7ea25dc1382c3aaf169185c32",
+    "8b6e03b67c24f8a877c0c0f1d9d258d585442e832b1fb154ffd7ddc9199faab6",
     542208
    ],
    "dub.cp312-win_amd64.pyd": [
@@ -159,8 +159,8 @@
     497664
    ],
    "HUONG-DAN.md": [
-    "e66f9b801656b624907e8498d0ad6df8677d6383e74832728680533d770e9de4",
-    99157
+    "e33e14b8707c0a7a0851de8ca8500897e88c073d31257c3a5b52e61f90ca62f3",
+    101363
    ],
    "insights.cp312-win_amd64.pyd": [
     "936085a37c76865eaa0b58b0c1f731188a4872949a54581cc8dfa37cf4174e0b",
@@ -279,8 +279,8 @@
     516096
    ],
    "server.cp312-win_amd64.pyd": [
-    "517d7d8183319acd13305bb8da2f984569dfec6446b34a5728c35e285b754aec",
-    1560576
+    "e8416c374445ba90bdbcded0f80f81f5eeee391780c48607a81e70cc3313877d",
+    1540096
    ],
    "skills/01-hook-3-giay.mlt": [
     "37ec84b7de85fa6b1b92e688616b97c848dcfca8755f31c19d5dff1236872376",
@@ -343,8 +343,8 @@
     7469
    ],
    "static/app.js": [
-    "4725f255eeae2769e566fb2975797437bf4127f008acc4bc82fb8dda9be5f5f5",
-    262322
+    "3e82f0bad57b35be48da85e2469a71049e91546a4ce08c0b55151e49dd945aae",
+    265763
    ],
    "static/author/avatar.jpg": [
     "bb98ade2b8e5f51ff531690c6cb2f8fdc2dd183723c047931cd26de34f195dd6",
@@ -387,12 +387,12 @@
     1137
    ],
    "static/nav.js": [
-    "17387933e67bddd76f3e114ad863353a6d6a821453a072c91e64367fadecba1e",
-    9566
+    "8c2b9c28502ed4f41b4cea8ca98287b57fc04609c7d9a9288c882bca400f6383",
+    10190
    ],
    "static/night.js": [
-    "c910195df5496be42f0c593ac43ac57ec07a676caa5a025274f662aea7f5d7b4",
-    8832
+    "36c2a108e1e93a384504c3cc2b345df0f776501b36a03c423582a4812b052965",
+    8840
    ],
    "static/phim.js": [
     "4709654d626e58d1d1af9136e451002763dcc2b52c6556e133152b58e6891ed8",
@@ -423,8 +423,8 @@
     10181
    ],
    "static/style.css": [
-    "05a5d0fba999f25984da9a290ded94885aebd6524b52e859bce79062572f2442",
-    72395
+    "a7a73e9dd53cdabd90bc5c850742fedd16b1291aee4b5c2526dbfbf914bbb53d",
+    72771
    ],
    "static/taivideo.js": [
     "1a868d7c3967df7eb08a942a895cbc633afc3200f5fa0d086fbae3605f00b392",
@@ -471,7 +471,7 @@
     511488
    ],
    "tgbot.cp312-win_amd64.pyd": [
-    "4b5def5f79e64d259a587728aba0a045dfdaf8f6a1193a0a7077e62258622acd",
+    "8488c1ac09442bf4528192a8312400a65b73116a731f9dce73e668dd5400d8a4",
     545280
    ],
    "today.cp312-win_amd64.pyd": [
@@ -507,15 +507,19 @@
     625664
    ],
    "truc_chat.cp312-win_amd64.pyd": [
-    "617fe1827f02f5435723c868879ba27a598fa589e9b8b0732c34b0d82636a823",
-    676352
+    "86d9348fec5696524b5b8191aa37eaeabdf3332c71204545ade47a066a164f42",
+    690688
+   ],
+   "tuxa.cp312-win_amd64.pyd": [
+    "0b77b01ac499913a2a2f0bdfaf4239060e69f833e28af2fa6428a90258a7dae0",
+    631296
    ],
    "updates.cp312-win_amd64.pyd": [
-    "0d4525b4ef3b6bc28613f5267d80c9fade9a1a79252e12be5277d19c6d8e5a0d",
+    "62ca296794f56744bc6ffd818ca2999bd480c52838d85969c7b9b0da454bc220",
     655872
    ],
    "version.txt": [
-    "59296d23d623ce0adf7675d22156e83b1248c8508135a65dd8a9e38c497e94a8",
+    "74b860b3270666137a4d543c3e3d1e4e473d54636f7593d1c17bf693e6540bbe",
     5
    ],
    "videos.cp312-win_amd64.pyd": [
@@ -566,6 +570,6 @@
    "numpy",
    "anthropic"
   ],
-  "sig": "I2vVV+aps7tjoUxOjSFLerukN71UvWa5GjatdhD17/2VFXUA/Pea/ltpHcQoOJboIsCtrVeF06PFkfyPSlgQDw=="
+  "sig": "hf2/RSMMlB2P9370Yr5e/2jm3oEbY+LpwBcYzAxrFCqxM781SDoMQCue08z52Y60cmxZvP7efawLKR80DNjVDg=="
  }
 }

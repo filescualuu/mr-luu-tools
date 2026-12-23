@@ -37,6 +37,12 @@ Dữ liệu nằm trên máy bạn. Phần mềm miễn phí, cần khoá kích 
 5. **Tạo chủ đề:** *Dự án & bộ não AI → + Dự án*. Điền sản phẩm, khách mục tiêu, gắn kênh. Dán tài liệu, nối thư mục hoặc kho Obsidian để AI viết đúng giọng.
 6. **Ra bài đầu tiên:** trang *Hôm nay* có mục **Bắt đầu trong 10 phút**: chọn mục tiêu, chọn AI, nối một kênh, tạo một nhân vật, ra video đầu tiên. Bước nào xong tự đánh dấu ✓.
 
+## Mới trong bản 1.4.0
+
+- **Điều khiển từ xa bằng điện thoại:** *Cài đặt* → *Điều khiển từ xa bằng điện thoại*. Mặc định tắt, cần Tailscale. Cách làm ở mục bên dưới.
+- **AI tự gửi tiếp khi hết lượt:** chạm hạn mức thì câu trả lời nằm chờ rồi tự gửi, tối đa 2 giờ.
+- **Tin nhắn khách không giới hạn theo ngày**, mỗi kênh tối đa 60 câu/giờ. Bình luận Fanpage có hạn mức riêng 20 câu/giờ, 100 câu/ngày: *Cài đặt* → *Trực chat*.
+
 ## Mới trong bản 1.3.0
 
 - **Menu gọn lại:** 16 mục thay cho 35. Các trang cùng một việc gom vào một mục, chuyển qua lại bằng hàng thẻ dưới tiêu đề. Tên trang cũ giữ nguyên.
@@ -64,6 +70,19 @@ Douyin mở một cửa sổ Chrome riêng. Nếu Douyin đòi đăng nhập ho�
 ### Nối Fanpage báo lỗi thì xem đâu?
 
 Dán **Page token** hoặc **token cá nhân** vào ô token, ô ID Trang để trống cũng được. Bấm Lưu là phần mềm hỏi Facebook ngay và ghi rõ lý do nếu chưa được: token hết hạn, thiếu quyền, chưa tích chọn Trang, hay ID không khớp. Cần đủ quyền `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`.
+
+## Điều khiển từ xa bằng điện thoại
+
+Duyệt bài, trả lời khách, tải video, xem tiến độ làm video ngay trên điện thoại khi không ngồi máy.
+
+1. Cài **Tailscale** (miễn phí cho cá nhân, tailscale.com) trên máy tính và trên điện thoại, đăng nhập cùng một tài khoản.
+2. Trên máy tính: *Cài đặt* → *Điều khiển từ xa bằng điện thoại* → **Bật điều khiển từ xa** → **Ghép điện thoại**.
+3. Dùng máy ảnh điện thoại quét mã, bấm **Ghép thiết bị này**. Lưu trang vào màn hình chính để lần sau mở nhanh.
+
+- Máy tính phải đang bật, phần mềm đang chạy, và điện thoại đang bật Tailscale.
+- Mã ghép dùng một lần, hết hạn sau 5 phút. Thiết bị 30 ngày không dùng thì tự gỡ. Mất điện thoại thì bấm **Gỡ** trên máy tính, thiết bị đó mất quyền ngay.
+- Khoá AI, tài khoản kênh, cài đặt và nhật ký không mở được từ xa. Từ xa chỉ dùng được tệp trong Thư viện.
+- Tính năng này điều khiển Mr Lưu Tools, không phải cả màn hình máy tính.
 
 ## Phần mềm làm được gì (theo thứ tự trên menu)
 
@@ -519,7 +538,7 @@ Mở một bài có kịch bản (vd bài video từ Kế hoạch nội dung) �
 
 ## Khách tiềm năng: không sót khách
 
-Mỗi lần quét hộp thư (mặc định 10 phút), các tin nhắn và bình luận mới từ Fanpage, Telegram, Zalo OA, X và Threads được xử lý theo 4 bước:
+Mỗi lần quét hộp thư (Fanpage, Telegram, Zalo OA: 60 giây lúc rảnh, 30 giây khi khách đang nhắn; X, Threads: mặc định 10 phút), các tin nhắn và bình luận mới từ Fanpage, Telegram, Zalo OA, X và Threads được xử lý theo 4 bước:
 1. **Lọc bằng luật**, chạy cả khi chưa có AI:
    - số điện thoại;
    - từ khoá hỏi giá hoặc muốn mua (giá, ship, đặt, còn hàng, ib…);
@@ -535,7 +554,7 @@ Mỗi lần quét hộp thư (mặc định 10 phút), các tin nhắn và bình
    - **AI soạn sẵn** (khuyên dùng): anh đọc rồi bấm gửi.
    - **AI tự trả lời**: chỉ tự gửi khi khách muốn mua, hỏi giá hoặc cần hỗ trợ, AI chắc chắn và tin không cần người xử lý.
 
-   Khách nhắn nhiều tin liền thì chỉ trả lời một lần. Mọi lần trả lời tính vào giới hạn 6 lượt/giờ, 25 lượt/ngày của kênh; hết lượt thì để lại cho anh.
+   Khách nhắn nhiều tin liền thì chỉ trả lời một lần. Trả lời khách có hạn mức riêng, không ăn vào 6 lượt/giờ, 25 lượt/ngày của đăng bài: tin nhắn tối đa 60 câu/giờ mỗi kênh và không giới hạn theo ngày, bình luận dưới bài Fanpage tối đa 20 câu/giờ và 100 câu/ngày. Đổi ở Cài đặt, mục Trực chat. Chạm hạn mức thì câu trả lời nằm chờ và tự gửi khi được phép; quá 2 giờ thì để lại cho anh. Bình luận ở X, Threads, group vẫn tính lượt đăng bài.
 4. **Báo tin** về khách từ ngưỡng điểm trở lên (mặc định 60) và tin cần anh xử lý:
    - **góc màn hình máy tính**, chạy cả khi không mở giao diện;
    - **Telegram**: tạo bot riêng ở @BotFather, dán mã bot ở Cài đặt, nhắn /start cho bot rồi bấm **Tự lấy** và **Gửi thử thông báo**.
