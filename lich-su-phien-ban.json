@@ -1,6 +1,17 @@
 {
  "ban": [
   {
+   "version": "1.5.0",
+   "date": "2026-12-23",
+   "items": [
+    "Thêm video dài vài tiếng: nhận tệp tới 50 GB (trước đây chỉ 1 GB), có hiện phần trăm khi thêm, đứt giữa chừng thì báo rõ. Fanpage nhận video dài theo từng khúc, khúc nào lỗi mạng chỉ gửi lại khúc đó. Mỗi nơi vẫn có giới hạn riêng: TikTok tối đa 60 phút, Telegram qua bot tối đa 50 MB, YouTube cần tài khoản đã xác minh.",
+    "Lồng tiếng sang 6 thứ tiếng (mới): Việt, Anh, Hàn, Nhật, Đức, Pháp. Tích nhiều ô thì mỗi thứ tiếng ra một video, có luôn phụ đề và chữ đăng kèm bằng tiếng đó. Vào Làm video, mục Lồng tiếng, chọn ở Lồng sang.",
+    "Video không có lời, AI xem hình rồi viết phụ đề (mới): chọn chỉ gắn phụ đề hoặc viết lời rồi đọc luôn. Vào Làm video, mục Lồng tiếng, chọn ở ô Video không có lời nói. Cần khoá Gemini. AI có thể nhìn nhầm, bấm Kịch bản để sửa trước khi đăng.",
+    "Tự hẹn giờ đăng tin tức (mới): thêm link RSS của trang tin, AI viết bài kèm link nguồn rồi tự vào lịch đăng, có số bài tối đa mỗi ngày. Vào Cài đặt, mục Tin tức từ web (RSS). Mặc định tắt.",
+    "Sửa lỗi treo khi AI quá tải: Gemini không trả lời thì phần mềm tự chuyển sang AI khác hoặc model nhẹ hơn."
+   ]
+  },
+  {
    "version": "1.4.0",
    "date": "2026-12-23",
    "items": [

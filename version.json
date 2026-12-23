@@ -1,7 +1,7 @@
 {
- "version": "1.4.0",
+ "version": "1.5.0",
  "date": "2026-12-23",
- "notes": "- Điều khiển từ xa bằng điện thoại (mới): duyệt bài, trả lời khách, tải video, xem tiến độ làm video ngay trên điện thoại khi không ngồi máy. Vào Cài đặt, mục Điều khiển từ xa bằng điện thoại, bấm Bật rồi bấm Ghép điện thoại và quét mã. Cần cài Tailscale (miễn phí cho cá nhân) trên cả máy tính và điện thoại, máy tính phải đang bật. Chức năng mặc định tắt, khoá AI và tài khoản kênh không mở được từ xa.\n- AI tự gửi tiếp khi hết lượt: khi chạm hạn mức, câu trả lời nằm chờ rồi tự gửi, tối đa 2 giờ. Quá giờ thì báo bạn. Bạn đang tự gõ trả lời thì AI không chen vào.\n- Tin nhắn khách không giới hạn theo ngày: mỗi kênh tối đa 60 câu trong một giờ, đổi được ở Cài đặt, mục Trực chat.\n- Bình luận Fanpage có hạn mức riêng: 20 câu một giờ, 100 câu một ngày, không còn dùng chung lượt với đăng bài. Đăng bài vẫn giữ 6 bài một giờ, 25 bài một ngày.",
+ "notes": "- Thêm video dài vài tiếng: nhận tệp tới 50 GB (trước đây chỉ 1 GB), có hiện phần trăm khi thêm, đứt giữa chừng thì báo rõ. Fanpage nhận video dài theo từng khúc, khúc nào lỗi mạng chỉ gửi lại khúc đó. Mỗi nơi vẫn có giới hạn riêng: TikTok tối đa 60 phút, Telegram qua bot tối đa 50 MB, YouTube cần tài khoản đã xác minh.\n- Lồng tiếng sang 6 thứ tiếng (mới): Việt, Anh, Hàn, Nhật, Đức, Pháp. Tích nhiều ô thì mỗi thứ tiếng ra một video, có luôn phụ đề và chữ đăng kèm bằng tiếng đó. Vào Làm video, mục Lồng tiếng, chọn ở Lồng sang.\n- Video không có lời, AI xem hình rồi viết phụ đề (mới): chọn chỉ gắn phụ đề hoặc viết lời rồi đọc luôn. Vào Làm video, mục Lồng tiếng, chọn ở ô Video không có lời nói. Cần khoá Gemini. AI có thể nhìn nhầm, bấm Kịch bản để sửa trước khi đăng.\n- Tự hẹn giờ đăng tin tức (mới): thêm link RSS của trang tin, AI viết bài kèm link nguồn rồi tự vào lịch đăng, có số bài tối đa mỗi ngày. Vào Cài đặt, mục Tin tức từ web (RSS). Mặc định tắt.\n- Sửa lỗi treo khi AI quá tải: Gemini không trả lời thì phần mềm tự chuyển sang AI khác hoặc model nhẹ hơn.",
  "url": "https://github.com/filescualuu/mr-luu-tools/releases/latest/download/MrLuuTools-Setup.exe",
  "patch": {
   "base": "https://raw.githubusercontent.com/filescualuu/mr-luu-tools/main/update/f/",
@@ -23,8 +23,8 @@
     619520
    ],
    "ai.cp312-win_amd64.pyd": [
-    "9f21f402c452b5df47f423427a0bcda64df2793ac1cd3c2f1dd9ffeda49f6b84",
-    740864
+    "b7522eaa88b6daa664f5b321745d53f10aec152b3904966f8db4379c73d98047",
+    742912
    ],
    "aiacc.cp312-win_amd64.pyd": [
     "cfeccbcc0f5f864a48017849933e53a597ba4a37ad15b38676a84c9279731879",
@@ -75,8 +75,8 @@
     633344
    ],
    "browser.cp312-win_amd64.pyd": [
-    "7183ad4c5f95edeb45ee83770b44a95d39b54378c7910c4e57a281483ba4436f",
-    864768
+    "a37b519310ee020fc0436fa799619ddfe17d4b4048b4f08020ae69ba6dd32789",
+    878080
    ],
    "chatbrowser.cp312-win_amd64.pyd": [
     "412ee034f9851e75de406f9723e610a06faa8dc1b5befe061bab7c456e558361",
@@ -95,8 +95,8 @@
     537600
    ],
    "connectors.cp312-win_amd64.pyd": [
-    "3f5035d90237282cc5e1d9ff624a11fee7e645fc3083269fe1c09f856663295f",
-    764416
+    "f8945894f5ea6215084662244b4d985b88aeb81f76a587c47f0780e90a423196",
+    766464
    ],
    "crash.cp312-win_amd64.pyd": [
     "a3def3190ed126664e218418c254ba1b8a0c2f658e0b1bafa9d02101ce2d2757",
@@ -107,16 +107,16 @@
     676352
    ],
    "dangbai.cp312-win_amd64.pyd": [
-    "31bee48ea9e21fc34bf40dfcd371c4988ed50224e3b5aca31578eb1be83c727c",
-    877568
+    "107fde9a59246c521c7d8e85149ac4245fc5867c903da6cb6950b9e78b60b2c4",
+    909824
    ],
    "db.cp312-win_amd64.pyd": [
-    "8b6e03b67c24f8a877c0c0f1d9d258d585442e832b1fb154ffd7ddc9199faab6",
+    "a04548fbd08abb5dd3e0d67b5add0bd3dbc5f934a9a211ad7a07f633997cfe23",
     542208
    ],
    "dub.cp312-win_amd64.pyd": [
-    "7c6b217847af59fbfe312313d94ed63d4900e7029d9b89c5a5e3039ccbe446dd",
-    845824
+    "ef9f6c13d8e833827e3aa885d0ad97902cdf6cffd8ea81300f754332c65e93cf",
+    1000960
    ],
    "ed25519.cp312-win_amd64.pyd": [
     "533a58e477d9e42b38ffd8204a1bbf1852a66cdaef474613b94694e8f4e2174e",
@@ -127,16 +127,16 @@
     620032
    ],
    "engage.cp312-win_amd64.pyd": [
-    "e64278ed8e1ded6545057b0e0df5bc6f0e4df59ea7d65c53010a6c50bad0eaa9",
-    699904
+    "50180b3aaa10b05e961e1f11a9103694d7c73887201a512fba435132759d5008",
+    712704
    ],
    "fetchvid.cp312-win_amd64.pyd": [
     "cf637b88e9cf0133edfc9276cfdee95d1c4ad2dd6a50d945a870902d63fe8ec6",
     786432
    ],
    "flows.cp312-win_amd64.pyd": [
-    "2114fb75c6f9a90f6821fadde27ef0d8eaedb12508afcea9c2c1bb03d18b3c7b",
-    1011200
+    "c038984313e655d66387d81bef8874f1c04bd51aaeeef7ab9a902a9496a0f297",
+    1012736
    ],
    "flowvid.cp312-win_amd64.pyd": [
     "ff6b0df6785d4566a3980d98224a6548ea76a1baae43d795d9e2cb4b822a442b",
@@ -147,8 +147,8 @@
     681984
    ],
    "gemini.cp312-win_amd64.pyd": [
-    "4f002f5d7f19bda138bcd0990ee6540b0a8e93c06d06c5c063339ceb7acd7829",
-    504320
+    "9520a8935c763e871df0084deea433a815c578a6fb7c4b5a4faf32a6fc97a126",
+    505344
    ],
    "grow.cp312-win_amd64.pyd": [
     "7a9d1a6fcf97b454fe83d2bed3d83b0d144a20125f16faca73bc51851f209873",
@@ -159,8 +159,8 @@
     497664
    ],
    "HUONG-DAN.md": [
-    "e33e14b8707c0a7a0851de8ca8500897e88c073d31257c3a5b52e61f90ca62f3",
-    101363
+    "cc2529f0d49cd6d4d62840ed6fd0450ab568731a868f1dde963fed8f542a7095",
+    102418
    ],
    "insights.cp312-win_amd64.pyd": [
     "936085a37c76865eaa0b58b0c1f731188a4872949a54581cc8dfa37cf4174e0b",
@@ -259,8 +259,8 @@
     684544
    ],
    "render.cp312-win_amd64.pyd": [
-    "7ac5c36986201725fcc4f87f30236db86839438682599e9d8478c115c84a8662",
-    608256
+    "576661bfb77bec6b2b52fdf3af1dfb8a57e664c6e29ce8929539d12240973b88",
+    608768
    ],
    "replies.cp312-win_amd64.pyd": [
     "ed2d76bf3e5a7139820b257243079de46673e3b15e2ef0bf35d4924a46cef1ec",
@@ -279,8 +279,8 @@
     516096
    ],
    "server.cp312-win_amd64.pyd": [
-    "e8416c374445ba90bdbcded0f80f81f5eeee391780c48607a81e70cc3313877d",
-    1540096
+    "d16ce6a43dc6c3c32523281544aae5d3432e6f790a8edc760e39188adffbb666",
+    1565696
    ],
    "skills/01-hook-3-giay.mlt": [
     "37ec84b7de85fa6b1b92e688616b97c848dcfca8755f31c19d5dff1236872376",
@@ -319,12 +319,12 @@
     675840
    ],
    "static/about.js": [
-    "c0f1ce00fb5724bbf85f5f4d937c627345c74ac631692825f6076d1c8c97e000",
-    41627
+    "3f3cd8c69946526c729eea78e5cf88867daa21ca98447672ed951965d83a668a",
+    41504
    ],
    "static/affiliate.js": [
-    "381cc65736039f1c50d6237ca0e4a67fa3e53b2bceabe4be164e0a0337739fa1",
-    13914
+    "d3f2d280629d9fa0995b4469102045fc7f598d3eeb9684ee6567552543dce6b6",
+    13791
    ],
    "static/affnet.js": [
     "e4b598c95de701b1f6806e629ae08f4930ba2e37a13829841e6769e35b2d09bd",
@@ -339,12 +339,12 @@
     28324
    ],
    "static/anhvideo.js": [
-    "eb0ef931d99c413375a9b21a17ce1ed9dd654015aaeb6960f733bad5d7e6f915",
-    7469
+    "ff28833d1b281c1d9c68805b380b56eb7d35e8431572695ddf3ba7a3f0d012c3",
+    7349
    ],
    "static/app.js": [
-    "3e82f0bad57b35be48da85e2469a71049e91546a4ce08c0b55151e49dd945aae",
-    265763
+    "92526cdf81f0280e21d1a304b77d784d0f709b4f6d513371860172cd0851ed6d",
+    268402
    ],
    "static/author/avatar.jpg": [
     "bb98ade2b8e5f51ff531690c6cb2f8fdc2dd183723c047931cd26de34f195dd6",
@@ -371,8 +371,8 @@
     22706
    ],
    "static/flows.js": [
-    "c8f4d5b5ee20c06a76bed2e9c745dc3805fcbf80d0ba7c38f90875d63fbd6baf",
-    20663
+    "177506df7b7efb29c7867c71baa0b688bf8180ca1d6d0d147dbf9a8a4be5b542",
+    20756
    ],
    "static/index.html": [
     "b7b0f52d83cdc3e7d372ce27fd5e424952dcdb795bcdb6058a1f97f89ad5f7d7",
@@ -411,8 +411,8 @@
     11457
    ],
    "static/sounds.js": [
-    "699aa6115de763e50078d90cc213545c009597b9cc44d234522cd0ca24cf8d31",
-    13443
+    "6b0bcdb64aaa21d4e9edc396ae9756a93c38af5f364a638af96d4234136d6f8b",
+    13323
    ],
    "static/staff.js": [
     "0f237dd2da8b34c68becf01b838d3ca87142813ff1c22441772aeed93cf9a40c",
@@ -447,8 +447,8 @@
     8775
    ],
    "static/viral.js": [
-    "67d47bdc41e2c8024aba8633f933f341781381dd57320360f6c5bfdac36c07cb",
-    7281
+    "774c4537eaee9942e7fc10aeeb5b59a548322569579b8a1bde56018000b048f5",
+    7158
    ],
    "static/webchat.js": [
     "2dfe7556ae027de0628fe3e5d7c87df552c5734306be164e8f7e5a3479db9b76",
@@ -511,20 +511,20 @@
     690688
    ],
    "tuxa.cp312-win_amd64.pyd": [
-    "0b77b01ac499913a2a2f0bdfaf4239060e69f833e28af2fa6428a90258a7dae0",
-    631296
+    "70d606ae85e2742f1a58605a549ad2304f66701643634f64744396324ff0793d",
+    633856
    ],
    "updates.cp312-win_amd64.pyd": [
-    "62ca296794f56744bc6ffd818ca2999bd480c52838d85969c7b9b0da454bc220",
+    "f14f524d4cc3833b3801eaa2e7832feddab303210e767d0c6e02b2d210e2ef6a",
     655872
    ],
    "version.txt": [
-    "74b860b3270666137a4d543c3e3d1e4e473d54636f7593d1c17bf693e6540bbe",
+    "1f4dc096d58f7d21e3875671aee6f29b120ab84218fa47db2cb53bc9eb5b4dac",
     5
    ],
    "videos.cp312-win_amd64.pyd": [
-    "abb5adaeacc2c2ffb4d36e2871df2b8739dfddc59d3c8d3a9576d78a105fe167",
-    989184
+    "80bd518ca33d899d19cef760d9834e6f7ef54a12ab1f3abc757e84938f01b710",
+    995840
    ],
    "vidgen.cp312-win_amd64.pyd": [
     "db11a3a6dcdb67a9123c9b63c3dc3a264f8d3f0801c49250e22c47f1d004b386",
@@ -535,8 +535,8 @@
     481280
    ],
    "voice.cp312-win_amd64.pyd": [
-    "88b3d5026c1ebb8077ca9cbbf4caab631e766ed731bc8e0e0f8f3e293ae06f96",
-    677888
+    "2e21f8a435fb4250f972dd79cece0c7e20dacb96369b54e013ecb0e0b64aa080",
+    706048
    ],
    "vstyle.cp312-win_amd64.pyd": [
     "b157b1b1ec67796eb442a9c63a20aa4da99fdf4b3cd4f31b769e98dbcf20ca3c",
@@ -570,6 +570,6 @@
    "numpy",
    "anthropic"
   ],
-  "sig": "hf2/RSMMlB2P9370Yr5e/2jm3oEbY+LpwBcYzAxrFCqxM781SDoMQCue08z52Y60cmxZvP7efawLKR80DNjVDg=="
+  "sig": "i3Q2Qhio7IXgz+NL+YXZnmu/k11HXohsUn02j8yDADIXnPf2/6j11slMarE2UYNkIlLSLe82+qyVX+rcYFtsCA=="
  }
 }

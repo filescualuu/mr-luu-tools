@@ -675,11 +675,12 @@ Cần có: FFmpeg và gói giọng đọc Microsoft (edge-tts). Nên có: VieNeu
 1. Vào **Giọng đọc & Video → Lồng tiếng video**, tải một hoặc nhiều video lên (hoặc chọn từ Thư viện).
 2. Chọn:
    - **Ngôn ngữ gốc** (để Tự nhận biết cũng được).
-   - **Lồng sang**: tiếng Việt, tiếng Anh, hoặc **Giữ nguyên lời, chỉ đổi giọng** (video tiếng Việt muốn đổi sang giọng khác / giọng của anh).
+   - **Lồng sang**: tiếng Việt, Anh, Hàn, Nhật, Đức, Pháp (tích nhiều ô thì mỗi thứ tiếng ra một video, lời gốc chỉ phải nghe một lần), hoặc **Giữ nguyên lời, chỉ đổi giọng** (video tiếng Việt muốn đổi sang giọng khác / giọng của anh).
    - **Giọng**: theo nhân vật, giọng VieNeu theo miền, hoặc giọng anh đã huấn luyện.
    - **Tiếng nền**: giữ tiếng gốc nhỏ 15%, tách nhạc nền bằng AI, khử giọng giữa, hoặc tắt.
    - **Che chữ gốc**: làm mờ dải chữ cũ (dưới, giữa-dưới, giữa, trên) hoặc không che.
-   - **Phụ đề Việt**, **tăng tốc tối đa** khi câu dịch dài (mặc định 1,35 lần).
+   - **Video không có lời nói**: AI xem hình rồi viết phụ đề (giữ nguyên tiếng gốc), hoặc viết lời và đọc luôn. Cần khoá Gemini. AI có thể nhìn nhầm, nên xem lại ở ✎ Kịch bản trước khi đăng.
+   - **Phụ đề**, **tăng tốc tối đa** khi câu dịch dài (mặc định 1,35 lần).
    - **Ghi chú cho AI dịch**: xưng hô, tên riêng, tên shop.
 3. Bấm **Lồng tiếng**. Mỗi video là một việc trong Hàng đợi:
    - nghe lời gốc kèm thời gian (faster-whisper chạy trên máy, có card đồ hoạ thì dùng card);
@@ -925,7 +926,12 @@ video. Tệp lưu trên máy ở `data/media/am-thanh/<loại>/`.
 - **Lặp lại bài**: hằng ngày hoặc hằng tuần, cùng giờ, số lần tuỳ chọn.
 - **Khung giờ đăng** của từng kênh (Kênh → Sửa), dùng cho nút "Giờ trống tiếp theo".
 - **Chữ ký** cuối bài, có thể tự thêm vào mọi bài mới.
-- **RSS → bản nháp**: web/blog có bài mới thì tự tạo bản nháp (AI viết bài giới thiệu nếu bật).
+- **Tin tức từ web (RSS)**: web/blog có bài mới thì tự tạo bản nháp (AI viết bài giới thiệu nếu bật).
+  Bật **Tự hẹn giờ đăng tin mới**, chọn kênh và số bài tối đa mỗi ngày thì tin mới tự vào lịch, không cần duyệt từng bài.
+  Mặc định tắt. Bài luôn kèm link nguồn. Quá số bài trong ngày thì phần dư để thành bản nháp.
+- **Video dài 1–2 tiếng**: tệp thêm vào được tới 50 GB, có hiện phần trăm. Mỗi nơi có giới hạn riêng: YouTube cần tài khoản
+  đã xác minh mới đăng quá 15 phút, TikTok tối đa 60 phút, Telegram qua bot tối đa 50 MB. Fanpage nhận video dài theo từng khúc,
+  nhưng Facebook có thể vẫn từ chối video quá dài; khi đó dùng Chia nhỏ.
 
 ## Tìm khách trong group (hỏi thật / từ khoá)
 
