@@ -316,7 +316,7 @@ Menu **1 · Chuẩn bị nền tảng → Bộ não AI**.
   - Dữ liệu thật không bị đụng tới. Mất khoảng 40 giây.
   - Chạy riêng: `python kiem-tra.py` (thêm `--nhanh` để bỏ phần mở trang).
   - `kiem-tra.py` và `dong-goi-exe.py` là công cụ của tác giả, không vào bộ cài hay gói chia sẻ.
-- **Tự cập nhật** (bản đã cài): mỗi máy đọc `version.json` 12 giờ một lần, kiểm chữ ký của tác giả (sai chữ ký thì bỏ qua), chỉ tải tệp đã đổi và kiểm mã băm từng tệp. Bản mới được áp dụng khi mở lại phần mềm: tự làm lúc 2–5 giờ sáng nếu máy rảnh (không dựng video, không gửi bình luận), hoặc người dùng bấm **Cập nhật ngay** ở trang Tác giả. Chạy ổn 60 giây thì xác nhận; không mở được thì tự quay về bản cũ và không tải lại bản lỗi đó. Tắt được ở trang Tác giả.
+- **Tự cập nhật** (bản đã cài): mỗi máy đọc `version.json` 12 giờ một lần, kiểm chữ ký của tác giả (sai chữ ký thì bỏ qua), chỉ tải tệp đã đổi và kiểm mã băm từng tệp. Bản mới được áp dụng khi mở lại phần mềm: tự làm lúc 2–5 giờ sáng nếu máy rảnh (không dựng video, không gửi bình luận), hoặc người dùng bấm **Cập nhật ngay** ở trang Tác giả. Chạy ổn 60 giây thì xác nhận; mở 3 lần liền không lần nào chạy ổn (hoặc lỗi ngay khi mở) thì tự quay về bản cũ và không tải lại bản lỗi đó. Tắt được ở trang Tác giả.
 - **Báo lỗi**: phần mềm tự ghi lỗi (gộp lỗi giống nhau) ở trang Tác giả → *Lỗi phần mềm*. Báo cáo đã che tên thư mục người dùng, email, số điện thoại, khoá. Người dùng bấm **Sao chép báo cáo** → **Mở bot** → dán và gửi; bot cấp khoá nhận tin bắt đầu bằng `#baoloi`, lưu lại và chuyển cho tác giả (tối đa 5 báo cáo mỗi người mỗi ngày). Không có gì tự gửi đi.
 - Khác với **Đóng gói chuyển máy** (gói cả dữ liệu và khoá của anh để chuyển sang máy anh khác, phải giữ kín).
 

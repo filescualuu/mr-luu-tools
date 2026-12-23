@@ -1,7 +1,7 @@
 {
- "version": "1.6.0",
+ "version": "1.6.1",
  "date": "2026-12-23",
- "notes": "- Chấm nhóm Facebook (mới): dán link các nhóm, phần mềm đọc khoảng 40 bài mới của từng nhóm rồi chấm điểm và xếp hạng: bao nhiêu phần trăm là người hỏi thật, bao nhiêu là rao bán, trung bình mấy bình luận một bài, mấy bài một ngày. Nhìn là biết nên đăng và tìm khách ở nhóm nào. Vào Khách hàng, mục Tìm khách trong group, bấm Chấm nhóm. Phần đếm người hỏi cần có AI (khoá Gemini miễn phí là được). Phần mềm chỉ đọc, không tự tham gia nhóm, không tự bình luận.\n- Tìm nhóm theo ngành hàng (mới): trong ô chiến dịch, gõ ngành hàng rồi bấm Tìm nhóm trên Facebook để xem sẵn số thành viên và số bài mỗi ngày.\n- Sửa Tìm khách trong group: Facebook đổi giao diện nên phần quét có thể không đọc được bài. Bản này đọc theo giao diện mới.",
+ "notes": "- Sửa lỗi cập nhật xong tự quay về bản cũ: trước đây chỉ cần bấm mở phần mềm lần nữa khi nó đang chạy, hoặc tắt trong 60 giây đầu sau khi cập nhật, là bản mới bị hiểu nhầm là hỏng. Nay chỉ quay về khi mở 3 lần liền đều không chạy ổn, hoặc bản mới lỗi ngay khi mở.\n- Sửa đổi nơi lưu thư viện: một tệp đang được chương trình khác mở không còn làm hỏng cả lượt chuyển. Tệp đó được để lại chỗ cũ và có báo. Thư mục bạn tự chọn thì phần mềm chỉ chuyển ảnh, video, âm thanh, phụ đề, không đụng tới bộ cài hay tài liệu khác.\n- AI dự phòng chạy đúng lúc hơn: máy chủ AI kiểu OpenAI (OpenAI, DeepSeek, OpenRouter, máy chủ riêng) bị chậm, rớt mạng hoặc trả lời rỗng thì phần mềm tự chuyển sang AI kế tiếp, không báo lỗi giữa chừng.",
  "url": "https://github.com/filescualuu/mr-luu-tools/releases/latest/download/MrLuuTools-Setup.exe",
  "patch": {
   "base": "https://raw.githubusercontent.com/filescualuu/mr-luu-tools/main/update/f/",
@@ -67,8 +67,8 @@
     464896
    ],
    "boot.cp312-win_amd64.pyd": [
-    "8e591d837e174bfbb1bb89c127f32184283cc9b9cfdbf921b5e4162941398acd",
-    486912
+    "e206028843f39ebd3045cf5f06f0c94467bb83d309ecd71b363d224640cce7d2",
+    502272
    ],
    "brain.cp312-win_amd64.pyd": [
     "27c6814f30233f7204b07b1ca6e2155c3bf169a6bc16c5fa8323cb6d2dc3ddef",
@@ -159,8 +159,8 @@
     497664
    ],
    "HUONG-DAN.md": [
-    "9f52196cbb231e9d7629542e68de51c7d2c031d40bb6fdbe68b4d9024a678fe0",
-    103597
+    "15daa0ed69ecc6696b3bd9d4d783242bb8f109f983ba142ad6db36c7c9c83d62",
+    103655
    ],
    "insights.cp312-win_amd64.pyd": [
     "936085a37c76865eaa0b58b0c1f731188a4872949a54581cc8dfa37cf4174e0b",
@@ -235,8 +235,8 @@
     393216
    ],
    "oai.cp312-win_amd64.pyd": [
-    "64cea512176b3e974c3ed24e260371c7b4710d00f3f84f2e7bdfbefa2ac97d6b",
-    486400
+    "d8e68d57bedef4874c6151f814c3cfd906942eebcf78882d404f79a6d76ea313",
+    489984
    ],
    "pack.cp312-win_amd64.pyd": [
     "2b761b0c2c3f0a23ee048e2848fe76dcf1794367d725d2508238f94472d658a0",
@@ -343,8 +343,8 @@
     7349
    ],
    "static/app.js": [
-    "f00bdbfcca6656ec0b810ccc2988224c5f8171fff59856900bbcee85726e586f",
-    270391
+    "87dcf0fdac55dc7722bc003cea837b5bfac1e2e98797eccc67feca54da907431",
+    270519
    ],
    "static/author/avatar.jpg": [
     "bb98ade2b8e5f51ff531690c6cb2f8fdc2dd183723c047931cd26de34f195dd6",
@@ -455,8 +455,8 @@
     3340
    ],
    "studio.cp312-win_amd64.pyd": [
-    "cee11af0d66ad92ff721969202a94bfe2f251ef9b42dd199dfafc6bc98f54326",
-    752640
+    "90f97d9b89091ab8a1d9145b5fa806912d95cde5b8000272939e9ef26458073b",
+    765440
    ],
    "sysmon.cp312-win_amd64.pyd": [
     "7139162590d977e10fbd3736660cc2029521fc9584c97992ce9dbfedfedcef9c",
@@ -515,11 +515,11 @@
     633856
    ],
    "updates.cp312-win_amd64.pyd": [
-    "004ddee8f9995a0188c184375f508fedc522a3705798cbb97a8ca83ac366294e",
+    "0360af62e4546c81659616425688a9ef0bf0cff770e9e36f6f44c860d74e56b0",
     655872
    ],
    "version.txt": [
-    "562368b20a64be95651bb8246b7420f7fce55538dff999aefaa78662a14d0d39",
+    "fdfe13d50cc583494b0bcd54861b89449ecc2337b3f763041f8334ccbd57d167",
     5
    ],
    "videos.cp312-win_amd64.pyd": [
@@ -570,6 +570,6 @@
    "numpy",
    "anthropic"
   ],
-  "sig": "bBu56zxCs/IQsebi790CDRvUQA+TJvANHh0mbi/PbXIpYE1a3JV8VfXiTuW1LB08cXd/Sl+4e8cv6xYlcCQZAg=="
+  "sig": "NeJ4Ht6qSStjR1TyTXgxuKyDNZ+AnRz1fleTrEUJtd0ZVqkTnykk2/mBPtF9gm5d4xxhDtPpdwKhW1SEVGIGBQ=="
  }
 }

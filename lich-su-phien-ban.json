@@ -1,6 +1,15 @@
 {
  "ban": [
   {
+   "version": "1.6.1",
+   "date": "2026-12-23",
+   "items": [
+    "Sửa lỗi cập nhật xong tự quay về bản cũ: trước đây chỉ cần bấm mở phần mềm lần nữa khi nó đang chạy, hoặc tắt trong 60 giây đầu sau khi cập nhật, là bản mới bị hiểu nhầm là hỏng. Nay chỉ quay về khi mở 3 lần liền đều không chạy ổn, hoặc bản mới lỗi ngay khi mở.",
+    "Sửa đổi nơi lưu thư viện: một tệp đang được chương trình khác mở không còn làm hỏng cả lượt chuyển. Tệp đó được để lại chỗ cũ và có báo. Thư mục bạn tự chọn thì phần mềm chỉ chuyển ảnh, video, âm thanh, phụ đề, không đụng tới bộ cài hay tài liệu khác.",
+    "AI dự phòng chạy đúng lúc hơn: máy chủ AI kiểu OpenAI (OpenAI, DeepSeek, OpenRouter, máy chủ riêng) bị chậm, rớt mạng hoặc trả lời rỗng thì phần mềm tự chuyển sang AI kế tiếp, không báo lỗi giữa chừng."
+   ]
+  },
+  {
    "version": "1.6.0",
    "date": "2026-12-23",
    "items": [
