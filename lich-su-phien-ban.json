@@ -1,6 +1,15 @@
 {
  "ban": [
   {
+   "version": "1.7.0",
+   "date": "2026-12-23",
+   "items": [
+    "Dùng giọng thu sẵn (mới): có giọng đọc riêng thì tải tệp mp3, wav, m4a lên, phần mềm khớp độ dài với video rồi ghép, giữ nhạc nền và tự làm phụ đề từ giọng đó. Chọn được cách khớp: tự cân đối, chỉ đổi tốc độ giọng, hoặc chỉ đổi tốc độ hình. Vào Làm video, Lồng tiếng video, bấm Dùng giọng thu sẵn. Phụ đề cần bộ nhận dạng lời nói ở Công cụ bổ trợ.",
+    "Phụ đề khác thứ tiếng với giọng (mới): giọng đọc tiếng Việt, chữ tiếng Anh, hoặc ngược lại; có Việt, Anh, Hàn, Nhật, Đức, Pháp. Vào Làm video, Lồng tiếng video, chọn ở ô Chữ phụ đề.",
+    "Lọc sản phẩm bán chạy TikTok Shop (mới): chép danh sách sản phẩm trong tài khoản TikTok Shop của bạn, dán vào, AI tách tên, giá, lượt bán, hoa hồng rồi xếp hạng. Có nút Xem video mẫu và Làm video cho từng món. Vào Tiếp thị liên kết, Lọc sản phẩm. TikTok không cho xem bảng bán chạy khi chưa đăng nhập nên phần mềm không tự lấy được."
+   ]
+  },
+  {
    "version": "1.6.1",
    "date": "2026-12-23",
    "items": [

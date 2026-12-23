@@ -670,6 +670,13 @@ Cần có: FFmpeg và gói giọng đọc Microsoft (edge-tts). Nên có: VieNeu
 - Mẫu càng rõ, không nhạc nền, không tiếng vang thì giọng nhân bản càng giống.
 - Hình miệng nhép theo lời (lip-sync) vẫn làm ở iMuse.
 
+### Tìm sản phẩm bán chạy trên TikTok Shop
+
+TikTok không cho xem bảng bán chạy khi chưa đăng nhập, nên phần mềm không tự lấy được. Cách làm:
+1. Mở danh sách sản phẩm trong tài khoản TikTok Shop hoặc tiếp thị liên kết của bạn, bôi đen phần danh sách rồi chép.
+2. Vào **Tiếp thị liên kết → Lọc sản phẩm**, dán vào ô **Sản phẩm bán chạy trên TikTok Shop**, bấm **Lọc và xếp hạng**. AI tách tên, giá, lượt bán, hoa hồng; món nào không có trong bản dán thì bị bỏ.
+3. Bấm **Xem video mẫu** để xem người khác quay món đó thế nào, dán link sản phẩm rồi bấm **Làm video**.
+
 ### 🌐 Lồng tiếng video (thay iContent)
 
 1. Vào **Giọng đọc & Video → Lồng tiếng video**, tải một hoặc nhiều video lên (hoặc chọn từ Thư viện).
@@ -681,6 +688,7 @@ Cần có: FFmpeg và gói giọng đọc Microsoft (edge-tts). Nên có: VieNeu
    - **Che chữ gốc**: làm mờ dải chữ cũ (dưới, giữa-dưới, giữa, trên) hoặc không che.
    - **Video không có lời nói**: AI xem hình rồi viết phụ đề (giữ nguyên tiếng gốc), hoặc viết lời và đọc luôn. Cần khoá Gemini. AI có thể nhìn nhầm, nên xem lại ở ✎ Kịch bản trước khi đăng.
    - **Phụ đề**, **tăng tốc tối đa** khi câu dịch dài (mặc định 1,35 lần).
+   - **Chữ phụ đề**: để cùng thứ tiếng với giọng, hoặc chọn thứ tiếng khác (ví dụ giọng Việt, chữ tiếng Anh). AI dịch phần chữ riêng, giọng đọc giữ nguyên.
    - **Ghi chú cho AI dịch**: xưng hô, tên riêng, tên shop.
 3. Bấm **Lồng tiếng**. Mỗi video là một việc trong Hàng đợi:
    - nghe lời gốc kèm thời gian (faster-whisper chạy trên máy, có card đồ hoạ thì dùng card);
@@ -692,6 +700,10 @@ Cần có: FFmpeg và gói giọng đọc Microsoft (edge-tts). Nên có: VieNeu
 - Dịch cần khoá AI (Gemini / Claude / OpenAI…). Chế độ "Giữ nguyên lời" không cần khoá.
 - **Tách nhạc nền bằng AI**: bấm Cài đặt "Tách nhạc nền (UVR)" ở Công cụ bổ trợ (tải mô hình ~64 MB một lần).
 - Video 40 giây làm khoảng 1–2 phút trên máy này.
+
+**Dùng giọng thu sẵn**: có giọng đọc riêng (tự thu hoặc làm ở phần mềm khác) thì bấm **🎙 Dùng giọng thu sẵn**, tải tệp mp3, wav, m4a lên, mỗi video một tệp, cùng thứ tự với video.
+Phần mềm bỏ qua bước dịch và đọc máy, chỉ khớp độ dài rồi ghép. Ba cách khớp: **Tự cân đối** (đổi nhẹ tốc độ giọng, phần còn lại đổi tốc độ hình), **Chỉ đổi giọng**, **Chỉ đổi hình**.
+Giọng ngắn hơn 70% video thì giữ nguyên cả hai, đoạn cuối chỉ còn tiếng nền. Chênh quá nhiều thì phần mềm báo để bạn cắt bớt, không cố ép. Phụ đề lấy từ chính giọng đó, sửa được ở ✎ Kịch bản.
 
 **Dán link video Trung Quốc (giống iContent)**: ở ô **Dán link** dán một hoặc nhiều link (mỗi dòng một link,
 dán nguyên đoạn chia sẻ có chữ cũng được) — Douyin, Bilibili, Kuaishou, Xiaohongshu, TikTok, YouTube…
