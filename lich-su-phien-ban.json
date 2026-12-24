@@ -1,6 +1,16 @@
 {
  "ban": [
   {
+   "version": "1.8.0",
+   "date": "2026-12-24",
+   "items": [
+    "Sửa lỗi lồng tiếng chỉ còn tiếng gốc khi AI hết lượt: Gemini hết lượt theo phút thì phần mềm chờ rồi dịch tiếp; hết lượt trong ngày thì chuyển sang AI khác hoặc AI trên máy (Ollama), không còn bỏ trống cả đoạn. Phần đã dịch luôn được giữ lại.",
+    "Dịch nốt câu còn thiếu (mới): video còn câu AI chưa dịch được thì Hàng đợi ghi rõ còn mấy câu, bấm Dịch nốt rồi dựng lại, câu đã có giữ nguyên. Video làm từ bản cũ: vào Làm video, bấm Kịch bản, rồi bấm Dịch nốt câu trống rồi dựng lại.",
+    "Dịch bài đăng và hashtag sang thứ tiếng khác (mới): Việt, Anh, Trung, Nhật, Hàn, Thái, Indonesia, Đức, Pháp, Tây Ban Nha; link giữ nguyên, có nút quay lại bản trước khi dịch. Bấm Dịch sang trong khung Tạo bài hoặc trong Chuẩn bị đăng (TikTok, Shorts, Reels).",
+    "Tự đổi giọng khi Microsoft tạm chặn lượt: video kể chuyện, video bán hàng, podcast và đọc thành tiếng tự đọc lại bằng giọng khác cùng giới tính rồi làm tiếp, không dừng giữa chừng. Cần có giọng VieNeu (cài ở Công cụ bổ trợ) hoặc khoá Gemini."
+   ]
+  },
+  {
    "version": "1.7.0",
    "date": "2026-12-23",
    "items": [

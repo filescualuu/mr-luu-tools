@@ -1,7 +1,7 @@
 {
- "version": "1.7.0",
+ "version": "1.8.0",
  "date": "2026-12-23",
- "notes": "- Dùng giọng thu sẵn (mới): có giọng đọc riêng thì tải tệp mp3, wav, m4a lên, phần mềm khớp độ dài với video rồi ghép, giữ nhạc nền và tự làm phụ đề từ giọng đó. Chọn được cách khớp: tự cân đối, chỉ đổi tốc độ giọng, hoặc chỉ đổi tốc độ hình. Vào Làm video, Lồng tiếng video, bấm Dùng giọng thu sẵn. Phụ đề cần bộ nhận dạng lời nói ở Công cụ bổ trợ.\n- Phụ đề khác thứ tiếng với giọng (mới): giọng đọc tiếng Việt, chữ tiếng Anh, hoặc ngược lại; có Việt, Anh, Hàn, Nhật, Đức, Pháp. Vào Làm video, Lồng tiếng video, chọn ở ô Chữ phụ đề.\n- Lọc sản phẩm bán chạy TikTok Shop (mới): chép danh sách sản phẩm trong tài khoản TikTok Shop của bạn, dán vào, AI tách tên, giá, lượt bán, hoa hồng rồi xếp hạng. Có nút Xem video mẫu và Làm video cho từng món. Vào Tiếp thị liên kết, Lọc sản phẩm. TikTok không cho xem bảng bán chạy khi chưa đăng nhập nên phần mềm không tự lấy được.",
+ "notes": "- Sửa lỗi lồng tiếng chỉ còn tiếng gốc khi AI hết lượt: Gemini hết lượt theo phút thì phần mềm chờ rồi dịch tiếp; hết lượt trong ngày thì chuyển sang AI khác hoặc AI trên máy (Ollama), không còn bỏ trống cả đoạn. Phần đã dịch luôn được giữ lại.\n- Dịch nốt câu còn thiếu (mới): video còn câu AI chưa dịch được thì Hàng đợi ghi rõ còn mấy câu, bấm Dịch nốt rồi dựng lại, câu đã có giữ nguyên. Video làm từ bản cũ: vào Làm video, bấm Kịch bản, rồi bấm Dịch nốt câu trống rồi dựng lại.\n- Dịch bài đăng và hashtag sang thứ tiếng khác (mới): Việt, Anh, Trung, Nhật, Hàn, Thái, Indonesia, Đức, Pháp, Tây Ban Nha; link giữ nguyên, có nút quay lại bản trước khi dịch. Bấm Dịch sang trong khung Tạo bài hoặc trong Chuẩn bị đăng (TikTok, Shorts, Reels).\n- Tự đổi giọng khi Microsoft tạm chặn lượt: video kể chuyện, video bán hàng, podcast và đọc thành tiếng tự đọc lại bằng giọng khác cùng giới tính rồi làm tiếp, không dừng giữa chừng. Cần có giọng VieNeu (cài ở Công cụ bổ trợ) hoặc khoá Gemini.",
  "url": "https://github.com/filescualuu/mr-luu-tools/releases/latest/download/MrLuuTools-Setup.exe",
  "patch": {
   "base": "https://raw.githubusercontent.com/filescualuu/mr-luu-tools/main/update/f/",
@@ -23,8 +23,8 @@
     619520
    ],
    "ai.cp312-win_amd64.pyd": [
-    "b7522eaa88b6daa664f5b321745d53f10aec152b3904966f8db4379c73d98047",
-    742912
+    "6264fda6bd7aeaf79a4db80da5e1544b52bb85d7670c98c19affc4a847995085",
+    764416
    ],
    "aiacc.cp312-win_amd64.pyd": [
     "cfeccbcc0f5f864a48017849933e53a597ba4a37ad15b38676a84c9279731879",
@@ -115,8 +115,8 @@
     542720
    ],
    "dub.cp312-win_amd64.pyd": [
-    "7aefc5a2270f0e039a280a456112a27a4110671269c3251ec1b6b654ca3fea9c",
-    1117184
+    "2470136cf4826d3b89388ab3979d80249e47780ff90f8c6df781764e524bd10b",
+    1152000
    ],
    "ed25519.cp312-win_amd64.pyd": [
     "533a58e477d9e42b38ffd8204a1bbf1852a66cdaef474613b94694e8f4e2174e",
@@ -159,16 +159,16 @@
     497664
    ],
    "HUONG-DAN.md": [
-    "1bdb311a9c3815704ee3716f242bd38530acc797878f56bf24381df8e050f954",
-    105340
+    "7e9d8a515c8e1745c9da0b2a5168f9e9af07a67ee310e8ae67a3f7cd28259392",
+    106810
    ],
    "insights.cp312-win_amd64.pyd": [
     "936085a37c76865eaa0b58b0c1f731188a4872949a54581cc8dfa37cf4174e0b",
     659968
    ],
    "keyring.cp312-win_amd64.pyd": [
-    "f278fc6f5e7de6160680c5ea1806992b5c9c88c069cd5a33787d223ed4682ac7",
-    580096
+    "4ad9ff1b0c59d00ebe46a1fea4a8f51a4be287716cbb3b8285aa3d79337f3d2e",
+    588800
    ],
    "layouts.cp312-win_amd64.pyd": [
     "d3070caa2a203736b86cbbf085a83d9dba34058732ae2030ab8850688cd492bb",
@@ -251,8 +251,8 @@
     634368
    ],
    "prep.cp312-win_amd64.pyd": [
-    "2ff263fa5730d6c23716a65943aa4747f383cdff373e18234e66bb4b11193cc1",
-    515072
+    "52aae5ed1c6c52889eeb7912757b1548ef6b47f3a189985d4c62ecd70506375c",
+    522240
    ],
    "qr.cp312-win_amd64.pyd": [
     "75737d89fb18e10972c274d6f7a4ff9ba5cb673dcf7eac5c05de511a4826b21b",
@@ -279,8 +279,8 @@
     516096
    ],
    "server.cp312-win_amd64.pyd": [
-    "8c970c09818b6d40982ee26bdac3e4a5be3f6e41f7623b34aaf3ad83efd75390",
-    1566720
+    "3650f35f88fbe1fc6f40b55dd8b347e87be12f4ccb59496f15c537ef717d963d",
+    1568768
    ],
    "skills/01-hook-3-giay.mlt": [
     "37ec84b7de85fa6b1b92e688616b97c848dcfca8755f31c19d5dff1236872376",
@@ -343,8 +343,8 @@
     7349
    ],
    "static/app.js": [
-    "3749f59d5f1fc825549986e42d42bf98e014f4c6314c17473c24e69e6256dce9",
-    272450
+    "8fb14f8c9749ba613788f98550d7834dcd9ea8f11b45ea041c94c1241e22adff",
+    274543
    ],
    "static/author/avatar.jpg": [
     "bb98ade2b8e5f51ff531690c6cb2f8fdc2dd183723c047931cd26de34f195dd6",
@@ -399,8 +399,8 @@
     9860
    ],
    "static/prep.js": [
-    "c568f495502a3ef1348e5214ac335befa4366d204d31c9290532775b58945f53",
-    3628
+    "1bcaa1ac51f999f598c2b2c43771592f6118f1d2448b59684909926af49e3389",
+    4630
    ],
    "static/selflearn.js": [
     "5318e8d8626071b067dc596a4c1de35d35ca214210f4ad20bccd34ef72def184",
@@ -511,20 +511,20 @@
     690688
    ],
    "tuxa.cp312-win_amd64.pyd": [
-    "70d606ae85e2742f1a58605a549ad2304f66701643634f64744396324ff0793d",
+    "a22427c9660c15b75cc49ff7dc6ac0afd33aa033081ececceddb23f55dbee8ca",
     633856
    ],
    "updates.cp312-win_amd64.pyd": [
-    "b80c51d558cb606792d4def3a77d7a354efb564f5f2d6560855b2740a119e421",
+    "ca2a08c55f599c4efc36d714e5c29ee212b78053db0683308faf9494b9603628",
     655872
    ],
    "version.txt": [
-    "2c1940937d13777dc0f2c5a890921ff13e98b91a9e9d443a42651d8d0d8b448d",
+    "6754fcea32b88564b0879ceb065063ff5c69d08e65a6046a9f07edb5b324d3e9",
     5
    ],
    "videos.cp312-win_amd64.pyd": [
-    "6dce97785f1382cfeb94bc359e066bf7225ef8e20dffa83f6dc3ccc66971d3ef",
-    1006080
+    "a3bc1330cb17ebb2ba6cd8830b04e27befe501de4cf7c8d566e3b0ebf5bb8d9b",
+    1040384
    ],
    "vidgen.cp312-win_amd64.pyd": [
     "db11a3a6dcdb67a9123c9b63c3dc3a264f8d3f0801c49250e22c47f1d004b386",
@@ -570,6 +570,6 @@
    "numpy",
    "anthropic"
   ],
-  "sig": "ENdxkQ5HkgOEfmgL8zb31Dica1mK0dE8NeMhRgcZtrZLNXxo4uGcXzrR5vHAqjsP47/AqlWnwNFGyEhPcfwDDQ=="
+  "sig": "xB993Ft10ftMC0R+45jvaC37AotIqjQ7ko8OF+zHPNOm8HPrRdINZeIniLf9Y5UvA4wS9sTES64T5vR6inlvCg=="
  }
 }
