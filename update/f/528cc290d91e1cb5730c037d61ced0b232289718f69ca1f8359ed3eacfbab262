@@ -24,7 +24,7 @@ Dữ liệu nằm trên máy bạn. Phần mềm miễn phí, cần khoá kích 
 - Lần cài đầu cần mạng và tải nhiều gói (giọng đọc, làm phim). Máy sạch mạng thường có thể mất tới khoảng 2 giờ (đo trong máy ảo sạch ngày 13/12/2026); máy mạnh, mạng nhanh thì ngắn hơn. Cứ để máy chạy, không cần ngồi canh.
 - **Google Chrome:** dùng để đăng TikTok, YouTube, Facebook cá nhân. Máy chưa có thì bộ cài tự tải từ google.com.
 - **Một AI** để dịch, lồng tiếng, viết bài. Không có AI nào thì không lồng tiếng được. Có hai cách miễn phí:
-  - **Gemini của Google (nên dùng):** vào aistudio.google.com/apikey, đăng nhập Gmail, bấm *Create API key*, dán vào *Cài đặt → AI*. Dịch tốt, nhanh. Gói miễn phí có giới hạn lượt mỗi phút và mỗi ngày; dán thêm khoá của Gmail khác thì phần mềm tự xoay vòng.
+  - **Gemini của Google (nên dùng):** vào aistudio.google.com/apikey, đăng nhập Gmail, bấm *Create API key*, dán vào *Cài đặt → AI*. Dịch tốt, nhanh. Gói miễn phí có giới hạn lượt mỗi phút và mỗi ngày. Hết lượt thì chờ, hoặc bật *dự phòng* để chuyển sang AI khác hay AI trên máy.
   - **AI chạy trên máy (Ollama + Qwen):** bộ cài hỏi có cài không (mặc định có). Không cần khoá, không cần mạng khi dùng. Dịch kém hơn Gemini và chậm trên máy yếu: card đồ hoạ 4 GB dịch khoảng 10 câu mỗi phút. Máy có card dưới 6 GB thì bộ cài tải bản 3B (1,9 GB), từ 6 GB trở lên tải bản 7B (4,7 GB).
   - Có tài khoản Claude, ChatGPT, DeepSeek… thì dán khoá ở *Cài đặt → AI*. Bật *dự phòng* để khi AI chính hết lượt, phần mềm tự chuyển sang AI khác.
 
@@ -36,6 +36,15 @@ Dữ liệu nằm trên máy bạn. Phần mềm miễn phí, cần khoá kích 
 4. **Nối kênh:** *Kênh & tài khoản*. Fanpage và Telegram nối bằng mã truy cập. TikTok, YouTube, Facebook cá nhân thì đăng nhập một lần trong Chrome của phần mềm.
 5. **Tạo chủ đề:** *Dự án & bộ não AI → + Dự án*. Điền sản phẩm, khách mục tiêu, gắn kênh. Dán tài liệu, nối thư mục hoặc kho Obsidian để AI viết đúng giọng.
 6. **Ra bài đầu tiên:** trang *Hôm nay* có mục **Bắt đầu trong 10 phút**: chọn mục tiêu, chọn AI, nối một kênh, tạo một nhân vật, ra video đầu tiên. Bước nào xong tự đánh dấu ✓.
+
+## Mới trong bản 1.9.0
+
+- **Lồng tiếng có nhấn nhá** (ô *Cách đọc*) và **nhiều giọng** (ô *Số giọng trong video*): *Làm video* → *Lồng tiếng video*.
+- **Tóm tắt / bình phim:** *Làm video* → *Tóm tắt / bình phim*.
+- **Làm luôn ảnh và video từ kịch bản** vừa viết ở *Kho skill*.
+- **Fanpage:** đăng thẳng thành Reel, gửi kèm ảnh bìa.
+- **Viết từ video** trong khung *Tạo bài*; **Chuẩn bị đăng** viết đúng thứ tiếng của video, dịch một lần cho cả ba nơi, tải được video về điện thoại đã ghép.
+- **Đóng logo của kênh bạn** lên mọi video: *Làm video* → *Mặc định cho mọi video*.
 
 ## Mới trong bản 1.8.0
 
@@ -155,7 +164,7 @@ Dưới đây là từng trang làm được gì:
 
 1. **Sáng:** đọc báo cáo sáng trên Telegram. Mở trang *Hôm nay*, làm hết danh sách: trả lời khách, duyệt bài AI viết đêm qua.
 2. **Làm nội dung:** chọn ý từ *Nghiên cứu YouTube* hoặc *Chép công thức viral* → viết kịch bản ở *Kho skill* → dựng ở *Giọng đọc & Video*.
-3. **Đăng:** Fanpage, Telegram hẹn giờ thẳng trong phần mềm. TikTok, Shorts, Reels bấm **📲 Chuẩn bị đăng**: có sẵn chú thích, hashtag, mở thư mục video và trang đăng, bạn kéo video vào.
+3. **Đăng:** Fanpage, Telegram hẹn giờ thẳng trong phần mềm. TikTok, Shorts, Reels bấm **📲 Chuẩn bị đăng**: có sẵn chú thích, hashtag, mở thư mục video và trang đăng, bạn kéo video vào. Riêng Fanpage có thể tự đăng thẳng thành Reel (xem mục Đăng thẳng thành Reel).
 4. **Bán:** khách nhắn thì vào *Hộp thư khách*, khách nóng đưa vào *Phễu khách hàng*, chốt thì ghi đơn.
 5. **Cuối tuần:** xem *Thống kê kênh → Theo chủ đề* và *Nội dung ra tiền*. Làm thêm kiểu video vượt trội, bỏ kiểu kém.
 
@@ -210,6 +219,15 @@ Trang `#/ra-tien` nối chuỗi **bài/video → lượt xem → click → đơn
 
 Ở Xưởng video có ô **Bố cục dựng**: *Tự chọn* (video bán hàng chọn theo góc kể), *Cổ điển* (ảnh full khung, phụ đề karaoke), *Chữ động theo lời* (chữ to hiện theo từng từ đang đọc), *Ảnh sản phẩm nổi* (tự cắt nền ảnh sản phẩm), *So sánh trước – sau*, *Thẻ review có giá* (tên + giá + nút MUA NGAY). Tất cả dựng trên máy bằng FFmpeg, không tốn lượt, không tốn phí.
 
+## 🏷 Đóng logo kênh của bạn lên video
+
+1. Vào **Làm video** → mở **⚙ Mặc định cho mọi video** → **Logo ảnh của kênh bạn** → **Chọn ảnh logo** (nên là PNG nền trong suốt).
+2. Chọn vị trí, độ lớn, độ đậm, xem trước ở khung dọc và ngang, rồi bấm **Lưu mặc định**.
+- Từ đó mọi video dựng xong, cả clip cắt nhỏ, đều có logo; ảnh bìa cũng có. Bỏ tích **Đóng lên mọi video** để tắt.
+- Video dọc tự chừa chỗ cho nút và chữ của TikTok, Reels, Shorts.
+- Video đã đóng logo mà đem ghép hoặc cắt tiếp thì không đóng lần hai.
+- Phần mềm mã hoá lại video thêm một lượt nên lâu hơn; phim dài thì chờ khá lâu. Đóng logo lỗi thì vẫn giữ video không logo và ghi vào nhật ký.
+
 ## 📲 Chuẩn bị đăng TikTok / Shorts / Reels
 
 Ba nền tảng này không cho phần mềm ngoài đăng hộ một cách an toàn, nên phần mềm **chuẩn bị sẵn** để anh tự đăng trong 1 phút:
@@ -217,7 +235,14 @@ Ba nền tảng này không cho phần mềm ngoài đăng hộ một cách an t
 2. Chọn tab TikTok / Shorts / Reels: có sẵn chú thích, hashtag (lấy theo tên sản phẩm, chủ đề), tiêu đề (Shorts), link. Bấm để chép.
 3. **📂 Mở thư mục** chứa video, **Mở trang đăng** của nền tảng, kéo video vào, dán chú thích.
 - Có khoá AI thì chú thích do AI viết; không có thì dùng mẫu. Bấm **Viết lại** để viết bản khác.
-- **Dịch sang**: chọn thứ tiếng (Việt, Anh, Trung, Nhật, Hàn, Thái, Indonesia, Đức, Pháp, Tây Ban Nha) rồi bấm. Tiêu đề, mô tả, hashtag và bình luận ghim của thẻ đang mở được dịch, link giữ nguyên. Không ưng thì bấm **↩ Bản trước khi dịch**. Khung soạn bài cũng có nút này. Cần có một AI ở Cài đặt → AI.
+- **Dịch sang**: chọn thứ tiếng (Việt, Anh, Trung, Nhật, Hàn, Thái, Indonesia, Đức, Pháp, Tây Ban Nha) rồi bấm. Bấm một lần là dịch tiêu đề, mô tả, hashtag và bình luận ghim của cả TikTok, Shorts, Reels, link giữ nguyên. Nếu lỗi, dòng báo lỗi nằm lại ngay dưới nút để bạn chép. Không ưng thì bấm **↩ Bản trước khi dịch**. Khung soạn bài cũng có nút này. Cần có một AI ở Cài đặt → AI.
+
+### Đăng từ điện thoại
+
+1. Ghép điện thoại một lần theo mục **Điều khiển từ xa bằng điện thoại** (máy tính phải đang bật).
+2. Trên điện thoại, mở bài hoặc video đã dựng, bấm **📲 Chuẩn bị đăng** → **⬇ Tải video về máy này**.
+3. Mở ứng dụng TikTok, YouTube hoặc Facebook, chọn video vừa tải, rồi **Sao chép** từng phần dán vào. iPhone: tải xong mở tệp, bấm Chia sẻ, chọn Lưu video.
+- Chỉ tải được video nằm trong Thư viện của phần mềm.
 
 ## 💬 Nhắn Zalo, báo bình luận, bớt phụ thuộc group
 
@@ -354,6 +379,7 @@ Menu **3 · Sản xuất nội dung → Kho skill & viết kịch bản**.
 
 - Kho gom skill từ: bộ skill riêng của phần mềm (thư mục `skills\`), iMuse, mẫu ý tưởng iCast, bộ skill dựng video, skill Claude trên máy. Phần mềm **đọc tại chỗ**, không chép nội dung của phần mềm khác vào đây; khi chia sẻ phần mềm chỉ kèm bộ skill riêng. Thêm thư mục của anh ở **Nguồn skill**.
 - **Viết bằng skill**: ghi mục đích thật cụ thể, chọn dạng (video ngắn, phim ngắn, câu chuyện, quảng cáo, bài đăng, podcast, bộ prompt), độ dài, nhân vật; chọn tối đa 3 skill hoặc để AI tự chọn. Kết quả chép được hoặc tạo bài ngay.
+- **Làm luôn từ kịch bản vừa viết**: dưới kết quả có ba nút. *Video ảnh + giọng đọc* (mỗi cảnh một ảnh AI vẽ), *Video AI chuyển động* (clip bằng iMuse hoặc Google Flow, tối đa 12 cảnh), *Bộ ảnh* (mỗi cảnh một ảnh, vào Thư viện và một bài nháp). Phần mềm giữ nguyên lời trong kịch bản. Ảnh và clip lấy từ iMuse đang mở (tài khoản Muse của bạn), Google Flow đã đăng nhập, hoặc khoá Gemini / OpenAI. Hết lượt giữa chừng thì bấm **Làm tiếp**, ảnh đã vẽ không phải vẽ lại.
 - Khi dựng video ở **Giọng đọc & Video**, mục *Kịch bản → Skill viết kịch bản* mặc định *Tự chọn skill hợp chủ đề*.
 - Chất lượng phụ thuộc AI đang dùng: AI trên máy (Ollama) chậm và kém hơn Claude / Gemini / ChatGPT.
 
@@ -366,6 +392,30 @@ Menu **3 · Sản xuất nội dung → Phim viết bằng code**. AI tự viế
 - **Dựng**: chọn một kiểu (xem ảnh mẫu), ghi chủ đề thật cụ thể, chọn thời lượng, khung hình, ngôn ngữ, giọng nữ / nam / không lời → **Dựng phim**. Xong phim tự vào **Thư viện**. Bấm **Mở thư mục** để xem toàn bộ tệp của phim.
 - **Tốn kém**: mỗi phim khoảng 30–60 phút và tốn nhiều lượt gói Claude; mỗi lần dựng một phim. *Claude Opus* đẹp nhất, *Claude Sonnet* tiết kiệm hơn. Kiểu có dấu ✦ cần thêm một công cụ vẽ ảnh AI riêng.
 - **Giấy phép**: phim bạn làm ra là của bạn, dùng thương mại được. Thư viện là của tác giả: tài liệu theo CC BY-NC 4.0 (không bán, không đóng gói lại), mã theo MIT. Phần mềm **không chép** thư viện vào bộ cài. Không dùng nhân vật Clawd, logo, giao diện của thương hiệu khác trong phim.
+
+## 🖼 Ảnh bìa khi đăng video lên Trang Facebook
+
+- Video do phần mềm dựng có sẵn ảnh bìa, khi đăng lên Trang Facebook (đăng ngay hoặc hẹn giờ) ảnh này được gửi kèm.
+- Muốn bìa khác: bấm **✎ Kịch bản → 🖼 Đổi ảnh bìa**, hoặc trong bài đăng thêm 1 ảnh jpg/png cạnh 1 video, ảnh đó thành bìa. Bài có cả kênh TikTok thì đừng thêm ảnh vào bài, dùng cách *Đổi ảnh bìa*.
+- Áp dụng cho kênh **Facebook Fanpage** (API chính thức). Facebook cho biết từ 2025 mọi video đăng lên đều được chia sẻ dưới dạng Reels.
+
+## 🎞 Đăng thẳng thành Reel lên Trang Facebook
+
+1. Vào **Kênh đăng bài**, bấm **Sửa** ở kênh Facebook Fanpage.
+2. Ô *Video dọc 9:16 dài 3 đến 90 giây* chọn **Đăng thẳng thành Reel**, rồi **Lưu**.
+3. Từ đó mọi video hợp khung (dọc 9:16, 3 đến 90 giây, từ 540x960) của kênh này đăng thành Reel: bài đăng ngay, bài hẹn giờ, bài tự động.
+
+- Video ngang, video dài hơn 90 giây hoặc ngắn hơn 3 giây vẫn đăng như video thường.
+- Mạng đứt giữa chừng thì phần mềm gửi tiếp từ chỗ dở. Ảnh bìa được gắn sau khi Facebook xử lý xong.
+- Facebook cho tối đa 30 Reel mỗi 24 giờ cho mỗi Trang. Token cần các quyền pages_show_list, pages_read_engagement, pages_manage_posts.
+
+## ✍ Viết bài thu hút từ video
+
+Trong khung **Tạo bài**, thêm video rồi bấm **✍ Viết từ video**. Phần mềm nghe lời trong video (video do phần mềm dựng thì lấy luôn kịch bản; video không lời thì AI xem hình, cần khoá Gemini), viết tiêu đề, thân bài, hashtag.
+
+- Bài viết bằng thứ tiếng đang chọn ở ô cạnh nút *Dịch sang*. Muốn thêm yêu cầu thì ghi vào ô *Nhờ AI* trước khi bấm.
+- Có 3 câu mở đầu để chọn, bấm câu nào thì đổi sang câu đó.
+- Video dài thì phần nghe lời lâu, đừng đóng khung Tạo bài.
 
 ## 🎛 Trình tạo video chuyên nghiệp
 
@@ -719,6 +769,23 @@ Hệ thống tự tải về (bản gốc lưu vào Thư viện với chữ [G�
 - Douyin và Bilibili chặn công cụ tải nên phần mềm mở một cửa sổ Chrome riêng (hồ sơ `data/profiles_web/…`)
   trong vài giây để lấy video. Nếu trang đòi đăng nhập / xác minh: Công cụ bổ trợ → **Hồ sơ Chrome Douyin/Bilibili → Mở**,
   làm xong đóng cửa sổ là lưu.
+
+**Lồng nhiều giọng (phim, phỏng vấn, hội thoại):** ở ô **Số giọng trong video** chọn *Nhiều giọng*. AI đọc lời thoại và nghe giọng gốc cao hay trầm để đoán ai nói câu nào, mỗi người một giọng (tối đa 6). Xong bấm **✎ Kịch bản**: phần *Người nói và giọng* để đổi tên, đổi giọng từng người; ô chọn dưới mốc giờ để đổi người nói của từng câu, rồi **Dựng lại**. AI có thể đoán sai vài câu, nên nghe lại trước khi đăng. Muốn các giọng khác nhau rõ hơn thì cài VieNeu ở Công cụ bổ trợ.
+
+**Lồng tiếng có nhấn nhá:** ở ô **Cách đọc** chọn *Có nhấn nhá*. AI đọc cả mạch thoại rồi chọn cảm xúc cho từng câu: vui, hào hứng, buồn, lo lắng, tức giận, ngạc nhiên, dịu dàng, thì thầm, nghiêm túc. Xong bấm **✎ Kịch bản**, đổi cảm xúc ở ô dưới mốc giờ, rồi **Dựng lại**.
+- Giọng Gemini hoặc OpenAI đổi cách đọc rõ nhất (cần khoá). Giọng Microsoft chỉ đổi nhanh chậm và cao trầm, giọng VieNeu chỉ đổi nhanh chậm.
+- Không có khoá AI thì phần mềm đoán theo dấu câu, ít khác biệt hơn.
+
+### 🍿 Tóm tắt / bình phim
+
+**Giọng đọc & Video → Tóm tắt / bình phim**. Đưa một tập phim, video dài hoặc buổi livestream vào, phần mềm nghe lời thoại, AI rút diễn biến chính, viết lời bình mới, đọc bằng giọng bạn chọn và ghép đúng cảnh.
+
+1. Tải video lên, chọn từ Thư viện hoặc dán link. Video gốc cần dài từ 1 phút.
+2. Chọn kiểu (kể lại, bình luận khen chê, tóm gọn), độ dài video ra (1 đến 10 phút), có kể đoạn kết hay không, giọng, khung hình.
+3. Xong bấm **✎ Kịch bản** để sửa lời từng cảnh hoặc đổi đoạn hình lấy từ giây nào tới giây nào, rồi **Dựng lại**.
+
+- Cần khoá AI để viết lời và *faster-whisper* để nghe lời. Phim 1 đến 2 tiếng thì riêng phần nghe lời có thể lâu, máy yếu càng lâu.
+- Chỉ dùng video bạn có quyền hoặc đã xin phép. Có lời bình riêng vẫn có thể bị chủ phim khiếu nại bản quyền.
 
 ### 🎥 Dựng từ video thô (học từ iCut)
 

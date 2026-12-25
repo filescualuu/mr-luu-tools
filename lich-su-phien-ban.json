@@ -1,6 +1,25 @@
 {
  "ban": [
   {
+   "version": "1.9.0",
+   "date": "2026-12-25",
+   "items": [
+    "Tóm tắt / bình phim (mới): đưa một tập phim, video dài hoặc livestream vào, AI rút diễn biến chính, viết lời bình mới, đọc và ghép đúng cảnh. Vào Làm video, bấm Tóm tắt / bình phim. Chỉ dùng video bạn có quyền.",
+    "Lồng tiếng nhiều giọng (mới): phim hay phỏng vấn nhiều người thì mỗi người một giọng, tối đa 6. Vào Làm video, Lồng tiếng video, ô Số giọng trong video chọn Nhiều giọng. AI đoán sai câu nào thì sửa trong Kịch bản rồi Dựng lại.",
+    "Lồng tiếng có nhấn nhá (mới): AI chọn cảm xúc cho từng câu như vui, buồn, lo lắng, tức giận, thì thầm; đổi được từng câu trong Kịch bản. Vào Làm video, Lồng tiếng video, ô Cách đọc chọn Có nhấn nhá. Rõ nhất với giọng Gemini, OpenAI; giọng Microsoft chỉ đổi nhanh chậm và cao trầm, VieNeu chỉ đổi nhanh chậm.",
+    "Làm luôn ảnh và video từ kịch bản skill (mới): viết xong ở Kho skill, bấm Video ảnh + giọng đọc, Video AI chuyển động hoặc Bộ ảnh. Ảnh và clip lấy từ iMuse, Google Flow hoặc khoá Gemini / OpenAI của bạn.",
+    "Ảnh bìa khi đăng video lên Fanpage (mới): ảnh bìa được gửi kèm, cả đăng ngay lẫn hẹn giờ. Đổi bìa: bấm Kịch bản, rồi Đổi ảnh bìa.",
+    "Podcast 2 người trò chuyện tự nhiên hơn: câu dài ngắn xen kẽ, có hỏi lại, có đáp ngắn.",
+    "Đăng thẳng thành Reel lên Fanpage (mới): video dọc 3 đến 90 giây, cả bài hẹn giờ và tự động. Vào Kênh đăng bài, Sửa kênh Fanpage, chọn Đăng thẳng thành Reel.",
+    "Viết bài thu hút từ video (mới): AI nghe nội dung video rồi viết tiêu đề, bài, hashtag, có 3 câu mở đầu để chọn, 10 thứ tiếng. Trong Tạo bài, bấm Viết từ video.",
+    "Sửa lỗi tiêu đề vẫn ra tiếng Việt khi video là tiếng Anh: Chuẩn bị đăng nay viết tiêu đề, mô tả, hashtag theo thứ tiếng của video.",
+    "Đăng video từ điện thoại (mới): mở Mr Lưu Tools trên điện thoại đã ghép, vào Chuẩn bị đăng, bấm Tải video về máy này, rồi đăng bằng ứng dụng TikTok, YouTube, Facebook.",
+    "Dịch tiêu đề, mô tả một lần cho cả TikTok, Shorts, Reels: sửa lỗi dịch từ điện thoại không lưu được, và lỗi AI trả sai dạng làm hỏng cả lượt dịch. Có lỗi thì dòng báo lỗi nằm lại trong khung.",
+    "Sửa lỗi hashtag dính liền thành một chuỗi dài.",
+    "Đóng logo ảnh của kênh bạn lên mọi video (mới): đặt một lần, chọn góc, độ lớn, độ đậm, có xem trước. Vào Làm video, Mặc định cho mọi video, Logo ảnh của kênh bạn."
+   ]
+  },
+  {
    "version": "1.8.0",
    "date": "2026-12-24",
    "items": [
