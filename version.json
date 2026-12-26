@@ -1,7 +1,7 @@
 {
- "version": "1.9.0",
- "date": "2026-12-25",
- "notes": "- Tóm tắt / bình phim (mới): đưa một tập phim, video dài hoặc livestream vào, AI rút diễn biến chính, viết lời bình mới, đọc và ghép đúng cảnh. Vào Làm video, bấm Tóm tắt / bình phim. Chỉ dùng video bạn có quyền.\n- Lồng tiếng nhiều giọng (mới): phim hay phỏng vấn nhiều người thì mỗi người một giọng, tối đa 6. Vào Làm video, Lồng tiếng video, ô Số giọng trong video chọn Nhiều giọng. AI đoán sai câu nào thì sửa trong Kịch bản rồi Dựng lại.\n- Lồng tiếng có nhấn nhá (mới): AI chọn cảm xúc cho từng câu như vui, buồn, lo lắng, tức giận, thì thầm; đổi được từng câu trong Kịch bản. Vào Làm video, Lồng tiếng video, ô Cách đọc chọn Có nhấn nhá. Rõ nhất với giọng Gemini, OpenAI; giọng Microsoft chỉ đổi nhanh chậm và cao trầm, VieNeu chỉ đổi nhanh chậm.\n- Làm luôn ảnh và video từ kịch bản skill (mới): viết xong ở Kho skill, bấm Video ảnh + giọng đọc, Video AI chuyển động hoặc Bộ ảnh. Ảnh và clip lấy từ iMuse, Google Flow hoặc khoá Gemini / OpenAI của bạn.\n- Ảnh bìa khi đăng video lên Fanpage (mới): ảnh bìa được gửi kèm, cả đăng ngay lẫn hẹn giờ. Đổi bìa: bấm Kịch bản, rồi Đổi ảnh bìa.\n- Podcast 2 người trò chuyện tự nhiên hơn: câu dài ngắn xen kẽ, có hỏi lại, có đáp ngắn.\n- Đăng thẳng thành Reel lên Fanpage (mới): video dọc 3 đến 90 giây, cả bài hẹn giờ và tự động. Vào Kênh đăng bài, Sửa kênh Fanpage, chọn Đăng thẳng thành Reel.\n- Viết bài thu hút từ video (mới): AI nghe nội dung video rồi viết tiêu đề, bài, hashtag, có 3 câu mở đầu để chọn, 10 thứ tiếng. Trong Tạo bài, bấm Viết từ video.\n- Sửa lỗi tiêu đề vẫn ra tiếng Việt khi video là tiếng Anh: Chuẩn bị đăng nay viết tiêu đề, mô tả, hashtag theo thứ tiếng của video.\n- Đăng video từ điện thoại (mới): mở Mr Lưu Tools trên điện thoại đã ghép, vào Chuẩn bị đăng, bấm Tải video về máy này, rồi đăng bằng ứng dụng TikTok, YouTube, Facebook.\n- Dịch tiêu đề, mô tả một lần cho cả TikTok, Shorts, Reels: sửa lỗi dịch từ điện thoại không lưu được, và lỗi AI trả sai dạng làm hỏng cả lượt dịch. Có lỗi thì dòng báo lỗi nằm lại trong khung.\n- Sửa lỗi hashtag dính liền thành một chuỗi dài.\n- Đóng logo ảnh của kênh bạn lên mọi video (mới): đặt một lần, chọn góc, độ lớn, độ đậm, có xem trước. Vào Làm video, Mặc định cho mọi video, Logo ảnh của kênh bạn.",
+ "version": "1.10.0",
+ "date": "2026-12-26",
+ "notes": "- Đưa thẳng vào bài đăng (mới): trong Chuẩn bị đăng, bấm → Đưa vào bài đăng, tiêu đề, mô tả, hashtag vào sẵn bài, bạn chọn kênh rồi hẹn giờ.\n- Đăng, hẹn giờ video lên Fanpage chắc hơn: sửa lỗi \"Không kết nối được tới graph-video.facebook.com\". Video từ 8 MB được gửi theo từng khúc, mạng đứt thì gửi tiếp khúc dở.\n- Token Facebook hết lượt gọi: phần mềm dời bài đúng số phút Facebook báo rồi tự đăng tiếp. Trước đây kênh bị cho nghỉ 24 giờ.\n- Sửa lỗi lồng tiếng đứng nhiều giờ: lồng sang tiếng Anh, Hàn, Nhật, Đức, Pháp khi AI hết lượt không còn bị đứng im.\n- Sửa lỗi chọn tiếng Anh mà ra tiếng Trung: bản dịch sai thứ tiếng bị loại và dịch lại. Lỡ chọn nhầm ô tiếng gốc thì phần mềm tự nghe lại để nhận đúng tiếng.\n- Dịch chắc hơn: một câu bị AI từ chối không còn làm hỏng cả nhóm câu. Có hiện số câu đã dịch.\n- Bài nháp và luồng tự động đúng thứ tiếng: tiêu đề, mô tả, hashtag theo tiếng của video, không còn lấy tiêu đề gốc tiếng Trung.\n- Sửa lỗi gắn nhầm link: dán link video để lồng tiếng thì bài nháp không còn ghi link video gốc thành \"Link mua\" và câu tiếp thị liên kết.\n- Sửa phụ đề chồng dòng: không còn lúc hiện hai dòng, dòng sau nằm trên dòng trước.\n- Sửa lỗi trang Khách hàng và vài trang khác báo lỗi trên máy chậm.\n- Dựng video bằng iMuse không còn đứng yên khi có video khác đang dựng.",
  "url": "https://github.com/filescualuu/mr-luu-tools/releases/latest/download/MrLuuTools-Setup.exe",
  "patch": {
   "base": "https://raw.githubusercontent.com/filescualuu/mr-luu-tools/main/update/f/",
@@ -23,8 +23,8 @@
     619520
    ],
    "ai.cp312-win_amd64.pyd": [
-    "8ba66d9e646a135b5bd22c882164f51b01843beb4c5afa78f99e1edde0a73cb9",
-    804864
+    "bfef4a73fa841152f350d190dc349748fff5fefc50479aa072b44977f57b6219",
+    819200
    ],
    "aiacc.cp312-win_amd64.pyd": [
     "cfeccbcc0f5f864a48017849933e53a597ba4a37ad15b38676a84c9279731879",
@@ -103,8 +103,8 @@
     537600
    ],
    "connectors.cp312-win_amd64.pyd": [
-    "bd472d6dae58751c296399a0fad510d7794956ba96bef6d954a3c316bc37999e",
-    776192
+    "ecd52c6714ed753c1e3689dc305130331d41c636a4ecb0fdd276ba66a8c6a407",
+    799744
    ],
    "crash.cp312-win_amd64.pyd": [
     "a3def3190ed126664e218418c254ba1b8a0c2f658e0b1bafa9d02101ce2d2757",
@@ -115,16 +115,16 @@
     676352
    ],
    "dangbai.cp312-win_amd64.pyd": [
-    "0359ab1984115f61212c3b3ab5681e2db9bc437316864c593b9fc2d2f6705265",
-    961536
+    "e547d2116088a7c9972f5d78851afe6edd5d552de5b5ebd835c06431bbf8df7a",
+    996352
    ],
    "db.cp312-win_amd64.pyd": [
     "3947e33af011c44330f61a2394c52afb27a164e05f6c66d398666893dfeb062c",
     542720
    ],
    "dub.cp312-win_amd64.pyd": [
-    "8982c218c5a733bb6be8d2452ab560bf515823246c5f069899c42462a86fbb73",
-    1171456
+    "1d3bf7e8f813025b800f76ab1b53b62bf97529eb93fa870e0f5d471be0159d36",
+    1197568
    ],
    "ed25519.cp312-win_amd64.pyd": [
     "533a58e477d9e42b38ffd8204a1bbf1852a66cdaef474613b94694e8f4e2174e",
@@ -143,8 +143,8 @@
     786432
    ],
    "flows.cp312-win_amd64.pyd": [
-    "c038984313e655d66387d81bef8874f1c04bd51aaeeef7ab9a902a9496a0f297",
-    1012736
+    "bbe31dce51b2abe05070e70bf208f67f8d409ea4a99e908842feb11902542001",
+    1039360
    ],
    "flowvid.cp312-win_amd64.pyd": [
     "ff6b0df6785d4566a3980d98224a6548ea76a1baae43d795d9e2cb4b822a442b",
@@ -163,12 +163,12 @@
     549376
    ],
    "hold.cp312-win_amd64.pyd": [
-    "90b5adc1603a066ea885bc079e560d320871b2a06124932161a90ae445752c82",
-    503808
+    "82b74212ed1369002eead368dce2a8df26c9c5866bb6e04b029af4db595759b6",
+    511488
    ],
    "HUONG-DAN.md": [
-    "528cc290d91e1cb5730c037d61ced0b232289718f69ca1f8359ed3eacfbab262",
-    114160
+    "99efb2ef426b7e22c59cb74085126444bf2c38333cb5adc59db59fdbf9ce4fc6",
+    115784
    ],
    "insights.cp312-win_amd64.pyd": [
     "936085a37c76865eaa0b58b0c1f731188a4872949a54581cc8dfa37cf4174e0b",
@@ -183,8 +183,8 @@
     567296
    ],
    "licbot.cp312-win_amd64.pyd": [
-    "5ad9529536492857a5826741d1f6ca2630be076ddf69ba1df8f94d0b875b4122",
-    617984
+    "d2a752886366e1c13b308bb4d6584226f7f0da216bd8e1b44c7bfe7b8e70fd93",
+    653312
    ],
    "license.cp312-win_amd64.pyd": [
     "5b4314e81514f45caf028cd15441fe98b9c55711860bb896e2a3745c9620827d",
@@ -263,16 +263,16 @@
     634368
    ],
    "prep.cp312-win_amd64.pyd": [
-    "d2f96079ba1bbd14a0d351fc448c079882a4e3ba489324125367e9699fdacb5e",
-    560640
+    "192c5e7f14a3743586a120ca9a3d187d701a4f5933f5cf851c45b283eec25689",
+    570880
    ],
    "qr.cp312-win_amd64.pyd": [
     "75737d89fb18e10972c274d6f7a4ff9ba5cb673dcf7eac5c05de511a4826b21b",
     684544
    ],
    "render.cp312-win_amd64.pyd": [
-    "576661bfb77bec6b2b52fdf3af1dfb8a57e664c6e29ce8929539d12240973b88",
-    608768
+    "adbe46d1cfd7feb8fe87a99ef9cc25923fe27981dab92aa056c654b55f816d65",
+    616448
    ],
    "replies.cp312-win_amd64.pyd": [
     "ed2d76bf3e5a7139820b257243079de46673e3b15e2ef0bf35d4924a46cef1ec",
@@ -291,8 +291,8 @@
     516096
    ],
    "server.cp312-win_amd64.pyd": [
-    "191dc1a2caa8a257fa42e761427982fca71be58d72614b6e7edf71b48f5af2a8",
-    1583104
+    "3ea49a1245c738e913c4204e24def82ba60641b39607a0eb2f62778c525367e7",
+    1595392
    ],
    "skills/01-hook-3-giay.mlt": [
     "37ec84b7de85fa6b1b92e688616b97c848dcfca8755f31c19d5dff1236872376",
@@ -355,8 +355,8 @@
     7349
    ],
    "static/app.js": [
-    "48df39a07c523e8e4279c276b4bf69d4a2a76b383b9f8d8b66e50e7361c2f013",
-    289355
+    "7f8c8607e3e435ff56a3f22cd7c9b62aab00aa8b25a58ef134530519e119444a",
+    289626
    ],
    "static/author/avatar.jpg": [
     "bb98ade2b8e5f51ff531690c6cb2f8fdc2dd183723c047931cd26de34f195dd6",
@@ -411,8 +411,8 @@
     9860
    ],
    "static/prep.js": [
-    "8e8ec71c369b2ab19372ebe377945a77669ec88a059dac0f38be0180571dcb2f",
-    6072
+    "75706f75ad6331e932a7eb7945c1c93f49a97bd74e4a9660ceb18eb59d550e69",
+    7253
    ],
    "static/selflearn.js": [
     "5318e8d8626071b067dc596a4c1de35d35ca214210f4ad20bccd34ef72def184",
@@ -531,7 +531,7 @@
     633856
    ],
    "updates.cp312-win_amd64.pyd": [
-    "03ab7ff6e84956826d8cad325e7b91b276202c2a2930caaf030f1ff65399eda8",
+    "9278271b8a999df508e78d79ddcfa550365e5b1219517c5934ccb41e8d8e6acc",
     655872
    ],
    "vai.cp312-win_amd64.pyd": [
@@ -539,16 +539,16 @@
     539648
    ],
    "version.txt": [
-    "7717cbf90c63a3b096008763a02066239916fa9916f98254d1aa3b2470830fcd",
-    5
+    "e91dee3b412922e56d788d757cd30eaaae92b0846323abdb99eeb58b9cfe30c1",
+    6
    ],
    "videos.cp312-win_amd64.pyd": [
-    "255af4245e2921b5122ac291f05a12c1fbb074d998a26fe6442236d0cdd7aac7",
-    1145344
+    "78d17951c7f31d815db4a86d55ca090e818eab39f6144d94636710b33f9ad019",
+    1161728
    ],
    "vidgen.cp312-win_amd64.pyd": [
-    "db11a3a6dcdb67a9123c9b63c3dc3a264f8d3f0801c49250e22c47f1d004b386",
-    496640
+    "078e1d6346d99a8969e805970e2ec61ecb193ac8b360c8489a0e4557cb84df7d",
+    497664
    ],
    "viral.cp312-win_amd64.pyd": [
     "5fc87be29325e04b9f39c8ff35c3ef1f17085bd8329299517c655a820e151e99",
@@ -590,6 +590,6 @@
    "numpy",
    "anthropic"
   ],
-  "sig": "tZfvdVWIu7EldkHC0TQc6j0FHTGD1KsBUuv11Jmt0Xi0C2/1qWLxXTBdYAsEZZrDzJN/Fo25ZH4PBZb75EBgAA=="
+  "sig": "5GJKLrdMVJF+rbk6Yxm7ukQwiTSlCIgE6fab709tzcYYOe6kGXhjS93eI2ypQc2aOE1tCMXV2MB/qThLDjHwAw=="
  }
 }

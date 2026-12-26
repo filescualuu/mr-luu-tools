@@ -1,6 +1,23 @@
 {
  "ban": [
   {
+   "version": "1.10.0",
+   "date": "2026-12-26",
+   "items": [
+    "Đưa thẳng vào bài đăng (mới): trong Chuẩn bị đăng, bấm → Đưa vào bài đăng, tiêu đề, mô tả, hashtag vào sẵn bài, bạn chọn kênh rồi hẹn giờ.",
+    "Đăng, hẹn giờ video lên Fanpage chắc hơn: sửa lỗi \"Không kết nối được tới graph-video.facebook.com\". Video từ 8 MB được gửi theo từng khúc, mạng đứt thì gửi tiếp khúc dở.",
+    "Token Facebook hết lượt gọi: phần mềm dời bài đúng số phút Facebook báo rồi tự đăng tiếp. Trước đây kênh bị cho nghỉ 24 giờ.",
+    "Sửa lỗi lồng tiếng đứng nhiều giờ: lồng sang tiếng Anh, Hàn, Nhật, Đức, Pháp khi AI hết lượt không còn bị đứng im.",
+    "Sửa lỗi chọn tiếng Anh mà ra tiếng Trung: bản dịch sai thứ tiếng bị loại và dịch lại. Lỡ chọn nhầm ô tiếng gốc thì phần mềm tự nghe lại để nhận đúng tiếng.",
+    "Dịch chắc hơn: một câu bị AI từ chối không còn làm hỏng cả nhóm câu. Có hiện số câu đã dịch.",
+    "Bài nháp và luồng tự động đúng thứ tiếng: tiêu đề, mô tả, hashtag theo tiếng của video, không còn lấy tiêu đề gốc tiếng Trung.",
+    "Sửa lỗi gắn nhầm link: dán link video để lồng tiếng thì bài nháp không còn ghi link video gốc thành \"Link mua\" và câu tiếp thị liên kết.",
+    "Sửa phụ đề chồng dòng: không còn lúc hiện hai dòng, dòng sau nằm trên dòng trước.",
+    "Sửa lỗi trang Khách hàng và vài trang khác báo lỗi trên máy chậm.",
+    "Dựng video bằng iMuse không còn đứng yên khi có video khác đang dựng."
+   ]
+  },
+  {
    "version": "1.9.0",
    "date": "2026-12-25",
    "items": [
