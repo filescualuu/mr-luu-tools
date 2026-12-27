@@ -1,6 +1,20 @@
 {
  "ban": [
   {
+   "version": "1.11.0",
+   "date": "2026-12-27",
+   "items": [
+    "AI hết lượt thì tự tìm cái khác: Gemini báo lỗi 429 ở một model thì phần mềm dùng model còn lại của cùng khoá, rồi tới AI khác bạn đã nối, rồi tới Ollama trên máy.",
+    "Tự bật Ollama: Ollama đã cài mà đang tắt thì phần mềm tự bật. Máy có model nào thì dùng model đó, không bắt đúng một tên.",
+    "Báo rõ vì sao dự phòng chưa chạy: chưa cài Ollama, chưa có model, hay chưa bật lên được, kèm chỗ cần bấm.",
+    "Chọn độ dài mô tả (mới): ngắn, vừa, dài. Ở Tạo bài, ô cạnh nút Viết từ video; ở Chuẩn bị đăng, ô cạnh nút Viết lại. Lồng tiếng và luồng tự động cũng theo lựa chọn này.",
+    "AI viết tiêu đề, mô tả, hashtag (mới): thêm video vào bài chưa có chữ là hiện nút ngay dưới video, viết xong chọn kênh rồi hẹn giờ.",
+    "Video không có lời mà Gemini hết lượt: ghi một câu video nói về gì vào ô Nhờ AI, AI khác vẫn viết được bài.",
+    "Tắt máy bài hẹn vẫn đăng (Fanpage): đặt giờ đăng trong Tạo bài là hiện nút Bật Facebook giữ lịch, kèm ghi chú kênh nào vẫn cần máy bật.",
+    "Dịch lồng tiếng cũng tự bật Ollama khi các AI khác hết lượt."
+   ]
+  },
+  {
    "version": "1.10.0",
    "date": "2026-12-26",
    "items": [
