@@ -1,6 +1,17 @@
 {
  "ban": [
   {
+   "version": "1.12.0",
+   "date": "2026-12-29",
+   "items": [
+    "Giọng đọc hết lượt thì tự đổi giọng: trước đây giọng Gemini báo lỗi 429 là video dừng hẳn. Giờ phần mềm đọc lại cả bài bằng giọng khác cùng nam hoặc nữ, đúng thứ tiếng, rồi làm tiếp tới xong. Có ở lồng tiếng, tóm tắt phim, video từ kịch bản, Video AI và podcast.",
+    "Hết lượt trong phút thì chờ rồi đọc tiếp: phần mềm chờ đúng số giây Google báo, giữ nguyên giọng bạn chọn.",
+    "Ghi rõ đã đổi giọng nào: xem ở Hàng đợi của video. Muốn lấy lại giọng cũ thì khi có lượt, mở Kịch bản rồi bấm Dựng lại.",
+    "Báo lỗi dễ hiểu hơn: hết giọng để thay thì nói vì sao và chỗ cần bấm. Khoá Gemini mới tạo trong cùng một dự án Google vẫn dùng chung lượt đã hết.",
+    "Podcast hai người: khi phải đổi giọng, hai người vẫn là hai giọng khác nhau."
+   ]
+  },
+  {
    "version": "1.11.0",
    "date": "2026-12-27",
    "items": [

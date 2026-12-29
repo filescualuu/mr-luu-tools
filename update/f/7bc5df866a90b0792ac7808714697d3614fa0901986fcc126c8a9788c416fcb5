@@ -37,6 +37,12 @@ Dữ liệu nằm trên máy bạn. Phần mềm miễn phí, cần khoá kích 
 5. **Tạo chủ đề:** *Dự án & bộ não AI → + Dự án*. Điền sản phẩm, khách mục tiêu, gắn kênh. Dán tài liệu, nối thư mục hoặc kho Obsidian để AI viết đúng giọng.
 6. **Ra bài đầu tiên:** trang *Hôm nay* có mục **Bắt đầu trong 10 phút**: chọn mục tiêu, chọn AI, nối một kênh, tạo một nhân vật, ra video đầu tiên. Bước nào xong tự đánh dấu ✓.
 
+## Mới trong bản 1.12.0
+
+- **Giọng đọc hết lượt thì tự đổi giọng:** giọng Gemini, OpenAI hết lượt hoặc giọng Microsoft bị chặn thì phần mềm đọc lại cả bài bằng giọng khác cùng nam hoặc nữ, đúng thứ tiếng, video vẫn làm xong. *Hàng đợi* ghi rõ đã đổi sang giọng nào.
+- **Gemini chỉ hết lượt trong phút** thì phần mềm chờ đúng số giây Google báo rồi đọc tiếp, giữ nguyên giọng.
+- **Báo rõ khi hết giọng để thay:** nói vì sao và chỗ cần bấm. Khoá Gemini mới tạo trong cùng một dự án Google vẫn dùng chung lượt đã hết.
+
 ## Mới trong bản 1.11.0
 
 - **AI hết lượt thì tự tìm cái khác:** Gemini hết lượt ở một model thì dùng model còn lại của cùng khoá, rồi tới AI khác, rồi tới Ollama trên máy. Ollama đang tắt thì phần mềm tự bật, máy có model nào dùng model đó.
@@ -796,6 +802,7 @@ Hệ thống tự tải về (bản gốc lưu vào Thư viện với chữ [G�
 **Lồng tiếng có nhấn nhá:** ở ô **Cách đọc** chọn *Có nhấn nhá*. AI đọc cả mạch thoại rồi chọn cảm xúc cho từng câu: vui, hào hứng, buồn, lo lắng, tức giận, ngạc nhiên, dịu dàng, thì thầm, nghiêm túc. Xong bấm **✎ Kịch bản**, đổi cảm xúc ở ô dưới mốc giờ, rồi **Dựng lại**.
 - Giọng Gemini hoặc OpenAI đổi cách đọc rõ nhất (cần khoá). Giọng Microsoft chỉ đổi nhanh chậm và cao trầm, giọng VieNeu chỉ đổi nhanh chậm.
 - Không có khoá AI thì phần mềm đoán theo dấu câu, ít khác biệt hơn.
+- Giọng đang dùng hết lượt giữa chừng thì cả bài được đọc lại bằng giọng khác: VieNeu nếu đã cài (chỉ tiếng Việt), rồi Microsoft, Gemini, OpenAI. Muốn lấy lại giọng cũ: khi có lượt, mở **✎ Kịch bản** rồi bấm **Dựng lại**.
 
 ### 🍿 Tóm tắt / bình phim
 
