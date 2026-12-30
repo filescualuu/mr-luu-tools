@@ -1,6 +1,17 @@
 {
  "ban": [
   {
+   "version": "1.13.0",
+   "date": "2026-12-30",
+   "items": [
+    "Làm ảnh bìa YouTube ngay trong phần mềm: vào Làm video, bấm Làm ảnh bìa YouTube. Chọn một khung hình trong video hoặc ảnh riêng, gõ chữ, chọn kiểu, tải về hoặc gắn vào video. Có khổ ngang, dọc, vuông.",
+    "Có sẵn tệp mp3 hai người nói thì làm thành podcast: Làm video, Podcast 2 người, bấm Tôi có sẵn tệp ghi âm hai người nói. Giữ nguyên tiếng, tự chia ai nói câu nào, làm phụ đề, đổi hình theo người đang nói.",
+    "Podcast có nhân vật cử động: tải lên cho mỗi người một video ngắn đang nói, ai nói thì video người đó chạy. Miệng không khớp từng chữ.",
+    "Chỉ chèn phụ đề, không lồng tiếng: Làm video, Lồng tiếng video, ô Cách làm chọn Chỉ chèn phụ đề, giữ nguyên tiếng gốc.",
+    "Tự gõ chữ muốn chèn lên video: mỗi dòng ghi giờ rồi tới chữ, hoặc dán tệp .srt. Chọn được chữ nằm dưới, giữa hay trên."
+   ]
+  },
+  {
    "version": "1.12.0",
    "date": "2026-12-29",
    "items": [

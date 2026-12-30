@@ -37,6 +37,15 @@ Dữ liệu nằm trên máy bạn. Phần mềm miễn phí, cần khoá kích 
 5. **Tạo chủ đề:** *Dự án & bộ não AI → + Dự án*. Điền sản phẩm, khách mục tiêu, gắn kênh. Dán tài liệu, nối thư mục hoặc kho Obsidian để AI viết đúng giọng.
 6. **Ra bài đầu tiên:** trang *Hôm nay* có mục **Bắt đầu trong 10 phút**: chọn mục tiêu, chọn AI, nối một kênh, tạo một nhân vật, ra video đầu tiên. Bước nào xong tự đánh dấu ✓.
 
+## Mới trong bản 1.13.0
+
+- **Có sẵn tệp mp3 hai người nói thì làm thành video podcast luôn.** Vào *Làm video → Podcast 2 người*, bấm **🎙 Tôi có sẵn tệp ghi âm hai người nói**, tải tệp lên, chọn nhân vật A và B nếu muốn hiện ảnh. Phần mềm giữ nguyên tiếng, tự chia ai nói câu nào theo giọng, làm phụ đề và đổi ảnh theo người đang nói. Chia nhầm thì sửa ở **✎ Kịch bản**.
+- **Chỉ chèn phụ đề, không lồng tiếng.** Vào *Làm video → Lồng tiếng video*, ô **Cách làm** chọn *Chỉ chèn phụ đề, giữ nguyên tiếng gốc*. Phần mềm nghe lời trong video, dịch nếu cần, rồi gắn chữ. Tiếng gốc giữ nguyên.
+- **Tự gõ chữ muốn chèn lên video:** cũng ở chế độ đó, điền ô **Chữ của bạn**, mỗi dòng ghi giờ rồi tới chữ (ví dụ `0:05 Giảm 20%`), hoặc dán nội dung tệp .srt. Chọn được chữ nằm dưới, giữa hay trên.
+- **Làm ảnh bìa YouTube ngay trong phần mềm.** Vào *Làm video*, bấm **🖼 Làm ảnh bìa YouTube** (hoặc nút **🖼 Ảnh bìa** ở từng video đã xong). Phần mềm lấy sẵn 8 khung hình trong video, bạn chọn một khung hoặc tải ảnh riêng, gõ chữ, chọn kiểu, rồi tải về hoặc gắn vào video.
+- **Podcast có nhân vật cử động.** Ở *Podcast 2 người*, bấm **🎞 Video người A đang nói** và **người B**, tải lên mỗi người một video ngắn. Ai nói thì video người đó chạy. Miệng và tay cử động nhưng không khớp từng chữ.
+- **Lồng tiếng nhiều giọng:** AI trả kết quả chia vai bị hỏng thì phần mềm tự hỏi lại một lần.
+
 ## Mới trong bản 1.12.0
 
 - **Giọng đọc hết lượt thì tự đổi giọng:** giọng Gemini, OpenAI hết lượt hoặc giọng Microsoft bị chặn thì phần mềm đọc lại cả bài bằng giọng khác cùng nam hoặc nữ, đúng thứ tiếng, video vẫn làm xong. *Hàng đợi* ghi rõ đã đổi sang giọng nào.
@@ -419,6 +428,7 @@ Menu **3 · Sản xuất nội dung → Phim viết bằng code**. AI tự viế
 ## 🖼 Ảnh bìa khi đăng video lên Trang Facebook
 
 - Video do phần mềm dựng có sẵn ảnh bìa, khi đăng lên Trang Facebook (đăng ngay hoặc hẹn giờ) ảnh này được gửi kèm.
+- **Làm ảnh bìa có chữ:** bấm **🖼 Ảnh bìa** ở video đã xong, hoặc **🖼 Làm ảnh bìa YouTube** trên đầu Hàng đợi để dùng video, ảnh ở ngoài. Chọn hình nền, gõ 2 đến 6 chữ (xuống dòng thì dòng cuối được đổi màu), chọn khổ, vị trí và kiểu chữ. **✦ AI gợi ý chữ** và **🎨 AI vẽ nền** cần có AI đã nối ở phần Trí tuệ nhân tạo. **Gắn vào video này** thì bìa đi kèm khi đăng Trang Facebook và kênh YouTube nối bằng API (YouTube chỉ nhận bìa riêng khi kênh đã xác minh số điện thoại). Đăng cách khác thì bấm **⬇ Tải ảnh bìa** rồi vào YouTube Studio, mục *Ảnh thu nhỏ*.
 - Muốn bìa khác: bấm **✎ Kịch bản → 🖼 Đổi ảnh bìa**, hoặc trong bài đăng thêm 1 ảnh jpg/png cạnh 1 video, ảnh đó thành bìa. Bài có cả kênh TikTok thì đừng thêm ảnh vào bài, dùng cách *Đổi ảnh bìa*.
 - Áp dụng cho kênh **Facebook Fanpage** (API chính thức). Facebook cho biết từ 2025 mọi video đăng lên đều được chia sẻ dưới dạng Reels.
 
@@ -690,6 +700,9 @@ Sáu loại việc:
 - **Video kể chuyện / chia sẻ**: mỗi dòng ý tưởng là một video. Chọn kiểu (kể chuyện, mẹo, vlog, tin tức), độ dài, nhân vật dẫn.
 - **Video bán hàng**: mỗi dòng một sản phẩm (tên, mô tả, công dụng thật), có thể ghi giá và chọn ảnh sản phẩm. Cảnh cuối là lời mời mua.
 - **Podcast 2 người**: chọn người A và người B (nhân vật). Mỗi người đọc bằng giọng riêng. Ra tệp mp3 và video có sóng âm, phụ đề, ảnh người đang nói.
+- **Nhân vật podcast cử động:** tải lên cho mỗi người một video 5 đến 15 giây có miệng và tay đang cử động (làm ở *Video AI nhân vật*, Google Flow hoặc tự quay). Phần mềm lặp video đó mỗi khi người ấy nói và bỏ tiếng trong video. Miệng không khớp từng chữ. Chỉ có video cho một người thì người kia vẫn hiện ảnh.
+  - **Có sẵn tệp ghi âm hai người nói (mp3, wav, m4a):** bấm **🎙 Tôi có sẵn tệp ghi âm hai người nói** rồi tải lên, mỗi tệp một tập, không cần ghi chủ đề. Tiếng giữ nguyên, phần mềm nghe rồi chia ai nói câu nào, làm phụ đề và hiện ảnh người đang nói. Chọn nhân vật cho người A và B thì hiện ảnh, tên của họ.
+  - Chia nhầm người hoặc nghe nhầm chữ: bấm **✎ Kịch bản**, đổi người, sửa chữ, sửa tên rồi **Dựng lại**. Hai người cùng giới, giọng giống nhau thì dễ nhầm hơn. Ảnh đứng yên, không nhép miệng. Cần cài *faster-whisper* ở *Công cụ bổ trợ*.
 - **Đọc thành tiếng**: dán bài, ra tệp mp3.
 - **Lồng tiếng video**: xem mục riêng bên dưới.
 - **Huấn luyện giọng**: xem mục riêng bên dưới.
@@ -765,6 +778,7 @@ TikTok không cho xem bảng bán chạy khi chưa đăng nhập, nên phần m�
 
 1. Vào **Giọng đọc & Video → Lồng tiếng video**, tải một hoặc nhiều video lên (hoặc chọn từ Thư viện).
 2. Chọn:
+   - **Cách làm**: *Lồng tiếng và phụ đề*, hoặc *Chỉ chèn phụ đề, giữ nguyên tiếng gốc* (xem mục nhỏ ngay dưới danh sách này).
    - **Ngôn ngữ gốc** (để Tự nhận biết cũng được).
    - **Lồng sang**: tiếng Việt, Anh, Hàn, Nhật, Đức, Pháp (tích nhiều ô thì mỗi thứ tiếng ra một video, lời gốc chỉ phải nghe một lần), hoặc **Giữ nguyên lời, chỉ đổi giọng** (video tiếng Việt muốn đổi sang giọng khác / giọng của anh).
    - **Giọng**: theo nhân vật, giọng VieNeu theo miền, hoặc giọng anh đã huấn luyện.
@@ -780,6 +794,7 @@ TikTok không cho xem bảng bán chạy khi chưa đăng nhập, nên phần m�
    - đọc từng câu, câu dài thì tăng tốc; vẫn dài thì AI rút gọn câu một lần rồi đọc lại;
    - trộn tiếng nền, làm mờ chữ gốc, gắn phụ đề, xuất mp4 → Thư viện + bài nháp.
 4. Bấm **✎ Kịch bản** để xem lời gốc và lời lồng tiếng từng câu, sửa câu chưa hay rồi **Dựng lại** (không phải nghe lại, câu không đổi không phải đọc lại).
+   **Chỉ chèn phụ đề:** không đọc giọng máy, tiếng gốc giữ nguyên. Ô *Phụ đề bằng* chọn thứ tiếng muốn dịch sang, hoặc *Đúng thứ tiếng trong video, không dịch* (không cần khoá AI). Muốn chèn chữ của mình thì điền ô **Chữ của bạn**: mỗi dòng là giờ hiện rồi tới chữ, như `0:05 Giảm 20%` (hiện tới dòng sau) hoặc `0:05-0:09 Giảm 20%`; dán nội dung tệp .srt cũng được; không ghi giờ thì chia đều. Ô này không cần nhận dạng lời nói, dùng cho một video mỗi lần. Video có sẵn chữ cứng thì ô *Che chữ gốc* làm mờ dải chữ đó, không xoá sạch được.
 5. **Câu chưa dịch được:** AI hết lượt giữa chừng thì phần đã dịch vẫn giữ. Việc báo lỗi thì bấm **Làm tiếp**; việc đã xong mà còn câu thiếu thì bấm **✦ Dịch nốt rồi dựng lại**. Video làm từ bản cũ còn câu trống: mở **✎ Kịch bản**, bấm **✦ Dịch nốt câu trống rồi dựng lại**. Câu bạn đã sửa giữ nguyên.
 
 - Dịch cần khoá AI (Gemini / Claude / OpenAI…). Chế độ "Giữ nguyên lời" không cần khoá.

@@ -1,7 +1,7 @@
 {
- "version": "1.12.0",
- "date": "2026-12-29",
- "notes": "- Giọng đọc hết lượt thì tự đổi giọng: trước đây giọng Gemini báo lỗi 429 là video dừng hẳn. Giờ phần mềm đọc lại cả bài bằng giọng khác cùng nam hoặc nữ, đúng thứ tiếng, rồi làm tiếp tới xong. Có ở lồng tiếng, tóm tắt phim, video từ kịch bản, Video AI và podcast.\n- Hết lượt trong phút thì chờ rồi đọc tiếp: phần mềm chờ đúng số giây Google báo, giữ nguyên giọng bạn chọn.\n- Ghi rõ đã đổi giọng nào: xem ở Hàng đợi của video. Muốn lấy lại giọng cũ thì khi có lượt, mở Kịch bản rồi bấm Dựng lại.\n- Báo lỗi dễ hiểu hơn: hết giọng để thay thì nói vì sao và chỗ cần bấm. Khoá Gemini mới tạo trong cùng một dự án Google vẫn dùng chung lượt đã hết.\n- Podcast hai người: khi phải đổi giọng, hai người vẫn là hai giọng khác nhau.",
+ "version": "1.13.0",
+ "date": "2026-12-30",
+ "notes": "- Làm ảnh bìa YouTube ngay trong phần mềm: vào Làm video, bấm Làm ảnh bìa YouTube. Chọn một khung hình trong video hoặc ảnh riêng, gõ chữ, chọn kiểu, tải về hoặc gắn vào video. Có khổ ngang, dọc, vuông.\n- Có sẵn tệp mp3 hai người nói thì làm thành podcast: Làm video, Podcast 2 người, bấm Tôi có sẵn tệp ghi âm hai người nói. Giữ nguyên tiếng, tự chia ai nói câu nào, làm phụ đề, đổi hình theo người đang nói.\n- Podcast có nhân vật cử động: tải lên cho mỗi người một video ngắn đang nói, ai nói thì video người đó chạy. Miệng không khớp từng chữ.\n- Chỉ chèn phụ đề, không lồng tiếng: Làm video, Lồng tiếng video, ô Cách làm chọn Chỉ chèn phụ đề, giữ nguyên tiếng gốc.\n- Tự gõ chữ muốn chèn lên video: mỗi dòng ghi giờ rồi tới chữ, hoặc dán tệp .srt. Chọn được chữ nằm dưới, giữa hay trên.",
  "url": "https://github.com/filescualuu/mr-luu-tools/releases/latest/download/MrLuuTools-Setup.exe",
  "patch": {
   "base": "https://raw.githubusercontent.com/filescualuu/mr-luu-tools/main/update/f/",
@@ -103,8 +103,8 @@
     537600
    ],
    "connectors.cp312-win_amd64.pyd": [
-    "ecd52c6714ed753c1e3689dc305130331d41c636a4ecb0fdd276ba66a8c6a407",
-    799744
+    "7f41234ece46cc80e040753082aa663020bc5f6d30e99d3923e4abe9243de6da",
+    800256
    ],
    "crash.cp312-win_amd64.pyd": [
     "a3def3190ed126664e218418c254ba1b8a0c2f658e0b1bafa9d02101ce2d2757",
@@ -123,8 +123,8 @@
     542720
    ],
    "dub.cp312-win_amd64.pyd": [
-    "03708d66a15e29436b40a34f6498f35786b8df21a3ae21a45c50136ff6cfefc8",
-    1210880
+    "262289eba1d1e72d1b98bbfb524bf0750d5b090654af9f7f0ec3bfd6195b9f06",
+    1270784
    ],
    "ed25519.cp312-win_amd64.pyd": [
     "533a58e477d9e42b38ffd8204a1bbf1852a66cdaef474613b94694e8f4e2174e",
@@ -167,8 +167,8 @@
     511488
    ],
    "HUONG-DAN.md": [
-    "7bc5df866a90b0792ac7808714697d3614fa0901986fcc126c8a9788c416fcb5",
-    118459
+    "6b8223aab0b96b88a4273fa01937733d97c1e90f57851b2f8faa92bfaf4374d0",
+    122965
    ],
    "insights.cp312-win_amd64.pyd": [
     "936085a37c76865eaa0b58b0c1f731188a4872949a54581cc8dfa37cf4174e0b",
@@ -271,8 +271,8 @@
     684544
    ],
    "render.cp312-win_amd64.pyd": [
-    "adbe46d1cfd7feb8fe87a99ef9cc25923fe27981dab92aa056c654b55f816d65",
-    616448
+    "fe670de77b7da4772ed1e51a30f7b38d4f0c2c1d3da8e512228a2b99e046fc0b",
+    628224
    ],
    "replies.cp312-win_amd64.pyd": [
     "ed2d76bf3e5a7139820b257243079de46673e3b15e2ef0bf35d4924a46cef1ec",
@@ -291,8 +291,8 @@
     516096
    ],
    "server.cp312-win_amd64.pyd": [
-    "b158f30343e98206b550c149eb0fb8bf4073bee5aa75b55540be01d042565051",
-    1595904
+    "2565970513d0f730711f1df2ab2a4ecba7fb97b17a9617cc44bc7ff6b4a14753",
+    1609728
    ],
    "skills/01-hook-3-giay.mlt": [
     "37ec84b7de85fa6b1b92e688616b97c848dcfca8755f31c19d5dff1236872376",
@@ -355,8 +355,8 @@
     7349
    ],
    "static/app.js": [
-    "82794408e8b7a244645dc2cd70110197f960140d8f2b0e0ffa1f67f7b6f78b30",
-    292179
+    "4926718907a56c96b677e951ee3333d8f8031a94f9636156db753f0299dc0227",
+    298110
    ],
    "static/author/avatar.jpg": [
     "bb98ade2b8e5f51ff531690c6cb2f8fdc2dd183723c047931cd26de34f195dd6",
@@ -387,8 +387,8 @@
     20783
    ],
    "static/index.html": [
-    "b7b0f52d83cdc3e7d372ce27fd5e424952dcdb795bcdb6058a1f97f89ad5f7d7",
-    7389
+    "871cb7273ef91cf2f1033fef6185c1a148a9caa6cce2f9173f90050d2c73e531",
+    7423
    ],
    "static/logo-full.svg": [
     "fab53f630090af52ea6411a6230d51d11e09732eefb6752323cc565575095fa2",
@@ -446,6 +446,10 @@
     "821324c50a222ddaace1e1521e95a815b1c7691b7ba6f2c94ca7c1d4267ad8c0",
     8376
    ],
+   "static/thumb.js": [
+    "2f1ee761edd65c2cdda5cfc2a25e662292562bb7f47ee07864fa5c0c7c95139f",
+    6902
+   ],
    "static/today.js": [
     "7bc4a738acaf1372d46ea88781e081596bfbb94c35361722f06acf63f8dd3143",
     7536
@@ -467,8 +471,8 @@
     3340
    ],
    "studio.cp312-win_amd64.pyd": [
-    "90f97d9b89091ab8a1d9145b5fa806912d95cde5b8000272939e9ef26458073b",
-    765440
+    "cfbf1eb414aebbd0c6732a47e683e757c491f24510659774a9d0cf26fc573cd9",
+    765952
    ],
    "sysmon.cp312-win_amd64.pyd": [
     "7139162590d977e10fbd3736660cc2029521fc9584c97992ce9dbfedfedcef9c",
@@ -485,6 +489,10 @@
    "tgbot.cp312-win_amd64.pyd": [
     "8488c1ac09442bf4528192a8312400a65b73116a731f9dce73e668dd5400d8a4",
     545280
+   ],
+   "thumb.cp312-win_amd64.pyd": [
+    "8d6bf8ca28b47dadf752ac5a895ac887f97c8c071bf222b6b5f713d8998ef37e",
+    612352
    ],
    "today.cp312-win_amd64.pyd": [
     "6ff3a39f266967e1df327e698a9eeb31790efd42eedd0f25a660e6e64c8e679c",
@@ -531,20 +539,20 @@
     633856
    ],
    "updates.cp312-win_amd64.pyd": [
-    "722d18dd7ec9ca1111214f897f2caf0ce8d67e4b8e32fc269eff32be932b604c",
+    "36d23e9a2d98c61c571fc76535ae7d8e500841e1ad33982ecba0ddb7f74c3f64",
     655872
    ],
    "vai.cp312-win_amd64.pyd": [
-    "11b5c18f6fea7dbc81b34ac661638f86620464283a5c5c510433bd6c5a66fcc3",
-    538112
+    "683cb76f0fe97e2a91c1aa1de02ac8e4b7f5957eda5448d96db1203d97671db4",
+    653312
    ],
    "version.txt": [
-    "331ce1e5c33189e88a2ba5ae9a0e344128968c1b5c643e5b36413fb01659835d",
+    "748cf981ce4f8f03addffe29827f802b5af2cc027dc51957f971c1b23b8b4cbf",
     6
    ],
    "videos.cp312-win_amd64.pyd": [
-    "20022e2a8c9135d3098168369491d9682d6eec7caf8acda78c2ec7c3fa60f7ec",
-    1175552
+    "0bcdd7a82747bd3a34c3d80142389a53805598fdbeb9b5d3c5323cb264271a54",
+    1310208
    ],
    "vidgen.cp312-win_amd64.pyd": [
     "078e1d6346d99a8969e805970e2ec61ecb193ac8b360c8489a0e4557cb84df7d",
@@ -575,8 +583,8 @@
     563712
    ],
    "ytapi.cp312-win_amd64.pyd": [
-    "54739fb5f7406894552f61c7b3a689bf15a630bab52e7ca53d951568bd2fadb5",
-    547328
+    "5c4e00f930a546e5ec170e15428afe706d0f58ff52d75276f72715bdfcb5b45d",
+    549376
    ]
   },
   "pip": [
@@ -590,6 +598,6 @@
    "numpy",
    "anthropic"
   ],
-  "sig": "CBS3WWNP5IiEDjyWkOc2oyJ2JAz+pDGypsRGO/sBM4C7X+QGNr/G4yVtrmIgusLT3q7n3GSsXeWim4LaCtDWAw=="
+  "sig": "MBUdrr65XeBZ9YFu2uwjLuyaAnwGzBk5booK8UswN9GA4jIczR+WonmfduuVRNmnzkIk4BW3f88ZNYZfMXg3CA=="
  }
 }
